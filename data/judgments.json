@@ -1,9 +1,9 @@
 {
   "source": "https://www.comcourts.gov.au/file/FEDERAL/P/{file_number}/order_list",
-  "generated_at": "2026-11-05T02:58:12+00:00",
+  "generated_at": "2026-11-30T01:59:16+00:00",
   "files_checked": 840,
   "files_with_judgments": 102,
-  "judgment_count": 204,
+  "judgment_count": 205,
   "downloaded_count": 204,
   "judgments": {
     "NSD29/1990": [],
@@ -2850,6 +2850,17 @@
     "QUD466/2022": [],
     "VID341/2022": [
       {
+        "citation": "[2026] FCA 1553",
+        "court": "FCA",
+        "year": 2026,
+        "number": 1553,
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1553",
+        "event_date": "2026-10-22",
+        "event": "Judgment",
+        "download_error": "download failed",
+        "file": null
+      },
+      {
         "citation": "[2025] FCA 902",
         "court": "FCA",
         "year": 2025,
@@ -2861,6 +2872,17 @@
       }
     ],
     "VID342/2022": [
+      {
+        "citation": "[2026] FCA 1553",
+        "court": "FCA",
+        "year": 2026,
+        "number": 1553,
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1553",
+        "event_date": "2026-11-12",
+        "event": "Administrative Listing",
+        "download_error": "download failed",
+        "file": null
+      },
       {
         "citation": "[2025] FCA 902",
         "court": "FCA",
