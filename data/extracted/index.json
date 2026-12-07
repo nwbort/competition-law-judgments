@@ -1,6 +1,6 @@
 {
  "extractor_version": 2,
- "count": 204,
+ "count": 205,
  "judgments": [
   {
    "citation": "[2011] FCA 1115",
@@ -7781,6 +7781,46 @@
    "source_file": "data/judgments/2026/2026FCA1552.docx",
    "json": "data/extracted/2026/2026FCA1552.json",
    "markdown": "data/extracted/2026/2026FCA1552.md"
+  },
+  {
+   "citation": "[2026] FCA 1553",
+   "name": "Anthony v Apple Inc (No 2)",
+   "court": "FCA",
+   "year": 2026,
+   "number": 1553,
+   "date_of_judgment": "2026-10-22",
+   "file_numbers": [
+    "VID341/2022",
+    "VID342/2022"
+   ],
+   "judges": [
+    "BEACH J"
+   ],
+   "registry": "Victoria",
+   "division": "General Division",
+   "national_practice_area": "Commercial and Corporations",
+   "sub_area": "Economic Regulator, Competition and Access",
+   "hearing_dates": [
+    "2025-12-17",
+    "2025-12-18",
+    "2025-12-19",
+    "2026-02-02",
+    "2026-04-28",
+    "2026-05-01"
+   ],
+   "number_of_paragraphs": 76,
+   "catchwords": [
+    "COMPETITION LAW — form of relief to give effect to findings on liability after a joint trial — representative proceeding against Apple by developers and users — representative proceeding against Google by developers and users — group members’ claims for overcharge — digital technology — contraventions of s 46 of the Competition and Consumer Act 2010 (Cth) — counterfactual commissions in the absence of contravening conduct — answers to questions relating to liability findings — orders under s 33ZB of the Federal Court of Australia Act 1976 (Cth)"
+   ],
+   "legislation": [
+    "Competition and Consumer Act 2010 (Cth) s 46(1)",
+    "Federal Court of Australia Act 1976 (Cth) ss 33C(1), 33H, 33Z(1), 33ZB, 33ZC(1)"
+   ],
+   "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1553",
+   "paragraphs_found": 76,
+   "source_file": "data/judgments/2026/2026FCA1553.docx",
+   "json": "data/extracted/2026/2026FCA1553.json",
+   "markdown": "data/extracted/2026/2026FCA1553.md"
   }
  ]
 }
