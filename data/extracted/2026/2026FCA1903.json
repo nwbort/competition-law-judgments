@@ -1,0 +1,502 @@
+{
+ "extractor_version": 2,
+ "source_file": "data/judgments/2026/2026FCA1903.docx",
+ "metadata": {
+  "citation": "[2026] FCA 1903",
+  "name": "Dynamic Insurance Services Pty Ltd v Steadfast Group Limited (No 2)",
+  "court": "FCA",
+  "year": 2026,
+  "number": 1903,
+  "date_of_judgment": "2026-12-01",
+  "file_numbers": [
+   "WAD91/2026"
+  ],
+  "judges": [
+   "FEUTRILL J"
+  ],
+  "registry": "Western Australia",
+  "division": "General Division",
+  "national_practice_area": "Commercial and Corporations",
+  "sub_area": "Economic Regulator, Competition and Access",
+  "hearing_dates": [
+   "2026-11-30"
+  ],
+  "hearing_raw": "30 November 2026",
+  "number_of_paragraphs": 25,
+  "catchwords": [
+   "PRACTICE AND PROCEDURE – interlocutory application for security for costs – applicable principles – timing of applications – strength and bona fides of causes of action – deficiencies in pleading – extent to which persons standing behind company are willing to provide security and (or) provide undertakings in respect of adverse cost order – extent to which conduct of respondents caused impecuniosity – just and reasonable sum in which to fix security"
+  ],
+  "legislation": [
+   "Corporations Act 2001 (Cth) s 1335",
+   "Federal Court of Australia Act 1976 (Cth) s 56",
+   "Federal Court Rules 2011 (Cth) r 19.01"
+  ],
+  "cases_cited": [
+   "Davaria Pty Ltd v 7-Eleven Stores Pty Ltd (No 5) [2020] FCA 953",
+   "Dynamic Insurance Services Pty Ltd v Steadfast Group Ltd [2026] FCA 964",
+   "Fiduciary Ltd v Morningstar Research Pty Ltd [2004] NSWSC 664; 208 ALR 564",
+   "Fitzpatrick v Isaacs [2024] FCA 1187",
+   "Harpur v Ariadne Australia Ltd [1984] 2 Qd R 523",
+   "Interwest Ltd v Tricontinental Corp Ltd (1991) 5 ACSR 621",
+   "KP Cable Investments Pty Ltd v Meltglow Pty Ltd (1995) 56 FCR 189"
+  ],
+  "parties": [
+   {
+    "name": "DYNAMIC INSURANCE SERVICES PTY LTD",
+    "role": "First Applicant"
+   },
+   {
+    "name": "CYNTHIA YAP",
+    "role": "Second Applicant"
+   },
+   {
+    "name": "STEADFAST GROUP LIMITED ACN 073 659 677",
+    "role": "First Respondent"
+   },
+   {
+    "name": "QBE INSURANCE (AUSTRALIA) LIMITED ACN 003 191 035",
+    "role": "Second Respondent"
+   },
+   {
+    "name": "ALLIANZ AUSTRALIA INSURANCE LIMITED ACN 000 122 850",
+    "role": "Third Respondent"
+   }
+  ],
+  "representation": [
+   {
+    "role": "counsel",
+    "for": "the First Applicant",
+    "name": "Mr C Sweeney"
+   },
+   {
+    "role": "solicitor",
+    "for": "the First Applicant",
+    "name": "Sweeney Legal"
+   },
+   {
+    "role": "counsel",
+    "for": "the Second Applicant",
+    "name": "The Second Applicant appeared in person"
+   },
+   {
+    "role": "counsel",
+    "for": "the First Respondent",
+    "name": "Ms PA Bond"
+   },
+   {
+    "role": "solicitor",
+    "for": "the First Respondent",
+    "name": "Barry Nilsson Lawyers"
+   },
+   {
+    "role": "counsel",
+    "for": "the Second Respondent",
+    "name": "Ms SB Nadilo"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Second Respondent",
+    "name": "Gilbert + Tobin"
+   },
+   {
+    "role": "counsel",
+    "for": "the Third Respondent",
+    "name": "Ms R Young SC"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Third Respondent",
+    "name": "Hall & Wilcox"
+   }
+  ],
+  "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1903",
+  "portal_file_numbers": [
+   "WAD91/2026"
+  ],
+  "portal_event": "Judgment",
+  "portal_event_date": "2026-12-01"
+ },
+ "cover_sheet": [
+  {
+   "label": "File number",
+   "value": "WAD 91 of 2026"
+  },
+  {
+   "label": "Judgment of",
+   "value": "FEUTRILL J"
+  },
+  {
+   "label": "Date of judgment",
+   "value": "1 December 2026"
+  },
+  {
+   "label": "Date of publication of reasons",
+   "value": "7 December 2026"
+  },
+  {
+   "label": "Catchwords",
+   "value": "PRACTICE AND PROCEDURE – interlocutory application for security for costs – applicable principles – timing of applications – strength and bona fides of causes of action – deficiencies in pleading – extent to which persons standing behind company are willing to provide security and (or) provide undertakings in respect of adverse cost order – extent to which conduct of respondents caused impecuniosity – just and reasonable sum in which to fix security"
+  },
+  {
+   "label": "Legislation",
+   "value": "Corporations Act 2001 (Cth) s 1335\nFederal Court of Australia Act 1976 (Cth) s 56\nFederal Court Rules 2011 (Cth) r 19.01"
+  },
+  {
+   "label": "Cases cited",
+   "value": "Davaria Pty Ltd v 7-Eleven Stores Pty Ltd (No 5) [2020] FCA 953\nDynamic Insurance Services Pty Ltd v Steadfast Group Ltd [2026] FCA 964\nFiduciary Ltd v Morningstar Research Pty Ltd [2004] NSWSC 664; 208 ALR 564\nFitzpatrick v Isaacs [2024] FCA 1187\nHarpur v Ariadne Australia Ltd [1984] 2 Qd R 523\nInterwest Ltd v Tricontinental Corp Ltd (1991) 5 ACSR 621\nKP Cable Investments Pty Ltd v Meltglow Pty Ltd (1995) 56 FCR 189"
+  },
+  {
+   "label": "Division",
+   "value": "General Division"
+  },
+  {
+   "label": "Registry",
+   "value": "Western Australia"
+  },
+  {
+   "label": "National Practice Area",
+   "value": "Commercial and Corporations"
+  },
+  {
+   "label": "Sub-area",
+   "value": "Economic Regulator, Competition and Access"
+  },
+  {
+   "label": "Number of paragraphs",
+   "value": "25"
+  },
+  {
+   "label": "Date of hearing",
+   "value": "30 November 2026"
+  },
+  {
+   "label": "Counsel for the First Applicant",
+   "value": "Mr C Sweeney"
+  },
+  {
+   "label": "Solicitor for the First Applicant",
+   "value": "Sweeney Legal"
+  },
+  {
+   "label": "Counsel for the Second Applicant",
+   "value": "The Second Applicant appeared in person"
+  },
+  {
+   "label": "Counsel for the First Respondent",
+   "value": "Ms PA Bond"
+  },
+  {
+   "label": "Solicitor for the First Respondent",
+   "value": "Barry Nilsson Lawyers"
+  },
+  {
+   "label": "Counsel for the Second Respondent",
+   "value": "Ms SB Nadilo"
+  },
+  {
+   "label": "Solicitor for the Second Respondent",
+   "value": "Gilbert + Tobin"
+  },
+  {
+   "label": "Counsel for the Third Respondent",
+   "value": "Ms R Young SC"
+  },
+  {
+   "label": "Solicitor for the Third Respondent",
+   "value": "Hall & Wilcox"
+  }
+ ],
+ "contents": [],
+ "corrigenda": [],
+ "orders": [
+  {
+   "file_number": "WAD91/2026",
+   "parties": [
+    {
+     "name": "DYNAMIC INSURANCE SERVICES PTY LTD",
+     "role": "First Applicant"
+    },
+    {
+     "name": "CYNTHIA YAP",
+     "role": "Second Applicant"
+    },
+    {
+     "name": "STEADFAST GROUP LIMITED ACN 073 659 677",
+     "role": "First Respondent"
+    },
+    {
+     "name": "QBE INSURANCE (AUSTRALIA) LIMITED ACN 003 191 035",
+     "role": "Second Respondent"
+    },
+    {
+     "name": "ALLIANZ AUSTRALIA INSURANCE LIMITED ACN 000 122 850",
+     "role": "Third Respondent"
+    }
+   ],
+   "judges": [
+    "FEUTRILL J"
+   ],
+   "date": "2026-12-01",
+   "date_raw": "1 DECEMBER 2026",
+   "orders": [
+    {
+     "label": "1.",
+     "text": "The first applicant give security for the first respondent’s costs of defending the proceeding up to and including the close of pleadings in the sum of $40,000.",
+     "level": 0
+    },
+    {
+     "label": "2.",
+     "text": "The first applicant give security for the second respondent’s costs of defending the proceeding up to and including the close of pleadings in the sum of $40,000.",
+     "level": 0
+    },
+    {
+     "label": "3.",
+     "text": "The first applicant give security for the third respondent’s costs of defending the proceeding up to and including the close of pleadings in the sum of $40,000.",
+     "level": 0
+    },
+    {
+     "label": "4.",
+     "text": "The security referred to in orders 1 to 3 be given on or before 14 January 2027 by payment of that sum into court or the provision of an unconditional bank guarantee from an Australian trading bank in a form approved by the Registrar.",
+     "level": 0
+    },
+    {
+     "label": "5.",
+     "text": "Until the security referred to in orders 1 to 4 be given, the proceeding be stayed.",
+     "level": 0
+    },
+    {
+     "label": "6.",
+     "text": "Each respondent has liberty to apply for further security for the costs of the proceeding after the close of pleadings.",
+     "level": 0
+    },
+    {
+     "label": "7.",
+     "text": "The first applicant pay the first respondent’s costs of the interlocutory application filed on 8 May 2026 to be taxed in any event.",
+     "level": 0
+    },
+    {
+     "label": "8.",
+     "text": "The first applicant pay the second respondent’s costs of the interlocutory application filed on 3 June 2026 to be taxed in any event.",
+     "level": 0
+    },
+    {
+     "label": "9.",
+     "text": "The first applicant pay the third respondent’s costs of the interlocutory application filed on 9 June 2026 to be taxed in any event.",
+     "level": 0
+    }
+   ],
+   "headings": [
+    "ORDERS",
+    "THE COURT ORDERS THAT:"
+   ],
+   "note": "Note: Entry of orders is dealt with in Rule 39.32 of the Federal Court Rules 2011."
+  }
+ ],
+ "reasons": {
+  "preamble": [],
+  "paragraphs": [
+   {
+    "n": 1,
+    "headings": [],
+    "text": "The first respondent (Steadfast Group Ltd), the second respondent (QBE Insurance (Australia) Ltd) and third respondent (Allianz Australia Insurance Ltd) each apply by interlocutory application for an order that the first applicant (Dynamic Insurance Services Pty Ltd) provide security for that respondent’s costs of defending the proceeding. The applications are made under s 1335 of the Corporations Act 2001 (Cth) and s 56 of the Federal Court of Australia Act 1976 (Cth) and r 19.01 of the Federal Court Rules 2011 (Cth).",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 2,
+    "headings": [],
+    "text": "Section 1335(1) of the Corporations Act provides that, where a corporation is the applicant in any proceeding, the Court may, if it appears by credible testimony that there is reason to believe that the corporation will be unable to pay the costs of the respondent if successful in its defence, require sufficient security to be given for those costs and stay all proceedings until the security is given. Dynamic Insurance Services concedes that, in the absence of the second applicant (Ms Yap) providing funds to the company it would, should it be required to pay the respondents’ costs of the proceeding, be unable to do so. Therefore, it is accepted that precondition to the exercise of the discretion to make an order for security for costs under s 1335(1) is satisfied. Section 56 of the Federal Court Act and r 19.01 of the Rules also confer a discretion on the Court to make an order for security for costs.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 3,
+    "headings": [],
+    "text": "Thus, there are two issues for consideration: (1) in the exercise of the Court’s discretion should an order be made requiring Dynamic to give security for costs; and (2) if so, in what sum and in what form should such security be given.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 4,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "The discretion to order security for costs conferred on the Court is broad. The only limitation upon the discretion is that it must be exercised judicially. However, in general, the exercise of the discretion is guided by well-established principles. There are numerous authorities that set out and explain these principles, but the following summary drawn from the frequently cited reasons of Beazley J in KP Cable Investments Pty Ltd v Meltglow Pty Ltd (1995) 56 FCR 189 at 196-197 may be taken as established for the purposes of the respondents’ applications in this proceeding.\nApplications should be made promptly. That is, a company may be prejudiced by an order for security where delay on the part of the respondent has resulted in the parties incurring substantial costs prosecuting and defending the claim before the application for security is made.\nThe strength and bona fides of a company’s claim is a factor to be taken into account. However, in general, where a claim is prima facie regular on its face and discloses a cause of action, in the absence of evidence to the contrary, the Court should proceed on the basis that the claim is bona fide with a reasonable prospect of success.\nThe extent to which the company’s impecuniosity was caused by the respondent’s conduct, the subject of the claim in the proceeding, is also a factor.\nThe extent to which the application for security for costs is oppressive in the sense that it may deny an impecunious company a right to litigate its claim is also a factor.\nThe extent to which there are persons standing behind the company who are likely to benefit from the litigation and who are willing to provide the necessary security may be taken into consideration as well.\nThe extent to which any person standing behind the company has offered any personal undertaking to be liable for the costs and, if so, the form and value of any such undertaking may be taken into account.\nAn order for security for costs is ordinarily only made against a company which is, in substance, an applicant or plaintiff. In general, an order ought not to be made against a company that has brought proceedings to defend itself and is forced to litigate for that reason.\nThis last factor has no application in the current proceeding.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 5,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "It is also relevant that in this proceeding there are co-applicants. A Court may decline to order security for costs against a company where there is an individual applicant with overlapping claims. In a typical case the individual is also a person who stands behind the company and stands to benefit from the litigation. Therefore, as a co-applicant against whom an adverse costs order may be made the individual’s assets are exposed to a costs order in the proceeding: Fitzpatrick v Isaacs [2024] FCA 1187 at [74] (Derrington J). In such a circumstance, the purpose of s 1335 of the Corporations Act may be taken to be met. That is, an individual who conducts that person’s business affairs through the medium of a company without assets will not be in a position to expose an opponent to a massive bill of costs without hazarding the individual’s own assets: see e.g., Harpur v Ariadne Australia Ltd [1984] 2 Qd R 523 at 532 (Connolly J, Campbell CJ and Demack J agreeing). Put another way, the risk that a costs order in favour of a respondent will go unsatisfied may be mitigated by the presence of an individual co-applicant. However, the presence of an individual co-applicant is merely a factor to be taken into account and it is not decisive in the sense that an order for security for costs must be declined if there is an individual co-applicant.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 6,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "The extent to which the presence of an individual co-applicant diminishes the risk that a costs order in favour of a respondent will not be paid depends upon the applicants’ claims and the facts and circumstances of the case in question. In this regard there are at least two relevant considerations. First, it is relevant to consider the likelihood that a joint and several costs order would be made against the co-applicants taking into account the degree of overlap between the claims of the company and the individual. Second, if a joint and several costs order is likely, then the financial capacity of the individual to meet an adverse costs order which the company applicant cannot pay is also relevant: see, e.g., Fiduciary Ltd v Morningstar Research Pty Ltd [2004] NSWSC 664; 208 ALR 564 at [62]-[63], [69]-[70] (Austin J); Interwest Ltd v Tricontinental Corp Ltd (1991) 5 ACSR 621 at 624-625 (Ormiston J).",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 7,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "In Harpur an order for security for costs was declined largely because the individual co-applicant had adequate financial means. In Interwest a company was ordered to give security in the absence of evidence as to the capacity of the individual co-plaintiffs to pay costs. There, the presence of overlapping claims between the company and individuals was regarded as a factor diminishing the defendants’ claims to security but not extinguishing it: Interwest at 625.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 8,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "In this case, the originating process and statement of claim were filed on 30 March 2026. All respondents had filed notices of address for service by 15 April 2026. Allianz filed a defence on 29 April 2026. Steadfast filed a defence on 6 May 2026. QBE has not filed a defence and asserts that the statement of claim is so deficient that it cannot plead to it. The applications for security for costs were made on 8 May (Steadfast), 3 June (QBE) and 9 June 2026 (Allianz). An application of Dynamic to dispense with the requirement that it be represented by a lawyer was heard on 17 June 2026. An order dismissing that application was made on 22 July 2026: Dynamic Insurance Services Pty Ltd v Steadfast Group Ltd [2026] FCA 964. On 27 August 2026 Dynamic filed a Form 4 (notice of acting – appointment of lawyer). In these circumstances, the applications for security for costs may be regarded as having been made promptly. Minimal costs were incurred in the proceeding before the applications were made. Thus, delay is not a factor that weighs against an order for security in this case.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 9,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "Dynamic submits that it has pleaded a bona fide prima facie claim that should be taken to have reasonable prospects of success. Further, on the facts to which Ms Yap deposes in an affidavit affirmed on 10 June 2026, Dynamic submits the Court should be satisfied that the impecuniosity of Dynamic has been caused by the respondents’ conduct of which complaint is made in the statement of claim. Additionally, Dynamic submits that because Ms Yap is a co-applicant due to the overlap between the claims of Dynamic and Ms Yap, Ms Yap’s personal assets have been brought ‘into play’ and thus the mischief to which s 1335 of the Corporations Act is directed has been alleviated. Dynamic submits that these are all factors that weigh against an order for security for costs. These submissions are not accepted.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 10,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "In broad terms, Dynamic pleads in its statement of claim that it has an Australian Financial Services Licence that permits it to provide financial products and financial services under Ch 3 of the Corporations Act as an insurance broker. The financial products and financial services were provided through a network of authorised representatives who were permitted to provide those products and services under Dynamic’s AFSL. Steadfast, QBE and Allianz were providers of financial products. Dynamic had agreements with Steadfast, QBE and Allianz by which it was able to provide the financial products of each of them to clients as a financial service. Each of Steadfast, QBE and Allianz terminated its agreement with Dynamic. As a consequence of the termination of the agreements, Dynamic was not able to provide, as an insurance broker, the financial products of Steadfast, QBE and Allianz through its authorised representatives. Dynamic’s inability to provide financial products to its authorised representatives resulted in those representatives ceasing to be authorised representatives of Dynamic. Dynamic asserts that each of Steadfast, QBE and Allianz engaged in conduct in contravention of s 46 (misuse of market power) and s 47 (exclusive dealing) of the Competition and Consumer Act 2010 (Cth) and contravention of s 21 of the Australian Consumer Law and s 12CB of the Australian Securities and Investments Commission Act 2001 (Cth) (statutory unconscionable conduct).",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 11,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "While the gist of Dynamic’s claims is disclosed in its statement of claim it does not plead a claim that can be characterised as ‘regular on its face’ or that ‘discloses a cause of action’. Without attempting a comprehensive survey of the matters pleaded in the statement of claim it is manifestly deficient in that it fails to plead sufficient material facts to disclose a reasonably arguable cause of action for the asserted contraventions of the Competition and Consumer Act, ACL and ASIC Act and the claimed relief. Without accepting the extent of the deficiencies, Dynamic has acknowledged that its statement of claim requires amendment. In its present form, the statement of claim contains information that is more in the nature of a concise statement than a formal pleading. Therefore, it is not accepted that Dynamic has pleaded a prima facie claim for the causes of action and relief it asserts in the statement of claim. The strength of Dynamic’s claim is, therefore, not a neutral factor in this case. That is, it is not to be assumed that Dynamic has reasonable prospects of success.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 12,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "As to the contention that the conduct of the respondents has caused the impecuniosity of Dynamic, the facts to which Ms Yap deposes in her affidavit are conclusionary and little more than bare assertion. In substance, Ms Yap asserts that after each of the respondents terminated its agreement with Dynamic, Dynamic lost access to certain insurance products and facilities that had an adverse impact on its operations and its ability to provide support to its authorised representatives. All representatives ‘left’ Dynamic and Dynamic is not presently generating any income. Except, perhaps for termination of the agreements, there is no evidence of the conduct of the respondents that Dynamic asserts involve contraventions of the Competition and Consumer Act, ACL and ASIC Act. Beyond an inference that termination of the agreements would have had an adverse financial impact on Dynamic there is insufficient evidence from which to conclude that the impugned conduct of the respondents ‘caused’ Dynamic to become impecunious. Therefore, the respondents’ conduct is not a factor to be taken into account as a reason against ordering security.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 13,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "The statement of claim also does not plead any material facts capable of disclosing a reasonably arguable cause of action of Ms Yap as an individual against any of the respondents. Indeed, it is not possible to identify any claim of Ms Yap even at a high level of generality. Insofar as reference is made to Ms Yap in the statement of claim, assertions are made that she has suffered loss or damage. However, that alleged loss or damage appears to be derived from the asserted harm to Dynamic. Therefore, there is no obvious or clear standalone claim of Ms Yap against any of the respondents for contraventions of the Competition and Consumer Act, ACL or ASIC Act.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 14,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "It follows that it is impossible to discern a claim of Ms Yap, let alone a claim that ‘overlaps’ with the claim of Dynamic, from the statement of claim. Accordingly, there is a distinct possibility that separate cost orders could be made against Dynamic and Ms Yap. Moreover, it is not evident that Ms Yap is properly or necessarily joined as an applicant and party to the proceeding. In these circumstances, as matters stand, the principles applicable to the applications for security for costs for a company and individual co-applicants have no application to this proceeding.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 15,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "Further, there is no evidence before the Court of Ms Yap’s personal financial circumstances. However, she deposes that, if necessary, she is willing and able to provide financial support to Dynamic by way of a loan. Otherwise, no submission was made and no evidence was adduced to the effect that an order for security for costs would stifle Dynamic’s claim in the proceeding. Therefore, there is no reason to consider an order for security would be oppressive.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 16,
+    "headings": [
+     "Should an order for security for costs be made?"
+    ],
+    "text": "It follows that there is a real risk that a costs order in favour of each of the respondents against Dynamic would not be paid. It is not accepted that the risk is appropriately mitigated because Ms Yap is a co-applicant in the proceeding. Otherwise, there are no factors that tend against an order for security. Dynamic should be ordered to give security for each respondent’s costs. Ms Yap, as the person who stands behind the company, should be required to formally expose her personal assets to the consequences of an adverse costs order against Dynamic.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 17,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "The principles governing determination of an appropriate sum for security for costs are also well-established and were, relevantly summarised by Middleton J in: Davaria Pty Ltd v 7Eleven Stores Pty Ltd (No 5) [2020] FCA 953 at [10] as follows:\n(1) The amount should be ‘just and reasonable’ having regard to all of the circumstances of the case.\n(2) The purpose of security for costs is not to provide full protection for the estimated costs of the party seeking security.\n(3) A ‘broad-brush’ should be taken to the determination of the amount of security to be ordered based upon evidence.\n(4) The Court is not bound to give security in the amount sought and is not bound by the estimates of the parties. Subject to according procedural fairness to the parties, the Court may go outside the estimates of the parties.\n(5) In making its assessment of the appropriate quantum, the Court may scrutinise individual items but not to the extent of minute examination akin to a taxation.\n(6) The amount ultimately fixed by the Court must not be so low that it fails to provide any real protection to the party seeking security, or so high that it is oppressive to the party required to provide security.\n(7) Insufficiency in the evidence substantiating a claim for security may be reason for the Court to look critically at the estimate provided and may be reason for the Court to apply a heavier percentage discount to the amount sought.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 18,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "Each of the respondents has read an affidavit in which a legal practitioner has deposed to facts and an opinion about the likely costs of defending Dynamic’s claims in the proceeding. It is accepted that each deponent (Mr Campbell, Mr Tydde and Ms Ford) deposes to facts which qualify him or her to express an opinion about the likely amount of taxed costs that would be payable to each respondent if successful in its defence in the proceeding. However, while no objection was taken to the form of these affidavits, none of them is in a form that complies with the substance of the Court’s Expert Evidence Practice Note (GPN-EXPT) or general principles relating to the relevance and admissibility of expert evidence.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 19,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "Each deponent annexes a draft bill of costs to his or her affidavit and expresses an opinion to the effect that the deponent believes based on his or her experience that the amount in the draft bill is a reasonable estimate of the applicable respondent’s party and party costs. Mr Campbell opines that a reasonable estimate of Steadfast’s costs is $215,000. Mr Tydde opines that a reasonable estimate of QBE’s costs is $414,060. Ms Ford opines that a reasonable estimate of Allianz’s costs is $380,267.50. Mr Campbell’s estimate does not include any allowance for expert or counsel fees as disbursements. Mr Tydde’s estimate includes an estimate of $50,000 for expert fees but no allowance for counsel fees as a disbursement. Ms Ford’s estimate includes $40,000 for expert fees and $90,000 for counsel fees as disbursements.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 20,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "Each opinion appears to be founded on an assumption that the applicable law firm is entitled to charge and be paid on a time costing basis at rates per hour based on the level of experience and (or) role of the legal practitioner performing the work. However, none of the deponents deposes facts to the effect that the applicable law firm has entered into a written costs agreement with the applicable respondent pursuant to which the firm is entitled to charge and be paid on a time costing basis. Also, the draft bills include lump sum amounts for various items of work, but the assumptions upon which those amounts have been estimated is not disclosed in the affidavits. For instance, there is no estimate of the time likely to be taken, the role and rate of the legal practitioners performing the work or what the deponent considers is likely to be required to perform that work or the reason it is considered that work of a particular duration would be reasonably and necessarily performed. In short, the deponents have not deposed facts from which the Court can identify the assumptions and chain of reasoning upon which the opinions expressed are founded.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 21,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "The deponents’ costs estimates are also based on the current statement of claim. For the reasons already given, that document is deficient and Dynamic has foreshadowed amending it. Also, as already mentioned, the extent to which Ms Yap is a proper and necessary party is also unclear. In these circumstances, whatever undisclosed assumptions the deponents may have made, it is difficult, if not impossible, to gauge the full nature and extent of the work likely to be involved defending Dynamic’s claim in the proceedings at this time.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 22,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "For the preceding reasons, the estimates of the items of work in the draft bill of costs of each deponent has been given little weight and, in circumstances in which there is insufficient evidence to be satisfied that the law firms are entitled to charge on a time costing basis, costs should be estimated on the basis of a fair and reasonable amount guided by the factors to which reference is made in item 12 of Sch 3 of the Rules. Further, it is not appropriate, at this stage of the proceeding, to make an order that security be given in a single sum for the costs of the whole proceeding. Having regard to the information that is presently available to the Court and the difficulty with the evidence that has been described, the Court is able, based on the issues raised in the statement of claim and other documents filed in the proceeding, to estimate a fair and reasonable amount of security for each respondent’s costs up to the close of pleadings. Thereafter, the respondents will have liberty to apply for additional security for the costs to complete all interlocutory steps and for the trial in the proceeding.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 23,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "While little weight has been given to the estimates in each draft bill of costs, based on the Court’s experience and understanding of the issues raised in the proceeding, the total amounts, as lump sums, do not appear unreasonable. The nature of the issues raised in the statement of claim are not straight-forward. At this stage, engaging senior and junior counsel does not appear unreasonable. Further, expert evidence is likely to be required relating to, at least, the claims relating to misuse of market power and quantification of Dynamic’s alleged damages. It is accepted that preparation of defences after Dynamic has amended its statement of claim will require substantial work involving identification of relevant documents and witnesses, proofing witnesses, taking instructions, instructing counsel and drafting and settling defences with counsel.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 24,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "While an allowance should be made for the costs of the interlocutory applications for security for costs and other hearings to date, no allowance should be made for the defences that Steadfast and Allianz filed before they made their applications for security as these costs could have been avoided if the applications had been made earlier. Otherwise, on the information presently available, there is no reason to differentiate between the likely party and party taxed costs of each respondent up to the close of pleadings.",
+    "judge": "FEUTRILL J"
+   },
+   {
+    "n": 25,
+    "headings": [
+     "In what sum should security be ordered?"
+    ],
+    "text": "In all the circumstances, having regard to the applicable principles and the matters to which reference has been made, a fair and reasonable sum in which Dynamic should be ordered to give security for each respondent’s costs up to the close of pleadings is $40,000.",
+    "judge": "FEUTRILL J"
+   }
+  ]
+ },
+ "certificate": "I certify that the preceding twenty-five (25) numbered paragraphs are a true copy of the Reasons for Judgment of the Honourable Justice Feutrill.",
+ "associate": null,
+ "dated": "2026-12-07",
+ "schedules": [],
+ "footnotes": [],
+ "warnings": [],
+ "source_sha256": "a2c0d97c0674efd2124a4c5bcbb252c94779ae0575ae0a4c81e31ed2fdd79b51",
+ "markdown_file": "data/extracted/2026/2026FCA1903.md"
+}

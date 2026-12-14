@@ -1,10 +1,10 @@
 {
   "source": "https://www.comcourts.gov.au/file/FEDERAL/P/{file_number}/order_list",
-  "generated_at": "2026-12-07T01:49:09+00:00",
-  "files_checked": 841,
-  "files_with_judgments": 102,
-  "judgment_count": 205,
-  "downloaded_count": 205,
+  "generated_at": "2026-12-14T09:09:16+00:00",
+  "files_checked": 842,
+  "files_with_judgments": 103,
+  "judgment_count": 206,
+  "downloaded_count": 206,
   "judgments": {
     "NSD29/1990": [],
     "NSD90/1990": [],
@@ -2668,16 +2668,6 @@
         "file": "data/judgments/2025/2025FCA1660.docx"
       },
       {
-        "citation": "[2025] FCA 1433",
-        "court": "FCA",
-        "year": 2025,
-        "number": 1433,
-        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2025/2025fca1433",
-        "event_date": "2025-11-13",
-        "event": "Interlocutory Hearing",
-        "file": "data/judgments/2025/2025FCA1433.docx"
-      },
-      {
         "citation": "[2025] FCA 316",
         "court": "FCA",
         "year": 2025,
@@ -3112,11 +3102,32 @@
     "NSD2002/2026": [],
     "VID244/2026": [],
     "VID338/2026": [],
-    "VID441/2026": [],
+    "VID441/2026": [
+      {
+        "citation": "[2026] FCA 1900",
+        "court": "FCA",
+        "year": 2026,
+        "number": 1900,
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1900",
+        "event_date": "2026-12-08",
+        "event": "Judgment",
+        "file": "data/judgments/2026/2026FCA1900.docx"
+      }
+    ],
     "VID1069/2026": [],
     "VID1141/2026": [],
     "VID1229/2026": [],
     "WAD91/2026": [
+      {
+        "citation": "[2026] FCA 1903",
+        "court": "FCA",
+        "year": 2026,
+        "number": 1903,
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1903",
+        "event_date": "2026-12-01",
+        "event": "Judgment",
+        "file": "data/judgments/2026/2026FCA1903.docx"
+      },
       {
         "citation": "[2026] FCA 964",
         "court": "FCA",
@@ -3128,6 +3139,7 @@
         "file": "data/judgments/2026/2026FCA0964.docx"
       }
     ],
-    "NSD2206/2026": []
+    "NSD2206/2026": [],
+    "NSD2262/2026": []
   }
 }

@@ -1,6 +1,6 @@
 {
  "extractor_version": 2,
- "count": 205,
+ "count": 207,
  "judgments": [
   {
    "citation": "[2011] FCA 1115",
@@ -7821,6 +7821,84 @@
    "source_file": "data/judgments/2026/2026FCA1553.docx",
    "json": "data/extracted/2026/2026FCA1553.json",
    "markdown": "data/extracted/2026/2026FCA1553.md"
+  },
+  {
+   "citation": "[2026] FCA 1900",
+   "name": "Abercrombie v Takeovers Panel",
+   "court": "FCA",
+   "year": 2026,
+   "number": 1900,
+   "date_of_judgment": "2026-12-08",
+   "file_numbers": [
+    "VID441/2026"
+   ],
+   "judges": [
+    "SARAH C DERRINGTON J"
+   ],
+   "registry": "Victoria",
+   "division": "General Division",
+   "national_practice_area": "Commercial and Corporations",
+   "sub_area": "Economic Regulator, Competition and Access",
+   "hearing_dates": [
+    "2026-06-15"
+   ],
+   "number_of_paragraphs": 126,
+   "catchwords": [
+    "CORPORATIONS – Takeovers Panel – application for judicial review of a decision of the Panel – where Review Panel affirmed Initial Panel’s declaration of unacceptable circumstances – whether Review Panel’s decision irrational or legally unreasonable or beyond power – whether Review Panel failed to exercise its jurisdiction or afford procedural fairness – application dismissed",
+    "CONSTITUTIONAL LAW – s 51(xxxi) of the Constitution – where Panel made an order restricting the second plaintiff’s exercise of the voting rights attached to shares for a specified time period – whether the order amounted to an acquisition of property without the provision of just terms – whether restricting voting rights on shares constitutes an “acquisition” of property – whether voting rights attached to shares constitute “property” within the meaning of s 51(xxxi)"
+   ],
+   "legislation": [
+    "Constitution s 51(xxxi)",
+    "Acts Interpretation Act 1901 (Cth) s 25D",
+    "Australian Securities and Investments Commission Act 1989 (Cth) s 171",
+    "Australian Securities and Investments Commission Act 2001 (Cth) ss 172, 261",
+    "Companies (Acquisition of Shares) Act 1980 (Cth) s 47(1)(c)",
+    "Corporate Law Economic Reform Program Act 1999 (Cth)",
+    "Corporations Act 2001 (Cth) ss 9, 203D, 249F, 602, 611, 657A, 657C, 657D, 657EA, 659B, 1070A(1), 1350(1)",
+    "Corporations Amendments (Takeovers) Act 2007 (Cth)",
+    "Judiciary Act 1903 (Cth) s 44(3)",
+    "Takeovers Panel Procedural Rules 2020 r 19"
+   ],
+   "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1900",
+   "paragraphs_found": 126,
+   "source_file": "data/judgments/2026/2026FCA1900.docx",
+   "json": "data/extracted/2026/2026FCA1900.json",
+   "markdown": "data/extracted/2026/2026FCA1900.md"
+  },
+  {
+   "citation": "[2026] FCA 1903",
+   "name": "Dynamic Insurance Services Pty Ltd v Steadfast Group Limited (No 2)",
+   "court": "FCA",
+   "year": 2026,
+   "number": 1903,
+   "date_of_judgment": "2026-12-01",
+   "file_numbers": [
+    "WAD91/2026"
+   ],
+   "judges": [
+    "FEUTRILL J"
+   ],
+   "registry": "Western Australia",
+   "division": "General Division",
+   "national_practice_area": "Commercial and Corporations",
+   "sub_area": "Economic Regulator, Competition and Access",
+   "hearing_dates": [
+    "2026-11-30"
+   ],
+   "number_of_paragraphs": 25,
+   "catchwords": [
+    "PRACTICE AND PROCEDURE – interlocutory application for security for costs – applicable principles – timing of applications – strength and bona fides of causes of action – deficiencies in pleading – extent to which persons standing behind company are willing to provide security and (or) provide undertakings in respect of adverse cost order – extent to which conduct of respondents caused impecuniosity – just and reasonable sum in which to fix security"
+   ],
+   "legislation": [
+    "Corporations Act 2001 (Cth) s 1335",
+    "Federal Court of Australia Act 1976 (Cth) s 56",
+    "Federal Court Rules 2011 (Cth) r 19.01"
+   ],
+   "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1903",
+   "paragraphs_found": 25,
+   "source_file": "data/judgments/2026/2026FCA1903.docx",
+   "json": "data/extracted/2026/2026FCA1903.json",
+   "markdown": "data/extracted/2026/2026FCA1903.md"
   }
  ]
 }

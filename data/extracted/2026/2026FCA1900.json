@@ -1,0 +1,1537 @@
+{
+ "extractor_version": 2,
+ "source_file": "data/judgments/2026/2026FCA1900.docx",
+ "metadata": {
+  "citation": "[2026] FCA 1900",
+  "name": "Abercrombie v Takeovers Panel",
+  "court": "FCA",
+  "year": 2026,
+  "number": 1900,
+  "date_of_judgment": "2026-12-08",
+  "file_numbers": [
+   "VID441/2026"
+  ],
+  "judges": [
+   "SARAH C DERRINGTON J"
+  ],
+  "registry": "Victoria",
+  "division": "General Division",
+  "national_practice_area": "Commercial and Corporations",
+  "sub_area": "Economic Regulator, Competition and Access",
+  "hearing_dates": [
+   "2026-06-15"
+  ],
+  "hearing_raw": "15 June 2026",
+  "number_of_paragraphs": 126,
+  "catchwords": [
+   "CORPORATIONS – Takeovers Panel – application for judicial review of a decision of the Panel – where Review Panel affirmed Initial Panel’s declaration of unacceptable circumstances – whether Review Panel’s decision irrational or legally unreasonable or beyond power – whether Review Panel failed to exercise its jurisdiction or afford procedural fairness – application dismissed",
+   "CONSTITUTIONAL LAW – s 51(xxxi) of the Constitution – where Panel made an order restricting the second plaintiff’s exercise of the voting rights attached to shares for a specified time period – whether the order amounted to an acquisition of property without the provision of just terms – whether restricting voting rights on shares constitutes an “acquisition” of property – whether voting rights attached to shares constitute “property” within the meaning of s 51(xxxi)"
+  ],
+  "legislation": [
+   "Constitution s 51(xxxi)",
+   "Acts Interpretation Act 1901 (Cth) s 25D",
+   "Australian Securities and Investments Commission Act 1989 (Cth) s 171",
+   "Australian Securities and Investments Commission Act 2001 (Cth) ss 172, 261",
+   "Companies (Acquisition of Shares) Act 1980 (Cth) s 47(1)(c)",
+   "Corporate Law Economic Reform Program Act 1999 (Cth)",
+   "Corporations Act 2001 (Cth) ss 9, 203D, 249F, 602, 611, 657A, 657C, 657D, 657EA, 659B, 1070A(1), 1350(1)",
+   "Corporations Amendments (Takeovers) Act 2007 (Cth)",
+   "Judiciary Act 1903 (Cth) s 44(3)",
+   "Takeovers Panel Procedural Rules 2020 r 19"
+  ],
+  "cases_cited": [
+   "Applicant WAEE v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 184; 236 FCR 593",
+   "Attorney-General (Cth) v Alinta [2008] HCA 2; 233 CLR 542",
+   "Carrascalao v Minister for Immigration and Border Protection [2017] FCAFC 107; 252 FCR 352",
+   "Cemex Australia Pty Ltd v Takeovers Panel [2009] FCAFC 78; 177 FCR 98",
+   "Collector of Customs v Pozzolanic [1993] FCA 456; 43 FCR 280",
+   "Commonwealth v Tasmania (Tasmanian Dam Case) [1983] HCA 21; 158 CLR 1",
+   "Commonwealth v Yunupingu [2025] HCA 6; 284 CLR 1",
+   "Cunningham v Commonwealth [2016] HCA 39; 259 CLR 536",
+   "Djokovic v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2022] FCAFC 3; 289 FCR 21",
+   "Eastern Field Developments Ltd v Takeovers Panel [2019] FCA 311; 135 ACSR 580",
+   "Egan v Minister for Home Affairs [2021] FCAFC 85; 285 FCR 648",
+   "Gambotto v WCP Ltd [1995] HCA 12; 182 CLR 432",
+   "Georgiadis v Australian and Overseas Telecommunications Corporation [1994] HCA 6; 179 CLR 297",
+   "Glencore International AG v Takeovers Panel [2006] FCA 274; 151 FCR 77",
+   "Glencore International AG v Takeovers Panel [2005] FCA 1290; 220 ALR 495",
+   "Government of the Russian Federation v Commonwealth of Australia [2025] HCA 44; 99 ALJR 1562",
+   "Jabari v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2023] FCAFC 98; 298 FCR 431",
+   "KXXH v Minister for Immigration [2022] FCAFC 111; 292 FCR 15",
+   "LPDT v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2024] HCA 12; 280 CLR 321",
+   "McAuliffe v Secretary, Department of Social Security (1992) 28 ALD 609",
+   "Minister for Immigration and Border Protection v SZSRS [2014] FCAFC 16; 309 ALR 67",
+   "Minister for Immigration and Citizenship v SZMDS [2010] HCA 16; 240 CLR 611",
+   "Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6; 185 CLR 259",
+   "Minister for Immigration and Multicultural Affairs v Eshetu [1999] HCA 21; 197 CLR 611",
+   "Minister for Immigration v Li [2013] HCA 18; 249 CLR 332",
+   "Mutual Pools & Staff Pty Ltd v The Commonwealth [1994] HCA 9; 179 CLR 155",
+   "Plaintiff M1/2021 v Minister for Home Affairs [2022] HCA 17; 275 CLR 582",
+   "Plaintiff M64/2015 v Minister for Immigration and Border Protection [2015] HCA 50; 258 CLR 173",
+   "Queensland North Australia Pty Ltd v Takeovers Panel [2014] FCA 591; 100 ACSR 358)",
+   "Queensland North Australia Pty Ltd v Takeovers Panel [2015] FCAFC 68; 230 FCR 150",
+   "R v Australian Broadcasting Tribunal; Ex parte Hardiman [1980] HCA 13; 144 CLR 13",
+   "Ravbar v Commonwealth [2025] HCA 25; 99 ALJR 1000",
+   "Roberts v Gett [2026] FCAFC 3; 314 FCR 354",
+   "Telstra Corporation Ltd v Commonwealth [2008] HCA 7; 234 CLR 210",
+   "Vo v Minister for Home Affairs [2019] FCAFC 108; 269 FCR 566",
+   "Wei v Minister for Immigration and Border Protection [2015] HCA 51; 257 CLR 22",
+   "Wurridjal v Commonwealth [2009] HCA 2; 237 CLR 309"
+  ],
+  "review_of": "Humm Group Limited 02R & 03R [2026] ATP 6",
+  "parties": [
+   {
+    "name": "ANDREW JAMES ABERCROMBIE",
+    "role": "First Plaintiff"
+   },
+   {
+    "name": "THE ABERCROMBIE GROUP PTY LTD (ACN 005 862 484)",
+    "role": "Second Plaintiff"
+   },
+   {
+    "name": "TAKEOVERS PANEL",
+    "role": "First Defendant"
+   },
+   {
+    "name": "AUSTRALIAN SECURITIES AND INVESTMENTS COMMISSION",
+    "role": "Second Defendant"
+   },
+   {
+    "name": "HUMM GROUP LIMITED (ACN 122 574 583) (and others named in the Schedule)",
+    "role": "Third Defendant"
+   }
+  ],
+  "representation": [
+   {
+    "role": "counsel",
+    "for": "the Plaintiffs",
+    "name": "Ms K O’Gorman SC with Mr A Campbell and Ms E Smith"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Plaintiffs",
+    "name": "Ashurst Perkins Coie"
+   },
+   {
+    "role": "counsel",
+    "for": "the First Defendant",
+    "name": "Ms S Zeleznikow with Ms P Banerjee"
+   },
+   {
+    "role": "solicitor",
+    "for": "the First Defendant",
+    "name": "Australian Government Solicitor"
+   },
+   {
+    "role": "counsel",
+    "for": "the Second Defendant",
+    "name": "Mr C Tran with Ms K Renehan"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Second Defendant",
+    "name": "Australian Government Solicitor"
+   },
+   {
+    "role": "counsel",
+    "for": "the Third Defendant",
+    "name": "Mr J Gray"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Third Defendant",
+    "name": "MinterEllison"
+   },
+   {
+    "role": "counsel",
+    "for": "the Fourth and Seventh Defendants",
+    "name": "The Fourth and Seventh Defendants did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Fifth and Sixth Defendants",
+    "name": "The Fifth and Sixth Defendants filed submitting notices"
+   }
+  ],
+  "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1900",
+  "portal_file_numbers": [
+   "VID441/2026"
+  ],
+  "portal_event": "Judgment",
+  "portal_event_date": "2026-12-08"
+ },
+ "cover_sheet": [
+  {
+   "label": "Review of",
+   "value": "Humm Group Limited 02R & 03R [2026] ATP 6"
+  },
+  {
+   "label": "File number(s)",
+   "value": "VID 441 of 2026"
+  },
+  {
+   "label": "Judgment of",
+   "value": "SARAH C DERRINGTON J"
+  },
+  {
+   "label": "Date of judgment",
+   "value": "8 December 2026"
+  },
+  {
+   "label": "Catchwords",
+   "value": "CORPORATIONS – Takeovers Panel – application for judicial review of a decision of the Panel – where Review Panel affirmed Initial Panel’s declaration of unacceptable circumstances – whether Review Panel’s decision irrational or legally unreasonable or beyond power – whether Review Panel failed to exercise its jurisdiction or afford procedural fairness – application dismissed\nCONSTITUTIONAL LAW – s 51(xxxi) of the Constitution – where Panel made an order restricting the second plaintiff’s exercise of the voting rights attached to shares for a specified time period – whether the order amounted to an acquisition of property without the provision of just terms – whether restricting voting rights on shares constitutes an “acquisition” of property – whether voting rights attached to shares constitute “property” within the meaning of s 51(xxxi)"
+  },
+  {
+   "label": "Legislation",
+   "value": "Constitution s 51(xxxi)\nActs Interpretation Act 1901 (Cth) s 25D\nAustralian Securities and Investments Commission Act 1989 (Cth) s 171\nAustralian Securities and Investments Commission Act 2001 (Cth) ss 172, 261\nCompanies (Acquisition of Shares) Act 1980 (Cth) s 47(1)(c)\nCorporate Law Economic Reform Program Act 1999 (Cth)\nCorporations Act 2001 (Cth) ss 9, 203D, 249F, 602, 611, 657A, 657C, 657D, 657EA, 659B, 1070A(1), 1350(1)\nCorporations Amendments (Takeovers) Act 2007 (Cth)\nJudiciary Act 1903 (Cth) s 44(3)\nTakeovers Panel Procedural Rules 2020 r 19"
+  },
+  {
+   "label": "Cases cited",
+   "value": "Applicant WAEE v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 184; 236 FCR 593\nAttorney-General (Cth) v Alinta [2008] HCA 2; 233 CLR 542\nCarrascalao v Minister for Immigration and Border Protection [2017] FCAFC 107; 252 FCR 352\nCemex Australia Pty Ltd v Takeovers Panel [2009] FCAFC 78; 177 FCR 98\nCollector of Customs v Pozzolanic [1993] FCA 456; 43 FCR 280\nCommonwealth v Tasmania (Tasmanian Dam Case) [1983] HCA 21; 158 CLR 1\nCommonwealth v Yunupingu [2025] HCA 6; 284 CLR 1\nCunningham v Commonwealth [2016] HCA 39; 259 CLR 536\nDjokovic v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2022] FCAFC 3; 289 FCR 21\nEastern Field Developments Ltd v Takeovers Panel [2019] FCA 311; 135 ACSR 580\nEgan v Minister for Home Affairs [2021] FCAFC 85; 285 FCR 648\nGambotto v WCP Ltd [1995] HCA 12; 182 CLR 432\nGeorgiadis v Australian and Overseas Telecommunications Corporation [1994] HCA 6; 179 CLR 297\nGlencore International AG v Takeovers Panel [2006] FCA 274; 151 FCR 77\nGlencore International AG v Takeovers Panel [2005] FCA 1290; 220 ALR 495\nGovernment of the Russian Federation v Commonwealth of Australia [2025] HCA 44; 99 ALJR 1562\nJabari v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2023] FCAFC 98; 298 FCR 431\nKXXH v Minister for Immigration [2022] FCAFC 111; 292 FCR 15\nLPDT v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2024] HCA 12; 280 CLR 321\nMcAuliffe v Secretary, Department of Social Security (1992) 28 ALD 609\nMinister for Immigration and Border Protection v SZSRS [2014] FCAFC 16; 309 ALR 67\nMinister for Immigration and Citizenship v SZMDS [2010] HCA 16; 240 CLR 611\nMinister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6; 185 CLR 259\nMinister for Immigration and Multicultural Affairs v Eshetu [1999] HCA 21; 197 CLR 611\nMinister for Immigration v Li [2013] HCA 18; 249 CLR 332\nMutual Pools & Staff Pty Ltd v The Commonwealth [1994] HCA 9; 179 CLR 155\nPlaintiff M1/2021 v Minister for Home Affairs [2022] HCA 17; 275 CLR 582\nPlaintiff M64/2015 v Minister for Immigration and Border Protection [2015] HCA 50; 258 CLR 173\nQueensland North Australia Pty Ltd v Takeovers Panel [2014] FCA 591; 100 ACSR 358)\nQueensland North Australia Pty Ltd v Takeovers Panel [2015] FCAFC 68; 230 FCR 150\nR v Australian Broadcasting Tribunal; Ex parte Hardiman [1980] HCA 13; 144 CLR 13\nRavbar v Commonwealth [2025] HCA 25; 99 ALJR 1000\nRoberts v Gett [2026] FCAFC 3; 314 FCR 354\nTelstra Corporation Ltd v Commonwealth [2008] HCA 7; 234 CLR 210\nVo v Minister for Home Affairs [2019] FCAFC 108; 269 FCR 566\nWei v Minister for Immigration and Border Protection [2015] HCA 51; 257 CLR 22\nWurridjal v Commonwealth [2009] HCA 2; 237 CLR 309"
+  },
+  {
+   "label": "Division",
+   "value": "General Division"
+  },
+  {
+   "label": "Registry",
+   "value": "Victoria"
+  },
+  {
+   "label": "National Practice Area",
+   "value": "Commercial and Corporations"
+  },
+  {
+   "label": "Sub-area",
+   "value": "Economic Regulator, Competition and Access"
+  },
+  {
+   "label": "Number of paragraphs",
+   "value": "126"
+  },
+  {
+   "label": "Date of hearing",
+   "value": "15 June 2026"
+  },
+  {
+   "label": "Counsel for the Plaintiffs",
+   "value": "Ms K O’Gorman SC with Mr A Campbell and Ms E Smith"
+  },
+  {
+   "label": "Solicitor for the Plaintiffs",
+   "value": "Ashurst Perkins Coie"
+  },
+  {
+   "label": "Counsel for the First Defendant",
+   "value": "Ms S Zeleznikow with Ms P Banerjee"
+  },
+  {
+   "label": "Solicitor for the First Defendant",
+   "value": "Australian Government Solicitor"
+  },
+  {
+   "label": "Counsel for the Second Defendant",
+   "value": "Mr C Tran with Ms K Renehan"
+  },
+  {
+   "label": "Solicitor for the Second Defendant",
+   "value": "Australian Government Solicitor"
+  },
+  {
+   "label": "Counsel for the Third Defendant",
+   "value": "Mr J Gray"
+  },
+  {
+   "label": "Solicitor for the Third Defendant",
+   "value": "MinterEllison"
+  },
+  {
+   "label": "Counsel for the Fourth and Seventh Defendants",
+   "value": "The Fourth and Seventh Defendants did not appear"
+  },
+  {
+   "label": "Counsel for the Fifth and Sixth Defendants",
+   "value": "The Fifth and Sixth Defendants filed submitting notices"
+  }
+ ],
+ "contents": [],
+ "corrigenda": [],
+ "orders": [
+  {
+   "file_number": "VID441/2026",
+   "parties": [
+    {
+     "name": "ANDREW JAMES ABERCROMBIE",
+     "role": "First Plaintiff"
+    },
+    {
+     "name": "THE ABERCROMBIE GROUP PTY LTD (ACN 005 862 484)",
+     "role": "Second Plaintiff"
+    },
+    {
+     "name": "TAKEOVERS PANEL",
+     "role": "First Defendant"
+    },
+    {
+     "name": "AUSTRALIAN SECURITIES AND INVESTMENTS COMMISSION",
+     "role": "Second Defendant"
+    },
+    {
+     "name": "HUMM GROUP LIMITED (ACN 122 574 583) (and others named in the Schedule)",
+     "role": "Third Defendant"
+    }
+   ],
+   "judges": [
+    "SARAH C DERRINGTON J"
+   ],
+   "date": "2026-12-08",
+   "date_raw": "8 December 2026",
+   "orders": [
+    {
+     "label": "1.",
+     "text": "The amended originating application filed on 16 June 2026 be dismissed.",
+     "level": 0
+    },
+    {
+     "label": "2.",
+     "text": "Within 14 days of the date of this Order, any party who wishes to do so may file short written submissions addressing the question of costs.",
+     "level": 0
+    }
+   ],
+   "headings": [
+    "ORDERS",
+    "THE COURT ORDERS THAT:"
+   ],
+   "note": "Note: Entry of orders is dealt with in Rule 39.32 of the Federal Court Rules 2011."
+  }
+ ],
+ "reasons": {
+  "preamble": [],
+  "paragraphs": [
+   {
+    "n": 1,
+    "headings": [
+     "Introduction"
+    ],
+    "text": "At its core, this proceeding concerns a confidential, non-binding indicative offer made by Credit Corp Group Limited on 19 November 2025 to acquire all shares in Humm Group Limited. In an application made to the Takeovers Panel on 26 January 2026, Akat Investments Pty Ltd, a shareholder in Humm, raised concerns about the conduct of Humm’s Board of Directors in relation to this offer and the acquisition by Mr Andrew Abercrombie of shares in Humm immediately following the announcement of the offer to the market.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 2,
+    "headings": [
+     "Introduction"
+    ],
+    "text": "By an amended originating application filed on 16 June 2026, the plaintiffs challenge a declaration of unacceptable circumstances made by the Takeovers Panel under s 657A of the Corporations Act 2001 (Cth) (Corporations Act) in relation to affairs of Humm, and the consequential orders made under s 657D.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 3,
+    "headings": [
+     "Introduction"
+    ],
+    "text": "For the reasons that follow, the application must be dismissed.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 4,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "Mr Abercrombie is the sole director and shareholder of the second plaintiff (TAG). He was, until 11 May 2026, also a director of the third defendant (Humm), a publicly listed financial services company. Mr Abercrombie and his associates (including TAG) currently own 29.55% of the issued shares in Humm.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 5,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "On 23 June 2025, TAG made a non-binding indicative offer (TAG Proposal) to acquire, by scheme of arrangement, 100% of the shares in Humm that it did not already own for $0.58 per share. Humm publicly announced the offer on 25 June 2025 and disclosed that an independent board committee (comprising all of Humm’s directors at the time except Mr Abercrombie) had been formed to consider and respond to it.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 6,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "The fifth defendant, Mr Jeremy Raper commenced acquiring shares in Humm the following day.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 7,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "On that same date, the independent board committee considering the TAG Proposal received a valuation of Humm’s shares from Flagstaff Partners, an expert valuer, which presented the underlying value of Humm’s shares as being above the $0.72 to $0.77 per share later offered by Credit Corp.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 8,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "Humm publicly announced the withdrawal of TAG’s offer on 6 November 2025.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 9,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "On 19 November 2025, Credit Corp made a confidential, non-binding indicative offer (Credit Corp Proposal) to acquire 100% of the shares in Humm by either:\n(1) a scheme of arrangement at $0.77 per share; or\n(2) an off-market takeover offer at $0.72 per share, conditional upon acceptances of at least 50.1% of the total shares on issue.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 10,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "On 21 November 2025, the Board met with Humm’s solicitors to discuss the Credit Corp Proposal. At this meeting, the Board resolved, on advice from the solicitors, that it was unnecessary to constitute an independent board committee to consider the Credit Corp Proposal and reserved the question of whether to recommend any proposal ultimately negotiated with Credit Corp.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 11,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "On 15 December 2025, Mr Raper and Sandhurst Trustees Ltd as custodian for Collins St Value Fund lodged a notice under s 203D of the Corporations Act of an intention to move resolutions at an extraordinary general meeting (EGM) to remove Mr Abercrombie, Mr Robert Hines and Mr Andrew Darbyshire as directors of Humm, alongside any other director appointed on or after 15 December 2025, and to appoint Mr Raper and Mr Gary Sladden as directors in their place (the s 203D Notice).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 12,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "Humm publicly announced the s 203D Notice and the Credit Corp Proposal on 17 December 2025 (the 17 December Announcement). The 17 December Announcement provided details of the Credit Corp Proposal and stated that:\nThe [Humm] Board, with the assistance of its financial and legal advisers, is carefully evaluating Credit Corp’s proposal. Directors are committed to acting in the best interests of all [Humm] shareholders and are open to supporting a proposal that they believe represents appropriate value for shareholders. The Board is prepared to work constructively with Credit Corp to see if a proposal can be developed that it is prepared to recommend for consideration by the shareholders.\n…\nThe [Humm] Board wishes to emphasise the following:\n• The proposal is non-binding and incomplete. Credit Corp has expressly stated that the proposal does not constitute a proposal to make a takeover bid for the purposes of the Corporations Act;\n• The proposal is subject to numerous conditions, including satisfactory completion of due diligence, final Credit Corp Board approval, negotiation of binding transaction documents, unanimous recommendation by [Humm]’s Independent Board Committee, regulatory approvals and finalisation of Credit Corp’s financing arrangements; and\n• No binding agreement exists between [Humm] and Credit Corp, and there is no certainty that any transaction will proceed.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 13,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "After publication of the 17 December Announcement, between 17 and 19 December 2025, TAG acquired 15 million shares in Humm pursuant to the “creep” exception in s 611 of the Corporations Act (December Acquisitions).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 14,
+    "headings": [
+     "Background and Procedural History",
+     "Factual Background"
+    ],
+    "text": "On 19 December 2025, Mr Raper and Collins St Value Fund issued a notice of an EGM pursuant to s 249F of the Corporations Act, to take place on 19 February 2026 for the purpose of considering the proposed resolutions in the s 203D Notice (EGM Resolutions).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 15,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "On 26 January 2026, Akat made an application to the Takeovers Panel for a declaration of unacceptable circumstances under s 657C(2) of the Corporations Act in relation to the affairs of Humm. An Initial Panel of the Takeovers Panel was constituted to perform the Panel’s functions in relation to the application.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 16,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "The Initial Panel made interim orders on 17 February 2026 adjourning the EGM.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 17,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "On 26 February 2026, Humm provided a voluntary undertaking to establish an independent board committee to consider the Credit Corp Proposal in lieu of the Initial Panel making a declaration of unacceptable circumstances with respect to insider participation and management of conflicts of interest. In accordance with this undertaking, Humm established an independent board committee to consider the Credit Corp Proposal on 5 March 2026.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 18,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "On 4 March 2026, the Initial Panel wrote to the parties advising that the proceedings were continuing in relation to matters not addressed by Humm’s undertaking, including in relation to disclosure in the 17 December Announcement and the December Acquisitions.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 19,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "On 17 March 2026, the Initial Panel informed the parties that it had made a declaration of unacceptable circumstances in relation to the affairs of Humm. The Initial Panel made final orders on 10 April 2026. Mr Abercrombie sought review of the Initial Panel’s decision under s 657EA of the Corporations Act. A Review Panel was subsequently constituted to consider the applications for review.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 20,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "On 17 April 2026, the Review Panel informed the parties that it had decided to affirm the declaration of unacceptable circumstances, with minor variations, and attached a copy of the declaration (Review Declaration). The Review Panel made final orders (Review Orders) on 24 April 2026 under ss 657D and 657EA of the Corporations Act, relevantly including an order restricting TAG’s exercising its voting rights attached to the shares it holds in Humm for a specified time period (Voting Restriction Order).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 21,
+    "headings": [
+     "Background and Procedural History",
+     "Takeovers Panel Proceedings"
+    ],
+    "text": "On 29 May 2026, the Review Panel gave written reasons for the Review Declaration and Review Orders (Reasons).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 22,
+    "headings": [
+     "Background and Procedural History",
+     "Review Proceedings"
+    ],
+    "text": "This proceeding was initially commenced by the plaintiffs on 6 May 2026 in the High Court in its original jurisdiction. By Order of the same date, Gageler CJ remitted the proceeding to this Court. Consequently, the restriction on jurisdiction in s 659B of the Corporations Act does not apply to this proceeding: Corporations Act s 659B(5); Judiciary Act 1903 (Cth) s 44(3).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 23,
+    "headings": [
+     "Background and Procedural History",
+     "Review Proceedings"
+    ],
+    "text": "The Takeovers Panel filed written submissions addressing aspects of its powers and procedures, consistent with the principle in R v Australian Broadcasting Tribunal; Ex parte Hardiman [1980] HCA 13; 144 CLR 13 at 35-36. Mr Raper and Credit Corp filed submitting notices, save as to costs. At the hearing of the matter, Counsel for Humm indicated that it would submit to any order of the Court, including as to costs. Akat and Collins St Value Fund did not file an appearance in the proceeding and did not appear at the hearing. Consequently, the Australian Securities and Investments Commission (ASIC) was the only effective contradictor. ASIC gave submissions in this proceeding for the benefit of the Court and did not take a position on the merits of the matter.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 24,
+    "headings": [
+     "The Takeovers Panel",
+     "Statutory Regime"
+    ],
+    "text": "Chapter 6 of the Corporations Act regulates the acquisition of shares and certain conduct in the context of takeovers. The purposes of the Chapter, which include the principles commonly referred to as the “Eggleston principles”, are set out in s 602 as follows:\nThe purposes of this Chapter are to ensure that:\n(a) the acquisition of control over:\n(i) the voting shares in a listed company, or an unlisted company with more than 50 members; or\n(ii) the voting shares in a listed body (other than a notified foreign passport fund); or\n(iii) the voting interests in a listed registered scheme;\ntakes place in an efficient, competitive and informed market; and\n(b) the holders of the shares or interests, and the directors of the company or body or the responsible entity for the scheme:\n(i) know the identity of any person who proposes to acquire a substantial interest in the company, body or scheme; and\n(ii) have a reasonable time to consider the proposal; and\n(iii) are given enough information to enable them to assess the merits of the proposal; and\n(c) as far as practicable, the holders of the relevant class of voting shares or interests all have a reasonable and equal opportunity to participate in any benefits accruing to the holders through any proposal under which a person would acquire a substantial interest in the company, body or scheme; and\n(d) an appropriate procedure is followed as a preliminary to compulsory acquisition of voting shares or interests or any other kind of securities under Part 6A.1.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 25,
+    "headings": [
+     "The Takeovers Panel",
+     "Statutory Regime"
+    ],
+    "text": "The Takeovers Panel was established under s 171 of the Australian Securities and Investments Commission Act 1989 (Cth) and is continued in existence by s 261 of the Australian Securities and Investments Commission Act 2001 (Cth) (ASIC Act). Its members are appointed on recommendation from the Treasurer, who must be satisfied that the person is qualified for the appointment by virtue of their knowledge of, or experience in, one or more of business, administration of companies, financial markets, financial products and financial services, law, economics and accounting: ASIC Act s 172.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 26,
+    "headings": [
+     "The Takeovers Panel",
+     "Statutory Regime"
+    ],
+    "text": "Pursuant to s 657A(1) of the Corporations Act, the Takeovers Panel may declare circumstances to be unacceptable, and may do so “whether or not the circumstances constitute a contravention of a provision of this Act”. Subsection 2 limits that power as follows:\n(2) The Takeovers Panel may only declare circumstances to be unacceptable circumstances if it appears to the Takeovers Panel that the circumstances:\n(a) are unacceptable having regard to the effect that the Takeovers Panel is satisfied the circumstances have had, are having, will have or are likely to have on:\n(i) the control, or potential control, of the company or another company; or\n(ii) the acquisition, or proposed acquisition, by a person of a substantial interest in the company or another company; or\n(b) are otherwise unacceptable (whether in relation to the effect that the Takeovers Panel is satisfied the circumstances have had, are having, will have or are likely to have in relation to the company or another company or in relation to securities of the company or another company) having regard to the purposes of this Chapter set out in section 602; or\n(c) are unacceptable because they:\n(i) constituted, constitute, will constitute or are likely to constitute a contravention of a provision of this Chapter or of Chapter 6A, 6B or 6C; or’\n(ii) gave or give rise to, or will or are likely to give rise to, a contravention of a provision of this Chapter or of Chapter 6A, 6B or 6C.\nThe Takeovers Panel may only make a declaration under this subsection, or only decline to make a declaration under this subsection, if it considers that doing so is not against the public interest after taking into account any policy considerations that the Takeovers Panel considers relevant.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 27,
+    "headings": [
+     "The Takeovers Panel",
+     "Statutory Regime"
+    ],
+    "text": "In exercising the power under s 657A to make a declaration, the Takeovers Panel must have regard to, among other things, the purposes set out in s 602, and may have regard to any other matters it considers relevant: Corporations Act s 657A(3).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 28,
+    "headings": [
+     "The Takeovers Panel",
+     "Statutory Regime"
+    ],
+    "text": "The Takeovers Panel has the power to make any order that it thinks appropriate, including remedial orders: s 657D(2). “Remedial order” is defined in s 9 of the Corporations Act as an order that “restrains a person from exercising any voting or other rights attached to securities”. It is a precondition to the exercise of the power to make orders under s 657D that a declaration of unacceptable circumstances has been made by the Takeovers Panel: Corporations Act s 657D(1).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 29,
+    "headings": [
+     "The Takeovers Panel",
+     "Statutory Regime"
+    ],
+    "text": "A review panel has the same power as the initial panel to make a declaration under s 657A, or an order under s 657D: s 657EA(4). This is a de novo review: Eastern Field Developments Ltd v Takeovers Panel [2019] FCA 311; 135 ACSR 580 at [181]; Glencore International AG v Takeovers Panel [2005] FCA 1290; 220 ALR 495 at [10].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 30,
+    "headings": [
+     "The Takeovers Panel",
+     "The Role of the Takeovers Panel"
+    ],
+    "text": "A comprehensive history of the development of Takeovers Panel legislation is found in Eastern Field Developments at [84]-[89].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 31,
+    "headings": [
+     "The Takeovers Panel",
+     "The Role of the Takeovers Panel"
+    ],
+    "text": "The Takeovers Panel does not exercise judicial power in making a declaration of unacceptable circumstances under s 657A or consequential orders under s 657D: Attorney-General (Cth) v Alinta [2008] HCA 2; 233 CLR 542.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 32,
+    "headings": [
+     "The Takeovers Panel",
+     "The Role of the Takeovers Panel"
+    ],
+    "text": "In Queensland North Australia Pty Ltd v Takeovers Panel [2015] FCAFC 68; 230 FCR 150, the Full Court described the role of the Panel as follows (at [99]-[101], referring to the decision of Collier J at first instance in Queensland North Australia Pty Ltd v Takeovers Panel [2014] FCA 591; 100 ACSR 358):\nAs the primary judge noted, the role of the Panel as a specialist expert administrative body, its powers and duties under the Corporations Act, and the nature of the matters with which it deals all heavily impact upon its approach to decision-making.\nThe Panel did make findings of fact, but such findings of fact made by the Panel were closely intertwined with value judgments and opinions reached by the Panel as an expert body in relation to the legal rights and obligations of parties.\nThe Panel was considering an application for a declaration of unacceptable circumstances in which it was alleged that QNA had acquired a relevant interest in voting shares in contravention of s 606 of the Corporations Act, and against a background where QNA had also failed to progress a takeover bid for the remaining shares in the company. This is a matter of judgment for the Panel in light of the material before it including the submissions of the parties.\n(Emphasis added.)",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 33,
+    "headings": [
+     "The Takeovers Panel",
+     "The Role of the Takeovers Panel"
+    ],
+    "text": "In Eastern Field Developments, McKerracher J made the following observations concerning a decision of the Takeovers Panel (at [11]):\nIn considering this application for judicial review, regard is had to the experience of the Takeovers Panel members in evaluating the takeovers process. The legislature in this instance has conferred on the Takeovers Panel specialist expertise with particularly wide discretion to decide whether unacceptable circumstances exist and what relief to award, if any. The orders made by the Initial Panel were unanimous (each of the three member panel agreeing). The Review TP Decision was by majority 2:1. So while deference to the expertise is always appropriate, the closeness of the outcome indicates that highly experienced minds may also reasonably differ.\n(Emphasis added.)",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 34,
+    "headings": [
+     "Grounds of Review"
+    ],
+    "text": "By its amended originating application, the plaintiffs sought judicial review of the Review Declaration and Review Orders on five grounds:\nGround 1: The Panel’s Declaration that each or any of the circumstances in [52] to [56] and [61] to [62] are unacceptable is irrational or legally unreasonable.\nGround 2: The Panel’s Declaration was beyond power because s 657A(2)(a)(i) of the Corporations Act does not, on its proper construction, empower the Panel to ensure “an efficient, competitive and informed market” by attempting to change the outcomes of votes at shareholders’ meetings, in particular when the subject matter of the resolutions do not concern a takeover bid.\nGround 3: If Ground 1 or 2 is upheld: the Orders, or in the alternative, the Voting Restriction Order, were beyond power in that the precondition in s 657D(1) of the Corporations Act to the making of the order under s 657D(2) was not capable of being satisfied.\nGround 4: Even if Ground 1 and 2 are not upheld: the Voting Restriction Order is beyond power because s 657D does not empower the Panel to make that order that effects, within the meaning of s 51(xxxi) of the Constitution, an acquisition of property from a person without the provision of just terms.\nGround 6: The Panel’s Declaration is invalid because the Panel constructively failed to exercise its jurisdiction or failed to afford procedural fairness because:\na. in finding (at Reasons [163] and [166]) that it was an unacceptable circumstance for the Humm board to have failed to engage substantively with the Credit Corp Proposal, the Panel ignored, overlooked or misunderstood materials and/or substantial and clearly articulated arguments explaining why it took Humm and Credit Corp 114 days to negotiate and sign a non-disclosure agreement; and/or\nb. in finding (at Reasons [168]) that “it is not against the public interest to make a declaration of unacceptable circumstances” the Panel ignored, overlooked or misunderstood materials and/or substantial and clearly articulated arguments concerning:\ni. the Humm Board announcement of 17 December was reviewed and settled by reputable lawyers and financial advisers and a declaration in those circumstances sends a counterproductive message; and/or\nii. the Panel’s Procedural Rules 2020 prohibiting media canvassing had been breached by the Application to the Panel having been disclosed to the Australian Financial Review, which undermined the integrity of the Panel processes and caused unfair prejudice to other parties.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 35,
+    "headings": [
+     "Grounds of Review"
+    ],
+    "text": "I will deal with each ground in turn.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 36,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "By Ground 1, the plaintiffs seek to establish that the Review Declaration was irrational or legally unreasonable as it concerned the 17 December Announcement and December Acquisitions.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 37,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "The principles applicable to unreasonableness or irrationality challenges were summarised by the Full Court in Vo v Minister for Home Affairs [2019] FCAFC 108; 269 FCR 566 at [43] as follows:\nWhere a complaint is made that there has been jurisdictional error by the Tribunal by reason of a breach of the implied standard of reasonableness in decision-making and the complaint is concerned with factual findings then the following matters pertain:\n(1) the test for unreasonableness is stringent and extremely confined: Minister for Immigration and Border Protection v SZVFW (2018) 264 CLR 541 at [11], [52], [135];\n(2) where reasons have been provided then the reasons are the focal point for assessing whether the decision was unreasonable: Minister for Immigration and Border Protection v Singh (2014) 231 FCR 437 at [46]-[47];\n(3) unreasonableness will not be demonstrated on the basis of a complaint about the weight given to particular evidence or material because determination of the weight to be given to evidence or material is a matter entrusted to the Tribunal: Tran v Minister for Immigration and Multicultural and Indigenous Affairs [2004] FCAFC 297 at [4]-[5];\n(4) it is for the Tribunal to reach conclusions about credibility and unreasonableness is not shown by complaints about credibility findings alone, but may be demonstrated where a finding on credit on an objectively minor matter of fact is used as a basis for rejecting the entirety of the claimant’s evidence (a conclusion to be reached with a high degree of caution): CQG15 v Minister for Immigration and Border Protection (2016) 253 FCR 496 at [40]-[45] and DAO16 v Minister for Immigration and Border Protection (2018) 258 FCR 175 at [30];\n(5) generally speaking, the Tribunal has the authority to reach conclusions about the inferences that might be drawn from particular evidence or material;\n(6) the Tribunal is not required to refer to every piece of evidence placed before it: ETA067 v Republic of Nauru (2018) 92 ALJR 1003 at [13];\n(7) in many instances, by reason of the nature of the Tribunal’s statutory obligation to give reasons, it may be inferred that a failure to refer to a particular matter reflects the Tribunal’s view that it was not material to its decision: Minister for Immigration and Multicultural Affairs v Yusuf (2001) 206 CLR 323 at [5], [69] and Minister for Immigration and Border Protection v SZSRS (2014) 309 ALR 67 at [34] (although the position may be different where there is a failure to consider a factual issue that is an essential integer of a claim or that would be dispositive: Applicant WAEE v Minister for Immigration and Multicultural and Indigenous Affairs (2003) 236 FCR 593 at [47] and ETA067 at [14]);\n(8) mere strong disagreement with factual reasoning does not establish jurisdictional error: Minister for Immigration and Multicultural Affairs v Eshetu (1999) 197 CLR 611 at [40];\n(9) a decision (not just a part of a decision) which lacks an evident and intelligible justification is unreasonable: SZVFW at [10], [82];\n(10) a decision that no reasonable person could have arrived at is one circumstance in which the decision may be unreasonable, but there may be others — the category is not limited to such instances: SZVFW at [10], [59], [82], [89], [133]; and\n(11) there must be an error that is so grave both as to its nature and the significance of its subject matter that it results in a decision that has been reasoned in a manner that it is not authorised: Hossain at [25], [30]-[31].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 38,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "To characterise a decision as “illogical” or “irrational” in a manner sufficient to give rise to jurisdictional error, a party is required to demonstrate that the decision was “one at which no rational or logical decision maker could arrive on the same evidence”: Minister for Immigration and Citizenship v SZMDS [2010] HCA 16; 240 CLR 611 at [130] per Crennan and Bell JJ.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 39,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "A declaration of unacceptable circumstances is an opinion of the Takeovers Panel, insofar as the Panel considers the matters within s 657A(2): Cemex Australia at [104] per Ryan, Jacobson and Foster JJ. There are many authorities outlining the principles applicable to the review of decisions based on an opinion or state of mind of a decision maker: see eg, Djokovic v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2022] FCAFC 3; 289 FCR 21 at [20]-[27]; Minister for Immigration and Multicultural Affairs v Eshetu [1999] HCA 21; 197 CLR 611 at [130]-[137]; Wei v Minister for Immigration and Border Protection [2015] HCA 51; 257 CLR 22 at [33]; Egan v Minister for Home Affairs [2021] FCAFC 85; 285 FCR 648 at [99]. In Eshetu, Gummow J stated at [137] that:\n…. where the criterion of which the authority is required to be satisfied turns upon factual matters upon which reasonable minds could reasonably differ, it will be very difficult to show that no reasonable decision-maker could have arrived at the decision in question.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 40,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "It is important to acknowledge that the Review Declaration and the Reasons “are not to be construed minutely and finely with an eye keenly attuned to the perception of error”: Minister for Immigration and Ethnic Affairs v Wu Shan Liang [1996] HCA 6; 185 CLR 259 at 272 quoting Collector of Customs v Pozzolanic [1993] FCA 456; 43 FCR 280 at 287. The reasons of an administrative decision maker “are meant to inform” and are not to be scrutinised in such a way as to discern inadequacy from the manner in which the reasons are expressed: Wu Shan Liang at 272, citing McAuliffe v Secretary, Department of Social Security (1992) 28 ALD 609 at 616.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 41,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "It should also be recognised that the Review Declaration is not a statement of reasons. The Court should be slow to draw an inference from anything not said in the Review Declaration: Plaintiff M64/2015 v Minister for Immigration and Border Protection [2015] HCA 50; 258 CLR 173 at [25].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 42,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1"
+    ],
+    "text": "It is useful to deal first with the findings concerning the 17 December Announcement (Review Declaration at [52]-[56]) before turning to the findings relating to the December Acquisitions (Review Declaration at [61]-[62]).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 43,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]"
+    ],
+    "text": "At [52] of the Review Declaration, the Review Panel concluded that the 17 December Announcement was misleading and contrary to an efficient, competitive and informed market. The plaintiffs contend that the Review Panel’s conclusions in [53] to [56] were unreasonable in that they each lacked evident and intelligible justification (Minister for Immigration v Li [2013] HCA 18; 249 CLR 332 at [76]), meaning that the overarching conclusion at [52] was itself unreasonable.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 44,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]"
+    ],
+    "text": "ASIC submits that each of the findings in [52] to [56] were reasonably open to the Review Panel and, as such, the unreasonableness and illogicality challenges should be rejected.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 45,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]"
+    ],
+    "text": "As the parties did in their submissions, it is useful to deal separately with each category of impugned paragraphs.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 46,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "At [53] to [55], the Review Declaration states:\n53. The statements in the 17 December Announcement that the Humm board was “carefully evaluating” the Credit Corp Proposal and “willing to engage on the proposal” were misleading. The Panel considers that Humm’s shareholders would have construed the 17 December Announcement as meaning that the Humm board was open to potentially recommending a transaction at the offer prices of the Credit Corp Proposal, particularly in the context of the recent TAG Proposal at $0.58 per share which was significantly below the value of the Credit Corp Proposal at $0.72 and $0.77 per share.\n54. The 17 December Announcement was misleading because it gave the impression that the Humm board was carefully evaluating and was willing to engage on the Credit Corp Proposal when the reality of the situation was, in substance, quite different. The (then) Chair and major shareholder of Humm had already decided to reject the Credit Corp Proposal several weeks earlier and had instructed the company’s financial advisers on 27 November 2025 to tell Credit Corp’s financial advisers that the Humm board would not recommend the Credit Corp Proposal. That message was conveyed to Credit Corp’s financial advisers on 28 November 2025. The Chair and the Chief Executive Officer of Credit Corp wrote to the full board of Humm on 4 December 2025 recording the message that had been conveyed to Credit Corp’s financial advisers—in particular, that the “$0.77 per share scheme offer would not be recommended by the Humm Board”. All the Humm directors received a copy of that letter from Credit Corp. None of the independent directors raised any concerns about the contents of the letter—either with each other or with the (then) Chair of Humm.\n55. The Panel considers that although the Humm board had not as at 17 December 2025 formally resolved that the $0.77 per share offered under the Credit Corp Proposal was not compelling the independent directors of Humm were aware:\n(a) of, and acquiesced to, representations by the Humm Chair and the Humm board’s financial advisers to Credit Corp that the $0.77 per share offered under the Credit Corp Proposal would not be recommended by the Humm board and\n(b) that Mr Abercrombie and his Associated Entities would be unlikely to support the Credit Corp Proposal at the $0.77 per share price offered.\n(Emphasis added.)",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 47,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "As a preliminary matter, the parties differ as to the proper interpretation of [53] to [55]. The plaintiffs treat the findings at [53] as distinct from those contained in [54] to [55]. Conversely, ASIC contends that the paragraphs must be read cumulatively.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 48,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "The disagreement arises in large part from the first sentence of [54]. The plaintiffs contend that this sentence evidences its own finding, being that the Board was carefully evaluating and was willing to engage on the Credit Corp Proposal (Open to Evaluate Statement). On this reading, the balance of [54] to [55] provides evidence for the Open to Evaluate Statement, rather than any findings in [53].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 49,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "I do not accept the plaintiffs’ submissions on this point. To support their reading, the plaintiffs descend into parsing each individual sentence of the Review Declaration, largely in isolation from surrounding sentences and the context. This approach is at odds with the requirement to read the Review Declaration fairly and as a whole. It is also important to acknowledge that the Review Declaration is not a statement of reasons and should not be read as such.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 50,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "It is true that [53] to [55] of the Review Declaration would have benefited from more precise expression. So much was acknowledged by Counsel for ASIC at the hearing. Nevertheless, the infelicity in drafting does not justify construing the Review Declaration in such a strict manner. The language used in the first sentences of [53] and [54], although not identical, clearly provides a link between the paragraphs; they are plainly directed to the same end. This approach is supported by the Reasons, which consider the paragraphs together under the same heading – Statements that the Humm board was “carefully evaluating” and “willing to engage”.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 51,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "The paragraphs have a logical progression. The language said to be misleading is identified first, followed by the representation said to be conveyed by the language. Paragraphs 54 and 55 then outline why that representation is misleading.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 52,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "The plaintiffs submit that [53] evidences two findings of the Review Panel: first, that the 17 December Announcement conveyed to shareholders that the Board was “open to potentially recommending a transaction at the offer prices of the Credit Corp Proposal” (Open to the Price Proposal Representation); and secondly, that the statements contained in the 17 December Announcement that the Board was “carefully evaluating” the Credit Corp Proposal and “willing to engage” with Credit Corp regarding a proposal were therefore misleading. The plaintiffs contend that it was not reasonably open to the Review Panel to conclude that the 17 December Announcement conveyed the Open to the Price Proposal Representation and, even if the Open to the Price Proposal Representation was conveyed by the announcement, it was not rational for the Panel to conclude that the specified terms of the 17 December Announcement were misleading. They advance three arguments in support of this submission.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 53,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "First, they argue that the Review Panel ignored statements made in the 17 December Announcement that the Board was “open to supporting a proposal that they believe represents appropriate value for shareholders” and that they were prepared to work with Credit Corp to see if “a proposal can be developed”. The plaintiffs submit that these statements made clear that no Open to the Price Proposal Representation was made, but that the Board was instead open to only potentially recommending a transaction at offer prices that Credit Corp were yet to offer if the Board was satisfied that, once developed, such a proposal represented appropriate value for shareholders.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 54,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "The language of the 17 December Announcement cannot bear such a strained reading. Why else would the Board have said that it “has informed Credit Corp that it is willing to engage” on the Credit Corp Proposal unless it was attempting to convey that it was open to potentially recommending a transaction at the offer price and had “offered to provide due diligence” to progress the proposal?",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 55,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "Secondly, the plaintiffs submit that the Review Panel’s finding that the Open to the Price Proposal Representation was made rested on the false supposition that a non-binding indicative proposal warranted a conclusive response, as if the offer was final and binding.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 56,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "There is no basis for imputing to the Panel such a supposition. It is neither inconsistent, nor illogical, for a statement that a non-binding indicative proposal has been received to sit alongside a statement that a Board is willing to engage on such a proposal. No error can be identified in the Panel’s finding that the Open to the Price Proposal Representation was made, while also acknowledging, as the Panel did, that the proposal was non-binding and indicative.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 57,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "Thirdly, the plaintiffs argue that the Panel’s reliance on the TAG Proposal offer prices in [53] was illogical because that Proposal cannot change the express words of the 17 December Announcement and, in any event, the reference to the TAG Proposal was isolated from the context, specifically the trading price of Humm shares at the times of the respective offers and that the TAG Proposal had been withdrawn. The plaintiffs do not say how an analysis of these facts would have transformed the Review Panel’s reliance on the TAG Proposal into “logical” reliance. Clearly, the Review Panel took into account that the Credit Corp Proposal was higher than the TAG Proposal, and thus potentially more attractive. Express consideration of Humm’s trading price at the date of receipt of the Credit Corp Proposal would have revealed that Proposal to be higher also than the trading price, and therefore, again, potentially more attractive. The same might be said had there been express consideration of withdrawal of the TAG Proposal – because there was no longer any competing offer, however unattractive that might have been. This context would also have been known to shareholders and, as ASIC submits, nothing in the announcement says that the offer price is unacceptable. It was not illogical for the Panel to consider how shareholders would have construed the 17 December Announcement in light of the TAG Proposal.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 58,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "Turning to [54] to [55] of the Review Declaration, the plaintiffs assert that these paragraphs contain two findings, which they argue are distinct from the reasoning in [53]: first, that the 17 December Announcement conveyed only the Open to Evaluate Statement; and secondly, that the Open to Evaluate Statement was inaccurate because the reality “was, in substance, quite different”. For the reasons provided above, the Open to Evaluate Statement cannot be treated as a distinct impression or representation conveyed by the 17 December Announcement. In any event, there was ample material before the Review Panel to support a finding that the offer prices would not be recommended by the Board. That material, as referred to at [54], included the then Humm Chair’s instructions to its financial advisers on 27 November 2025 to tell Credit Corp’s financial advisers that the Board would not recommend the Proposal, followed by the Chair and Chief Executive Officer’s letter to the full Board on 4 December 2025 conveying the same message.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 59,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "The plaintiffs argue that the Review Panel mischaracterised that material because the evidence was not to the effect that the Humm Board was unequivocally closed to engaging with the Credit Corp Proposal, merely that “77c” was a “non-starter” and that it “[w]ould like to explore whether there are avenues by which Credit Corp can get to ‘materially’ higher value”. Such a contention does not assist the plaintiffs because, as the Review Panel found, the 17 December Announcement did not convey that the Proposal was a “non-starter”; it conveyed that the Board was “open to engaging with the Proposal” – which was 77c. The plaintiffs’ submission that the representations made in the 17 December Announcement were “demonstrably true” could only be accepted on the basis that they may have been “true” for those on the Humm Board who were “in the know”.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 60,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [53] to [55]"
+    ],
+    "text": "There is nothing unreasonable or illogical about the Review Panel’s findings at [52] to [55].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 61,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "At [56] of the Review Declaration, the Review Panel stated:\nThe 17 December Announcement was misleading by omission because it did not disclose that on 21 November 2025 the board of Humm (chaired by Mr Abercrombie) had decided that no independent board committee would be created in relation to the Credit Corp Proposal and therefore a condition of the Credit Corp Proposal could not be satisfied (namely, the unanimous recommendation of the Credit Corp Proposal by Humm’s IBC).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 62,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "The plaintiffs submit that characterising the 17 December Announcement as “misleading by omission” was illogical because there is no explanation as to why the Board’s decision to not create, at that point in time, an independent board committee was consequential on the outcome of the Credit Corp Proposal. As was put by Counsel for the plaintiffs, there was no logical answer to the “So what?” question; so what if the Board had not disclosed that no independent board committee would be created?",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 63,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "Some assistance in answering this question is provided by the Reasons at [134] to [135], which state:\nMr Abercrombie submitted that “no-one could reasonably be misled by the omission of any reference to an IBC not being established because it was clear, by reading the announcement, that one had not been established”. We do not agree. The 17 December Announcement, in referring to the Credit Corp Proposal being “subject to numerous conditions, including…unanimous recommendation by hummgroup’s Independent Board Committee…” implies, without clarification, that Humm has, or is likely to, establish an independent board committee. The background of the recent TAG Proposal and that an independent board committee was established to consider the TAG Proposal supports this implication.\nIn any event, the 17 December Announcement does not address the crucial point that a failure to establish an independent board committee has the effect that a condition to the Credit Corp Proposal could not be satisfied (namely, the unanimous recommendation of the Credit Corp Proposal by Humm’s IBC). Mr Abercrombie submitted that “if in due course, the full Board had decided to recommend the transaction, the IBC condition would have been satisfied in substance”. This submission did not reduce or remove our concerns. Against the background of Humm’s consideration of the TAG Proposal (and Mr Abercrombie’s involvement in that proposal), we do not consider it is reasonable to assume that the recommendation of the full Board would satisfy the condition “in substance” or that Credit Corp would waive the IBC condition. As was evident from Credit Corp’s submissions to the initial Panel (see paragraph 52), Mr Abercrombie’s involvement in the deliberations regarding the Credit Corp Proposal was clearly a matter of importance to Credit Corp. We have made minor revisions to paragraph 56 of the Declaration to make this point clear.\n(Emphasis added.)",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 64,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "The plaintiffs pointed to two features of these paragraphs which they say attempted to answer, albeit unsuccessfully, the “So what?” question.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 65,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "The first was the finding that the 17 December Announcement implied Humm had, or was likely to, establish an independent board committee. This implication arises, according to the Reasons, because of the statement that the Credit Corp Proposal was subject to numerous conditions, one of which was recommendation by a Humm independent board committee. The second was the failure to address the fact that a listed condition to the Credit Corp Proposal could not be satisfied where the Board had already decided not to create an independent board committee.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 66,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "More specifically, the plaintiffs distinguish between acknowledging the existence of conditions and addressing the fulfilment of those conditions. The plaintiffs argued that the 17 December Announcement was directed to the former and was not intended to convey a position with respect to the latter. So much can be accepted, unless there has already been a peremptory strike in relation to one of the conditions. That was the case here, as the Review Panel found.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 67,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "17 December Announcement – [52] to [56]",
+     "The findings at [56]"
+    ],
+    "text": "It was clearly misleading to “emphasise” that the Credit Corp Proposal would, inter alia, be subject to a “unanimous recommendation by [Humm’s] Independent Board Committee” when the Board had determined not to stand up such a committee. The Proposal’s status as non-binding and indicative is irrelevant to whether the omission was misleading. The 17 December Announcement could have omitted any reference to the Proposal’s being scrutinised by an independent board committee; having announced that it would be subject to such scrutiny, the Proposal’s current status was irrelevant.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 68,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "The plaintiffs challenge the Review Panel’s findings at [61]-[62] that the December Acquisitions were unacceptable.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 69,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "As clarified by the Reasons at [155] and [157], and accepted by ASIC in its reply submissions, the findings in [61] and [62] constituted two separate bases for characterising the December Acquisitions as unacceptable.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 70,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "At [157] to [158] of the Reasons, the Review Panel clarifies the basis for the findings in [62] of the Review Declaration. Specifically, the Review Panel states that the December Acquisitions “were made where we consider the market was generally not fully informed of all relevant information in relation to the Credit Corp Proposal, and accordingly we did not consider it appropriate for Mr Abercrombie to be trading in the circumstances” and that “to trade in this market in the circumstances…seriously undermines an efficient, competitive and informed market”.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 71,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "The plaintiffs submit that there was nothing logically capable of being characterised as “unacceptable” about the December Acquisitions in light of the functions and purposes of the Takeovers Panel.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 72,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "The first sentence of [61] reads: “The Panel also considers that the December Acquisition have an effect on the Credit Corp Proposal, because the December Acquisitions increased the difficulty in Credit Corp obtaining effective control of Humm through acceptances of the Alternative Credit Corp Bid.” The plaintiffs contend that this finding is illogical because the acquisition of additional shares by an existing shareholder, who opposes acceptance of the takeover offer and therefore wants to make it more difficult for the offeror, is not logically capable of being “unacceptable”.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 73,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "The plaintiffs challenge the second sentence of [61] on essentially the same basis. That sentence reads: “The Panel also considers that the December Acquisitions may have an effect on the EGM and the outcome of that meeting will likely have an effect on the progression of the Credit Corp Proposal.”",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 74,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "ASIC submits that [61] is “not…identifying circumstances which the [Review] Panel considered to be unacceptable when taken in isolation”. It submits that [61] sets out part of the circumstances (together with those identified in [62]), which led the Review Panel to conclude that Mr Abercrombie’s acquisition of shares in December 2025 was contrary to an efficient, competitive and fair market.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 75,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "I agree. The plaintiffs’ submission resorts to unacceptable parsing of the Review Panel’s reasons. When [61] is read in the context of the reasons as a whole, and particularly the matters set out at [62], there is nothing illogical or unreasonable about the Panel’s conclusion that it was unacceptable for Mr Abercrombie to acquire the shares that would make the progress of the Credit Corp Proposal more difficult in circumstances where he was not merely an existing shareholder who opposed the takeover, but was a shareholder intimately involved in the misleading conduct discussed above.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 76,
+    "headings": [
+     "Grounds of Review",
+     "Ground 1",
+     "December Acquisitions – [61] to [62]"
+    ],
+    "text": "Ground 1 cannot succeed.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 77,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "By Ground 2, the plaintiffs contend that the Review Declaration was beyond power because, on its proper construction, s 657A(2)(a)(i) of the Corporations Act does not empower the Takeovers Panel to exert control over the outcomes of votes at shareholders’ meetings, in particular when the subject matter of the resolutions do not concern a takeover bid. They submit this ground is most accurately characterised as the Review Panel having made an error of law, in misapplying s 657A(2)(a), or having had regard to an irrelevant consideration in exercising its power under s 657A(1). Two issues arise for consideration under this ground. First, whether the Review Panel was satisfied that the December Acquisitions had the requisite effect. Secondly, whether the Review Panel considered the circumstances to be unacceptable at the relevant time.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 78,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "This ground impugns the second sentence of [61] of the Review Declaration, which reads: “The Panel also considers that the December Acquisitions may have an effect on the EGM and the outcome of that meeting will likely have an effect on the progression of the Credit Corp Proposal.”",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 79,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "This is explicated by [155] of the Reasons, which states:\n155. Applying our commercial judgement, we consider that the December Acquisitions have an effect on the Credit Corp Proposal, because the December Acquisitions:\n(a) increased the difficulty in Credit Corp obtaining effective control of Humm through acceptances of the Alternative Credit Corp Bid and\n(b) may have an effect on the EGM and the outcome of that meeting (and the resultant composition of the Humm board) will likely have an effect on the progression of the Credit Corp Proposal, noting that the EGM proposes resolutions to remove directors of the Humm board, the very persons charged with decision making responsibility in relation to the Credit Corp Proposal.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 80,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "As a preliminary matter, the parties again differ as to the correct interpretation of these findings. The plaintiffs assert that there are two effects identified: the effect on the acceptances of the “Alternative Credit Corp Bid”; and the effect on the EGM, which in turn may have an effect on the progression of the Credit Corp Proposal. ASIC, accepting that there is ambiguity in the drafting, contends that the better reading is that there is a single finding of effect, supported by two reasons.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 81,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "As addressed above, the Review Declaration is not a statement of reasons and should not be treated as such: Plaintiff M64/2015 at [25]. The Review Declaration and Reasons are “not to be scrutinised upon over-zealous judicial review by seeking to discern whether some inadequacy may be gleaned from the way in which the reasons are expressed”: Wu Shan Liang at 272. As can plainly be seen from the language of the Reasons, the Review Panel was concerned with the effect of the December Acquisitions on the Credit Corp Proposal. There were two matters that could be affected by the December Acquisitions. There is no error in this reasoning process.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 82,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "Turning to the plaintiffs’ contentions.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 83,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "For ease of reading, it is useful to repeat the language of s 657A(2)(a)(i) of the Corporations Act:\n(2) The Takeovers Panel may only declare circumstances to be unacceptable circumstances if it appears to the Takeovers Panel that the circumstances:\n(a) are unacceptable having regard to the effect that the Takeovers Panel is satisfied the circumstances have had, are having, will have or are likely to have on:\n(i) the control, or potential control, of the company or another company; …",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 84,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "The first issue raised by the plaintiffs is that the effect findings do not satisfy the requirements in s 657A(2)(a) because they were “too remote”. The Review Panel found the December Acquisitions “may have an effect on” the EGM, the outcome of which “will likely have an effect on” the Credit Corp Proposal. The success of this argument is premised on [155(b)] of the Reasons being an independent effect. As has already been discussed, this is not the case. The Review Panel found that the December Acquisitions “have an effect” on the Credit Corp Proposal, which satisfies the requirements of s 657A(2)(a)(i).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 85,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "The second issue raised by the plaintiffs is a temporal one. The plaintiffs submit that the Review Panel, in conducting a de novo review, is required to consider the unacceptability of circumstances at the time of conducting the de novo review. It points to the language of s 657A(2)(a), which allows the Panel to declare that the circumstances “are unacceptable”. The plaintiffs note that at the time the Review Declaration was made an independent board committee had been established to consider the Credit Corp Proposal, meaning that the Board no longer had decision-making responsibility in relation to the Credit Corp Proposal, contrary to the finding at [155(b)].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 86,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "An important distinction must be drawn between the circumstances and their effect. In Queensland North Australia, the Full Court stated at [50]:\nThere is a clear delineation between the circumstances and the effect that they have had, are having, will have or are likely to have on the control or potential control of the company or the acquisition, or proposed acquisition, of a substantial interest in the company: s 657A(2)(a)(i) and (ii). Relevantly, in this case it is the effect of the circumstances which rendered them unacceptable circumstances.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 87,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "The construction contended for by the plaintiffs is not supported by the language of the statute. The circumstances are deemed unacceptable by reference to their effect, which may be an effect the circumstances “have had” in the past. To require the “unacceptability” to exist at the time of the Panel’s decision would be at odds with the ability to have reference to any past effect. A change in the circumstances will not alter the unacceptability of the past effect of the circumstances. It is the role of the Panel to determine that the circumstances are unacceptable at the time it exercises the discretion under s 657A(2). That is the extent of the relevance of any present unacceptability; the Panel must be satisfied of the unacceptability at the time of making its decision. This is necessarily done by reference to a circumstance which arose in the past, and which may have had a past effect.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 88,
+    "headings": [
+     "Grounds of Review",
+     "Ground 2"
+    ],
+    "text": "Ground 2 cannot succeed.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 89,
+    "headings": [
+     "Grounds of Review",
+     "Ground 3"
+    ],
+    "text": "Ground 3 is as follows:\nIf Ground 1 or 2 is upheld, the Final Orders, or in the alternative, the Voting Restriction Order, were beyond power in that the precondition in s 657D(1) of the Corporations Act to the making of the order under s 657D(2) was not capable of being satisfied.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 90,
+    "headings": [
+     "Grounds of Review",
+     "Ground 3"
+    ],
+    "text": "The making of a valid declaration is a precondition to the Takeovers Panel exercising its power to make orders under s 657D(2) of the Corporations Act. Should the Review Declaration be invalidated, the Review Orders, including the Voting Restriction Order, are without basis and beyond power. So much was accepted by ASIC in its submissions.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 91,
+    "headings": [
+     "Grounds of Review",
+     "Ground 3"
+    ],
+    "text": "In circumstances where the plaintiffs have not succeeded on Grounds 1 or 2, Ground 3 consequently fails.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 92,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4"
+    ],
+    "text": "The Review Panel made the following Voting Restriction Order:\nTAG must not exercise, and Humm must disregard any exercise of, any voting rights attached to 15 million Humm shares held by TAG before the day that is 6 months after the date of the Disclosure.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 93,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4"
+    ],
+    "text": "By Ground 4, the plaintiffs contend that the Voting Restriction Order is beyond the power conferred on the Panel by s 657D(2) of the Corporations Act because the Order effects an acquisition of property from TAG without just terms, contrary to s 51(xxxi) of the Constitution.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 94,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4"
+    ],
+    "text": "Section 51(xxxi) confers power on the Commonwealth Parliament to make laws “with respect to … [t]he acquisition of property on just terms from any State or person for any purpose in respect of which the Parliament has power to make laws”. As the High Court said in Commonwealth v Yunupingu [2025] HCA 6; 284 CLR 1 at [17]:\n…s 51(xxxi) is construed as the sole source of power to make any law which has the character of a law with respect to an acquisition of property for any purpose in respect of which the Parliament has power to make any law … Abstracted from, or “carve[d] out” of, every other legislative power is accordingly power to make any law that is properly characterised as a law with respect to an acquisition of property within the meaning of s 51(xxxi).\n(Citations omitted.)",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 95,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4"
+    ],
+    "text": "The success of this ground depends on determining whether there was an acquisition of property for the purpose of s 51(xxxi).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 96,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "It is not controversial that a share in a company is personal property (Corporations Act s 1070A(1)) and that the right to vote is an incident of property which may be exercised for the shareholder’s personal advantage.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 97,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "As a grant of legislative power, the terms of s 51(xxxi) are to be construed, in accordance with orthodox principles, “with all the generality which the words used admit” and are to be “given as full and flexible an operation as will cover the objects it was designed to effect”: Yunupingu at [42]; see also Government of the Russian Federation v Commonwealth of Australia [2025] HCA 44; 99 ALJR 1562 at [37].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 98,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "Section 51(xxxi) is directed to “acquisitions” and is not concerned with the extinguishment, modification or deprivation of rights (Russian Federation at [62] citing Mutual Pools & Staff Pty Ltd v The Commonwealth [1994] HCA 9; 179 CLR 155 at 185). When considering an acquisition of property for the purpose of s 51(xxxi), the conferral of the property interest need not correspond precisely with what was taken (Russian Federation at [62], citing Georgiadis v Australian and Overseas Telecommunications Corporation [1994] HCA 6; 179 CLR 297 at 304–305) and an acquisition will be sufficient “however slight or insubstantial it may be” (Russian Federation at [62] quoting Commonwealth v Tasmania (Tasmanian Dam Case) [1983] HCA 21; 158 CLR 1 at 145). An acquisition of property within the meaning of s 51(xxxi) occurs when “an interest in the nature of property is taken from one person and that an interest in the nature of property is conferred on the Commonwealth or another person”: Russian Federation at [27] (emphasis added).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 99,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "The plaintiffs contend that, while other Humm shareholders do not directly acquire the specific voting rights held by TAG, they obtain an increased proportionate value or power of voting rights with respect to the shares they own, and that this is sufficient to demonstrate an acquisition within the meaning of s 51(xxxi). That submission cannot be accepted.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 100,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "In the present case, the Voting Restriction Order did not result in an interest in the nature of property being taken from one person (TAG) and an interest in the nature of property being conferred on any other person. All that the Voting Restriction Order did was prevent TAG from putting its interest (such as it was) to use before a period of 6 months from the date of compliance with Order 1 of the Review Orders had elapsed. The fact that there is an increase in the economic value of, or a power associated with, someone else’s property is not the conferral of “an interest in the nature of property” on that other. The Voting Restriction Order did not effect an acquisition of property.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 101,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "Further, any voting right attached to a shareholding is a right dependent on the articles of the company and so is “not enduring and indefeasible” and is “liable to modification or destruction by special resolution”: Gambotto v WCP Ltd [1995] HCA 12; 182 CLR 432 at 442–443. As such, it falls within that category of property rights that can not necessarily be assumed to mimic the common law right of property. As Gageler J explained in Cunningham v Commonwealth [2016] HCA 39; 259 CLR 536 at [66]:\nThat is to say, susceptibility to alteration or extinguishment by subsequent administrative or legislative action might be a characteristic of the right that is created – “inherent at the time of its creation and integral to the property itself”.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 102,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Acquisition of property"
+    ],
+    "text": "In the present case, at the time Humm was registered, it was an incident of a shareholding in a corporation registered under the Corporations Act that, inter alia, voting rights might be subject to a restriction imposed by the Takeovers Panel pursuant to s 657D. This has been an incident of a shareholding in an Australian corporation since at least the enactment of the Companies (Acquisition of Shares) Act 1980 (Cth) (see s 47(1)(c)).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 103,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Just Terms"
+    ],
+    "text": "Even if that characterisation of voting rights attached to shareholdings is wrong, s 1350(1) of the Corporations Act prevents the invalidation of orders made under s 657D which might effect an acquisition of property other than on just terms. It provides:\n(1) If:\n(a) apart from this section, the operation of this Act would result in the acquisition of property from a person otherwise than on just terms; and\n(b) the acquisition would be invalid because of paragraph 51(xxxi) of the Constitution:\nthe person who acquires the property is liable to pay compensation of a reasonable amount to the person from whom the property is acquired in respect of the acquisition.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 104,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Just Terms"
+    ],
+    "text": "As ASIC submits, this is an example of an “historic shipwrecks clause”, which suffices to ensure the validity of the provisions of the Corporations Act notwithstanding s 51(xxxi) of the Constitution: Telstra Corporation Ltd v Commonwealth [2008] HCA 7; 234 CLR 210 at [41]-[42]; Wurridjal v Commonwealth [2009] HCA 2; 237 CLR 309 at [108], [195]-[197], [324], [462]; Ravbar v Commonwealth [2025] HCA 25; 99 ALJR 1000 at [160]-[162], [265]-[268], [417].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 105,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Just Terms"
+    ],
+    "text": "Given the modern class action and case management practices, the plaintiffs’ submission that it would be impracticable to commence proceedings against every other shareholder in a publicly listed company cannot be accepted.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 106,
+    "headings": [
+     "Grounds of Review",
+     "Ground 4",
+     "Just Terms"
+    ],
+    "text": "Ground 4 cannot succeed.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 107,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6"
+    ],
+    "text": "By Ground 6, the plaintiffs allege that the material or submissions regarding the following three circumstances were ignored, overlooked or misunderstood: (1) the non-disclosure agreement (NDA); (2) involvement of lawyers and financial advisers; and (3) the Panel’s procedural rules prohibiting media canvassing.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 108,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Relevant principles"
+    ],
+    "text": "Where a decision-maker ignored, overlooked or misunderstood relevant facts or materials or a substantial and clearly articulated argument, this may give rise to jurisdictional error: Plaintiff M1/2021 v Minister for Home Affairs [2022] HCA 17; 275 CLR 582 at [27]. Whether material or arguments were considered is a question of fact. The onus lies on the plaintiff to establish on the balance of probabilities that a relevant matter was not considered. In assessing whether there has been a failure to consider, the court undertaking judicial review does not engage in merits review by subsisting its decision for that of an administrative decision-maker: Plaintiff M1/2021 at [26].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 109,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Relevant principles"
+    ],
+    "text": "The Takeovers Panel is required to provide a written statement of its reasons for making a declaration of unacceptable circumstances and for making orders under s 657D: Corporations Act ss 657A(6), 657D(4). The reasons must “set out the findings on material questions of fact and refer to the evidence or other material on which those findings were based”: Acts Interpretation Act 1901 (Cth) s 25D.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 110,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Relevant principles"
+    ],
+    "text": "In determining whether there was a failure to consider a relevant matter, the reasons must be read fairly and not in an unduly critical manner: Jabari v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2023] FCAFC 98; 298 FCR 431 at [55(3)].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 111,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Relevant principles"
+    ],
+    "text": "A finding that a matter was not considered will not be made lightly and must be supported by clear evidence: Jabari at [55(1)]; Carrascalao v Minister for Immigration and Border Protection [2017] FCAFC 107; 252 FCR 352 at [48]. The failure to consider must be of such significance as to warrant the conclusion that the decision-maker has failed to exercise its power: Roberts v Gett [2026] FCAFC 3; 314 FCR 354 at [94].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 112,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Relevant principles"
+    ],
+    "text": "Any established error must also be material, in the sense that, had the breach of the condition not occurred, there is a realistic possibility that the decision in fact made could have been different: LPDT v Minister for Immigration, Citizenship, Migrant Services and Multicultural Affairs [2024] HCA 12; 280 CLR 321 at [30]-[32].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 113,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "NDA"
+    ],
+    "text": "The plaintiffs contend that the Review Panel did not consider certain material and submissions that sought to explain why it took 114 days for Humm to negotiate with Credit Corp and sign an NDA in finding that “in substance, there was very little engagement with the Credit Corp Proposal” (at [163]).",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 114,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "NDA"
+    ],
+    "text": "The Review Panel summarised the submissions made by Humm regarding the NDA process at [161]–[162] of the Reasons as follows:\n161. Humm submitted that the initial Panel’s finding that Humm failed to engage substantively with the Credit Corp Proposal was “contrary to the evidence.” Humm submitted that:\n“On 21 November 2025 the Humm Board determined to engage with Credit Corp subject to the execution of a mutually acceptable confidentiality deed and the provision by Humm’s financial advisers of an initial draft of the deed to Credit Corp’s advisers as early as 5 December 2025. Since then, Humm engaged continuously with Credit Corp. Extensive negotiations and communications occurred over the period 5 December 2025 and 27 February 2026 when the Panel accepted Humm’s undertaking, culminating in the execution of an NDA on 13 March 2026.”\n162. Humm also submitted that “The initial Panel's characterisation of delay in negotiating and signing the NDA (for 114 days) as being attributable solely to the conduct of Humm is unsupported by evidence, as the NDA negotiations demonstrates” and that the 114 day period included the Christmas / New Year period and “an additional 28 days (starting at 27 January 2026 and ending on 24 February 2026) when there was no meaningful engagement whatsoever by Credit Corp in relation to the NDA despite repeated prompts by or on behalf of Humm (as the chronology identifies).”",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 115,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "NDA"
+    ],
+    "text": "The plaintiffs argue that the Review Panel ignored significant submissions and evidence regarding why the delay occurred, specifically the fact that Credit Corp was a potential competitor of Humm and that Credit Corp would not agree to market standard non-disclosure terms. Regarding the first matter, the plaintiffs point to references made to Credit Corp being a potential competitor of Humm in various material before the Panel, including in multiple submissions made by Mr Abercrombie to both the Initial and Review Panels and an extract of minutes of a Humm Board meeting at which the Credit Corp Proposal was discussed. Regarding the second matter, the plaintiffs note that the Review Panel had before it a marked-up draft of the NDA as well as a detailed chronology of events regarding negotiation of the NDA.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 116,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "NDA"
+    ],
+    "text": "It is inherently improbable that the Review Panel would not have had in its mind that Credit Corp is a competitor of Humm. In the context of the matter before the Review Panel, this is a matter that is so obvious that it need not be specified.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 117,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "NDA"
+    ],
+    "text": "It is clear from the language of [162] that the Panel had regard to the detailed chronology provided. In considering the chronology, the Review Panel would necessarily have contemplated Credit Corp’s refusal to agree to standard non-disclosure terms. As recognised by the Full Court in KXXH v Minister for Immigration [2022] FCAFC 111; 292 FCR 15 at [54], courts are regularly required to draw inferences from matters that have not been expressed in detail in reasons. Such an inference about Credit Corp’s position on the NDA can be drawn in this case.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 118,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "NDA"
+    ],
+    "text": "Even if the Review Panel had failed to consider either or both of these matters, neither failure could be said to be material in that, had the matters been considered, there would have been no effect on the ultimate finding of unacceptability. The Review Panel identifies a number of circumstances at [163] to support its finding that “there was very little engagement with the Credit Corp Proposal”, of which the time taken to negotiate and sign the NDA was only one. It could not be said that the Panel’s decision realistically could have been different had there been no error: LPDT at [32].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 119,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Public interest"
+    ],
+    "text": "The plaintiffs contend that the Review Panel did not consider Mr Abercrombie’s written submissions arguing that it was against the public interest to make a declaration of unacceptable circumstances where the Humm Board had acted on the advice of lawyers and financial advisers and when Akat had leaked the Takeovers Panel application to the Australian Financial Review, contrary to r 19 of the Takeovers Panel Procedural Rules 2020.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 120,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Public interest"
+    ],
+    "text": "Section 657A(2)(c) of the Corporations Act prevents the Panel from making a declaration of unacceptable circumstances unless it considers that “doing so is not against the public interest after taking into account any policy considerations that the Takeovers Panel considers relevant”.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 121,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Public interest"
+    ],
+    "text": "The Review Panel addressed public interest in the Reasons as follows:\n168. We consider that it is not against the public interest to make a declaration of unacceptable circumstances. Mr Abercrombie submitted that:\n“The applicant and Raper are pursuing an ulterior purpose which is unrelated to the Panel's jurisdiction…The application was presented as an application by AKAT investments with Raper supposedly deciding to join the matter as a party at the eleventh hour. Raper then made extensive submissions, both as part of the formal process and out of process and AKAT made limited substantive submissions throughout the course of the proceedings. AKAT even failed to make any submissions on one occasion and, when questioned by the Panel, made an excuse which indicated that AKAT did not have a full appreciation of the significance of the proceedings. It is not surprising that the applicant failed to even submit to be a party to the review Panel application. It is difficult to understand how the initial Panel allowed itself to be used in this manner.”\n169. We did not consider the conduct of, or arrangements between, Akat and Mr Raper over the course of the initial Panel proceedings gave rise to a concern that a declaration of unacceptable circumstances was not in the public interest. We consider Akat made credible allegations in the application to the initial Panel, and each of Akat and Mr Raper had an interest in pursuing such allegations as minority shareholders of Humm and Mr Raper was also a convening shareholder of the EGM.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 122,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Public interest"
+    ],
+    "text": "The Panel plainly had in its mind the involvement of legal and financial advisers. Reference was made to this involvement throughout the Reasons (see, for example, [23], [24], [35(a)], [113], [117(c)]). Omitting a reference to their involvement does not suggest that it was ignored or overlooked by the Panel. The Court should not too readily conclude that there was a failure to consider an issue where the reasons are otherwise comprehensive and the issue has at least been identified at some point: KXXH at [54]. As ASIC noted, the Takeovers Panel operates in an environment where the involvement of legal and financial advisors is commonplace. It would necessarily be in the mind of the Panel when making its determination and, in any event, is not sufficiently material to require express consideration.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 123,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Public interest"
+    ],
+    "text": "The Panel is not required to refer to every piece of evidence and every contention made by a party in its written reasons: Jabari at [55(4)]; Applicant WAEE v Minister for Immigration and Multicultural and Indigenous Affairs [2003] FCAFC 184; 236 FCR 593 at [46]. Additionally, the fact that the Panel has not mentioned a matter does not necessarily mean that it was not considered, it may mean that the Panel did not consider that matter to be material: Minister for Immigration and Border Protection v SZSRS [2014] FCAFC 16; 309 ALR 67 at [34].",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 124,
+    "headings": [
+     "Grounds of Review",
+     "Ground 6",
+     "Public interest"
+    ],
+    "text": "At [168], the Review Panel specifically omitted part of Mr Abercrombie’s submission alleging that Mr Raper had briefed the media before the application was made. This deliberate omission supports an inference that the Panel did not consider the submission to be material. The plaintiffs had put no evidence before the Panel to support the contention. The Review Panel concluded that the conduct of Akat and Mr Raper did not give rise to a concern that would suggest a declaration of unacceptable circumstances was not in the public interest: Reasons [169]. Read fairly, this finding plainly captures the entirety of the allegations made against Akat and Mr Raper. At that stage of the proceedings, Mr Abercrombie’s contention was not so significant or of such importance that the Panel could not reject them without dealing with them to a more explicit extent. There is no identifiable failure in this reasoning.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 125,
+    "headings": [
+     "Disposition"
+    ],
+    "text": "For the reasons given, the plaintiffs’ amended originating application must be dismissed.",
+    "judge": "SARAH C DERRINGTON J"
+   },
+   {
+    "n": 126,
+    "headings": [
+     "Disposition"
+    ],
+    "text": "At the hearing on 15 June 2026, the Takeovers Panel and the plaintiffs indicated that they would like to be heard further on costs following the delivery of judgment. On this indication, notwithstanding that ASIC did not seek its costs, I invite the parties to provide short written submissions on the question of costs within 14 days of the date of this judgment should it be thought necessary.",
+    "judge": "SARAH C DERRINGTON J"
+   }
+  ]
+ },
+ "certificate": "I certify that the preceding one hundred and twenty-six (126) numbered paragraphs are a true copy of the Reasons for Judgment of the Honourable Justice Sarah C Derrington.",
+ "associate": null,
+ "dated": "2026-12-08",
+ "schedules": [
+  {
+   "title": "SCHEDULE OF PARTIES",
+   "text": "VID 441 of 2026\nDefendants\nFourth Defendant: | AKAT INVESTMENTS PTY LTD (ACN 082 273 603)\nFifth Defendant: | JEREMY MICHAEL KERSTEN RAPER\nSixth Defendant: | CREDIT CORP GROUP LIMITED (ACN 092 697 151)\nSeventh Defendant: | SANDHURST TRUSTEES LIMITED (ACN 004 030 737)"
+  }
+ ],
+ "footnotes": [],
+ "warnings": [],
+ "source_sha256": "75f8f23f00b909d65b14bb7268a247aeea9f7879e30ade4637979d72f560b3cf",
+ "markdown_file": "data/extracted/2026/2026FCA1900.md"
+}
