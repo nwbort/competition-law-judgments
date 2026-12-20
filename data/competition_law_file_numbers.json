@@ -2,9 +2,9 @@
   "source": "https://www.comcourts.gov.au/public/esearch/federal/query",
   "action_type": "Competition_Law",
   "filed_after": "1990-01-01",
-  "filed_before": "2026-12-14",
-  "generated_at": "2026-12-14T08:38:22+00:00",
-  "count": 842,
+  "filed_before": "2026-12-20",
+  "generated_at": "2026-12-20T22:33:14+00:00",
+  "count": 843,
   "file_numbers": [
     "NSD29/1990",
     "NSD90/1990",
@@ -847,6 +847,7 @@
     "VID1069/2026",
     "VID1141/2026",
     "VID1229/2026",
+    "VID1560/2026",
     "WAD91/2026"
   ]
 }
