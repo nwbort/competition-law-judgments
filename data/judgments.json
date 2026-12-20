@@ -1,9 +1,9 @@
 {
   "source": "https://www.comcourts.gov.au/file/FEDERAL/P/{file_number}/order_list",
-  "generated_at": "2026-12-14T09:09:16+00:00",
-  "files_checked": 842,
-  "files_with_judgments": 103,
-  "judgment_count": 206,
+  "generated_at": "2026-12-20T23:04:58+00:00",
+  "files_checked": 843,
+  "files_with_judgments": 104,
+  "judgment_count": 207,
   "downloaded_count": 206,
   "judgments": {
     "NSD29/1990": [],
@@ -3097,7 +3097,19 @@
         "file": "data/judgments/2025/2025FCA1554.docx"
       }
     ],
-    "VID1143/2025": [],
+    "VID1143/2025": [
+      {
+        "citation": "[2026] FCA 1977",
+        "court": "FCA",
+        "year": 2026,
+        "number": 1977,
+        "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1977",
+        "event_date": "2026-12-18",
+        "event": "Judgment",
+        "download_error": "no document link on the judgment page (unpublished?)",
+        "file": null
+      }
+    ],
     "VID1552/2025": [],
     "NSD2002/2026": [],
     "VID244/2026": [],
@@ -3140,6 +3152,7 @@
       }
     ],
     "NSD2206/2026": [],
-    "NSD2262/2026": []
+    "NSD2262/2026": [],
+    "VID1560/2026": []
   }
 }
