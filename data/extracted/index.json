@@ -1,6 +1,6 @@
 {
  "extractor_version": 2,
- "count": 207,
+ "count": 208,
  "judgments": [
   {
    "citation": "[2011] FCA 1115",
@@ -7899,6 +7899,42 @@
    "source_file": "data/judgments/2026/2026FCA1903.docx",
    "json": "data/extracted/2026/2026FCA1903.json",
    "markdown": "data/extracted/2026/2026FCA1903.md"
+  },
+  {
+   "citation": "[2026] FCA 1977",
+   "name": "Australian Competition and Consumer Commission v Veli Velisha Fresh Produce Pty Ltd",
+   "court": "FCA",
+   "year": 2026,
+   "number": 1977,
+   "date_of_judgment": "2026-12-18",
+   "file_numbers": [
+    "VID1143/2025"
+   ],
+   "judges": [
+    "ANDERSON J"
+   ],
+   "registry": "Victoria",
+   "division": "General Division",
+   "national_practice_area": "Commercial and Corporations",
+   "sub_area": "Economic Regulator, Competition and Access",
+   "hearing_dates": [
+    "2026-12-02"
+   ],
+   "number_of_paragraphs": 253,
+   "catchwords": [
+    "COMPETITION – imposition of pecuniary penalties and related orders under s 76(1) of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted conduct of employee was deemed to be its own conduct by operation of s 84(2) of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to three contraventions of s 45AJ of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to six contraventions of s 45AK of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to one attempted contravention of s 45AJ of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to one further contravention of s 45AJ of the Competition and Consumer Act 2010 (Cth) which was out of time for a penalty – where regulator and fifth respondent agreed on proposed penalty of $12 million – assessment of appropriateness of proposed penalty – penalty of $12 million imposed",
+    "DECLARATORY RELIEF – where regulator and fifth respondent agreed to declarations under s 21 of the Federal Court of Australia Act 1976 (Cth) – where declarations concern conduct of fifth respondent and other respondents still defending the proceeding – whether declarations appropriate at this time – declarations not appropriate at this time",
+    "PRACTICE AND PROCEDURE – applications for suppression and non-publication orders under s 37AF of the Federal Court of Australia Act 1976 (Cth) – whether orders necessary to prevent prejudice to the proper administration of justice – where confidential information provided by third party to regulator – where contravener provided confidential financial information for purposes of supporting application for agreed penalty – suppression and non-publication necessary"
+   ],
+   "legislation": [
+    "Competition and Consumer Act 2010 (Cth) ss 45AD, 45AJ, 45AK, 76, 77, 80, 84, 86C",
+    "Federal Court of Australia Act 1976 (Cth) ss 21, 23, 37AE, 37AF, 37AG, 37AJ, 43, 52"
+   ],
+   "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1977",
+   "paragraphs_found": 253,
+   "source_file": "data/judgments/2026/2026FCA1977.docx",
+   "json": "data/extracted/2026/2026FCA1977.json",
+   "markdown": "data/extracted/2026/2026FCA1977.md"
   }
  ]
 }

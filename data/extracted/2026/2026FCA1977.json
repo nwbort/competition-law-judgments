@@ -1,0 +1,3115 @@
+{
+ "extractor_version": 2,
+ "source_file": "data/judgments/2026/2026FCA1977.docx",
+ "metadata": {
+  "citation": "[2026] FCA 1977",
+  "name": "Australian Competition and Consumer Commission v Veli Velisha Fresh Produce Pty Ltd",
+  "court": "FCA",
+  "year": 2026,
+  "number": 1977,
+  "date_of_judgment": "2026-12-18",
+  "file_numbers": [
+   "VID1143/2025"
+  ],
+  "judges": [
+   "ANDERSON J"
+  ],
+  "registry": "Victoria",
+  "division": "General Division",
+  "national_practice_area": "Commercial and Corporations",
+  "sub_area": "Economic Regulator, Competition and Access",
+  "hearing_dates": [
+   "2026-12-02"
+  ],
+  "hearing_raw": "2 December 2026",
+  "number_of_paragraphs": 253,
+  "catchwords": [
+   "COMPETITION – imposition of pecuniary penalties and related orders under s 76(1) of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted conduct of employee was deemed to be its own conduct by operation of s 84(2) of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to three contraventions of s 45AJ of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to six contraventions of s 45AK of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to one attempted contravention of s 45AJ of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to one further contravention of s 45AJ of the Competition and Consumer Act 2010 (Cth) which was out of time for a penalty – where regulator and fifth respondent agreed on proposed penalty of $12 million – assessment of appropriateness of proposed penalty – penalty of $12 million imposed",
+   "DECLARATORY RELIEF – where regulator and fifth respondent agreed to declarations under s 21 of the Federal Court of Australia Act 1976 (Cth) – where declarations concern conduct of fifth respondent and other respondents still defending the proceeding – whether declarations appropriate at this time – declarations not appropriate at this time",
+   "PRACTICE AND PROCEDURE – applications for suppression and non-publication orders under s 37AF of the Federal Court of Australia Act 1976 (Cth) – whether orders necessary to prevent prejudice to the proper administration of justice – where confidential information provided by third party to regulator – where contravener provided confidential financial information for purposes of supporting application for agreed penalty – suppression and non-publication necessary"
+  ],
+  "legislation": [
+   "Competition and Consumer Act 2010 (Cth) ss 45AD, 45AJ, 45AK, 76, 77, 80, 84, 86C",
+   "Federal Court of Australia Act 1976 (Cth) ss 21, 23, 37AE, 37AF, 37AG, 37AJ, 43, 52"
+  ],
+  "cases_cited": [
+   "Australian Competition and Consumer Commission v ABB Transmission and Distribution Ltd [2001] FCA 383; [2001] ATPR 41-815",
+   "Australian Competition and Consumer Commission v Australian Medical Association Western Australian Branch Inc [2001] FCA 1471; (2001) 114 FCR 91",
+   "Australian Competition and Consumer Commission v Colgate-Palmolive Pty Ltd (No 2) [2016] FCA 528",
+   "Australian Competition and Consumer Commission v Kokos International Pty Ltd (No 2) [2008] FCA 5; [2008] ATPR 42-212",
+   "Australian Competition and Consumer Commission v Mastercard Asia/Pacific Pte Ltd (Suppression No 1) [2026] FCA 431",
+   "Australian Competition and Consumer Commission v Oakmoore Pty Ltd [2018] FCA 1169",
+   "Australian Competition and Consumer Commission v Oakmoore Pty Ltd (No 2) [2018] FCA 1170",
+   "Australian Competition and Consumer Commission v Real Estate Institute of Western Australia Inc [1999] FCA 18; (1999) 161 ALR 79",
+   "Australian Building and Construction Commissioner v Construction, Forestry, Mining and Energy Union [2017] FCAFC 113; (2017) 254 FCR 68",
+   "Australian Building and Construction Commissioner v Pattinson [2022] HCA 13; (2022) 274 CLR 450",
+   "Australian Competition and Consumer Commission v Airbnb Ireland UC [2023] FCA 1633; (2023) 170 ACSR 608",
+   "Australian Competition and Consumer Commission v Ashton Raggatt McDougall Pty Ltd [2023] FCA 351; (2023) 167 ACSR 376",
+   "Australian Competition and Consumer Commission v Australian Safeway Stores Pty Ltd [1997] FCA 450; (1997) 145 ALR 36",
+   "Australian Competition and Consumer Commission v Birubi Art Pty Ltd (in liq) [2019] FCA 996; (2019) 374 ALR 776",
+   "Australian Competition and Consumer Commission v BlueScope Steel Ltd (No 6) [2023] FCA 1029",
+   "Australian Competition and Consumer Commission v Cement Australia Pty Ltd [2016] FCA 453; (2016) 242 FCR 389",
+   "Australian Competition and Consumer Commission v Cement Australia Pty Ltd [2017] FCAFC 159; (2017) 258 FCR 312",
+   "Australian Competition and Consumer Commission v Coles Supermarkets Australia Pty Limited [2015] FCA 330; (2015) 327 ALR 540",
+   "Australian Competition and Consumer Commission v Delta Building Automation Pty Ltd (No 2) [2024] FCA 580",
+   "Australian Competition and Consumer Commission v Employsure Pty Ltd [2023] FCAFC 5; (2023) 407 ALR 302",
+   "Australian Competition and Consumer Commission v First Class State Roofing Pty Ltd [2022] FCA 1093",
+   "Australian Competition and Consumer Commission v Ford Motor Company of Australia Ltd [2018] FCA 703; (2018) 360 ALR 124",
+   "Australian Competition and Consumer Commission v Get Qualified Australia Pty Ltd (in liq) (No 3) [2017] FCA 1018",
+   "Australian Competition and Consumer Commission v Murray Goulburn Co-Operative Co Ltd [2018] FCA 1964",
+   "Australian Competition and Consumer Commission v Qteq Pty Ltd (Penalty) [2026] FCA 356",
+   "Australian Competition and Consumer Commission v Reckitt Benckiser (Australia) Pty Ltd [2016] FCAFC 181; (2016) 340 ALR 25",
+   "Australian Competition and Consumer Commission v Reckitt Benckiser (Australia) Pty Ltd (No 3) [2015] FCA 1406",
+   "Australian Competition and Consumer Commission v Samsung Electronics Australia Pty Ltd [2022] FCA 875",
+   "Australian Competition and Consumer Commission v TPG Internet Pty Ltd [2013] HCA 54; (2013) 250 CLR 640",
+   "Australian Competition and Consumer Commission v Uber B.V. [2022] FCA 1466",
+   "Australian Competition and Consumer Commission v Woolworths [2016] FCA 44",
+   "Australian Competition and Consumer Commission v Yazaki Corporation [2018] FCAFC 73; (2018) 262 FCR 243",
+   "Australian Securities and Investments Commission v HCF Life Insurance Co Pty Ltd (Penalty) [2025] FCA 454",
+   "Australian Securities and Investments Commission v Ultiqa Lifestyle Promotions Ltd (In Liq) (No 2) [2022] FCA 1228",
+   "Australian Securities and Investments Commission v Vanguard Investments Pty Ltd (No 2) [2024] FCA 1086",
+   "Australian Securities and Investments Commission v Westpac Banking Corp (Omnibus) [2022] FCA 515; (2022) 407 ALR 1",
+   "Chief Executive Officer of the Australian Transaction Reports and Analysis Centre v Crown Melbourne Ltd [2023] FCA 782; (2023) 168 ACSR 421",
+   "Clime Capital Ltd v UGL Pty Ltd (No 2) [2020] FCA 257",
+   "Commonwealth Director of Public Prosecutions v Aussie Skips Bin Services Pty Ltd [2024] FCA 122",
+   "Commonwealth v Director, Fair Work Building Industry Inspectorate [2015] HCA 46; (2015) 258 CLR 482",
+   "Country Care Group Pty Ltd v Director of Public Prosecutions (Cth) (No 2) [2020] FCAFC 44; (2020) 275 FCR 377",
+   "Director of Public Prosecutions v Wallenius Wilhelmsen Ocean AS [2021] FCA 52",
+   "Fair Work Ombudsman v 85 Degrees Coffee Australia Pty Ltd [2024] FCA 576",
+   "Fewstone Pty Ltd v Australian Competition and Consumer Commission [2026] FCAFC 104",
+   "Forrest v Director of Public Prosecutions (Cth) [2026] FCAFC 69; (2026) 316 FCR 516",
+   "Hogan v Australian Crime Commission [2010] HCA 21; (2010) 240 CLR 651",
+   "J McPhee & Son (Australia) Pty Ltd v Australian Competition and Consumer Commission [2000] FCA 365; (2000) 172 ALR 532",
+   "Markarian v The Queen [2005] HCA 25; (2005) 228 CLR 357",
+   "Ministry for Industry, Tourism & Resources v Mobil Oil Australia Pty Ltd [2004] FCAFC 72; [2004] ATPR 41-993",
+   "NW Frozen Foods Pty Ltd v Australian Competition & Consumer Commission [1996] FCA 1134; (1996) 71 FCR 285",
+   "Schneider Electric (Australia) Pty Ltd v Australian Competition and Consumer Commission [2003] FCAFC 2; (2003) 127 FCR 170",
+   "Singtel Optus Pty Ltd v Australian Competition and Consumer Commission [2012] FCAFC 20; (2012) 287 ALR 249",
+   "Trade Practices Commission v CSR Ltd [1990] FCA 521; [1991] ATPR 41-076",
+   "Volkswagen Aktiengesellshaft v Australian Competition and Consumer Commission [2021] FCAFC 49; (2021) 284 FCR 24"
+  ],
+  "parties": [
+   {
+    "name": "AUSTRALIAN COMPETITION AND CONSUMER COMMISSION",
+    "role": "Applicant"
+   },
+   {
+    "name": "VELI VELISHA FRESH PRODUCE PTY LTD (ACN 080 893 750)",
+    "role": "First Respondent"
+   },
+   {
+    "name": "VELISHA NATIONAL FARMS PTY LTD (ACN 618 901 545)",
+    "role": "Second Respondent"
+   },
+   {
+    "name": "M. FRAGAPANE & SONS PTY LTD (ACN 083 207 489) T/A FRAGAPANE FARMS and others named in the Schedule",
+    "role": "Third Respondent"
+   }
+  ],
+  "representation": [
+   {
+    "role": "counsel",
+    "for": "the Applicant",
+    "name": "Ms K Brazenor and Mr P O’Bryan-Gusah"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Applicant",
+    "name": "Australian Government Solicitor"
+   },
+   {
+    "role": "counsel",
+    "for": "the First Respondent",
+    "name": "The First Respondent did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Second Respondent",
+    "name": "The Second Respondent did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Third Respondent",
+    "name": "The Third Respondent did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Fourth Respondent",
+    "name": "The Fourth Respondent did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Fifth Respondent",
+    "name": "Mr O Ciolek"
+   },
+   {
+    "role": "solicitor",
+    "for": "the Fifth Respondent",
+    "name": "K&L Gates"
+   },
+   {
+    "role": "counsel",
+    "for": "the Sixth Respondent",
+    "name": "The Sixth Respondent did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Seventh Respondent",
+    "name": "The Seventh Respondent did not appear"
+   },
+   {
+    "role": "counsel",
+    "for": "the Eighth Respondent",
+    "name": "The Eighth Respondent did not appear"
+   }
+  ],
+  "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1977",
+  "portal_file_numbers": [
+   "VID1143/2025"
+  ],
+  "portal_event": "Judgment",
+  "portal_event_date": "2026-12-18"
+ },
+ "cover_sheet": [
+  {
+   "label": "File number(s)",
+   "value": "VID 1143 of 2025"
+  },
+  {
+   "label": "Judgment of",
+   "value": "ANDERSON J"
+  },
+  {
+   "label": "Date of judgment",
+   "value": "18 December 2026"
+  },
+  {
+   "label": "Catchwords",
+   "value": "COMPETITION – imposition of pecuniary penalties and related orders under s 76(1) of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted conduct of employee was deemed to be its own conduct by operation of s 84(2) of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to three contraventions of s 45AJ of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to six contraventions of s 45AK of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to one attempted contravention of s 45AJ of the Competition and Consumer Act 2010 (Cth) – where fifth respondent admitted to one further contravention of s 45AJ of the Competition and Consumer Act 2010 (Cth) which was out of time for a penalty – where regulator and fifth respondent agreed on proposed penalty of $12 million – assessment of appropriateness of proposed penalty – penalty of $12 million imposed\nDECLARATORY RELIEF – where regulator and fifth respondent agreed to declarations under s 21 of the Federal Court of Australia Act 1976 (Cth) – where declarations concern conduct of fifth respondent and other respondents still defending the proceeding – whether declarations appropriate at this time – declarations not appropriate at this time\nPRACTICE AND PROCEDURE – applications for suppression and non-publication orders under s 37AF of the Federal Court of Australia Act 1976 (Cth) – whether orders necessary to prevent prejudice to the proper administration of justice – where confidential information provided by third party to regulator – where contravener provided confidential financial information for purposes of supporting application for agreed penalty – suppression and non-publication necessary"
+  },
+  {
+   "label": "Legislation",
+   "value": "Competition and Consumer Act 2010 (Cth) ss 45AD, 45AJ, 45AK, 76, 77, 80, 84, 86C\nFederal Court of Australia Act 1976 (Cth) ss 21, 23, 37AE, 37AF, 37AG, 37AJ, 43, 52"
+  },
+  {
+   "label": "Cases cited",
+   "value": "Australian Competition and Consumer Commission v ABB Transmission and Distribution Ltd [2001] FCA 383; [2001] ATPR 41-815\nAustralian Competition and Consumer Commission v Australian Medical Association Western Australian Branch Inc [2001] FCA 1471; (2001) 114 FCR 91\nAustralian Competition and Consumer Commission v Colgate-Palmolive Pty Ltd (No 2) [2016] FCA 528\nAustralian Competition and Consumer Commission v Kokos International Pty Ltd (No 2) [2008] FCA 5; [2008] ATPR 42-212\nAustralian Competition and Consumer Commission v Mastercard Asia/Pacific Pte Ltd (Suppression No 1) [2026] FCA 431\nAustralian Competition and Consumer Commission v Oakmoore Pty Ltd [2018] FCA 1169\nAustralian Competition and Consumer Commission v Oakmoore Pty Ltd (No 2) [2018] FCA 1170\nAustralian Competition and Consumer Commission v Real Estate Institute of Western Australia Inc [1999] FCA 18; (1999) 161 ALR 79\nAustralian Building and Construction Commissioner v Construction, Forestry, Mining and Energy Union [2017] FCAFC 113; (2017) 254 FCR 68\nAustralian Building and Construction Commissioner v Pattinson [2022] HCA 13; (2022) 274 CLR 450\nAustralian Competition and Consumer Commission v Airbnb Ireland UC [2023] FCA 1633; (2023) 170 ACSR 608\nAustralian Competition and Consumer Commission v Ashton Raggatt McDougall Pty Ltd [2023] FCA 351; (2023) 167 ACSR 376\nAustralian Competition and Consumer Commission v Australian Safeway Stores Pty Ltd [1997] FCA 450; (1997) 145 ALR 36\nAustralian Competition and Consumer Commission v Birubi Art Pty Ltd (in liq) [2019] FCA 996; (2019) 374 ALR 776\nAustralian Competition and Consumer Commission v BlueScope Steel Ltd (No 6) [2023] FCA 1029\nAustralian Competition and Consumer Commission v Cement Australia Pty Ltd [2016] FCA 453; (2016) 242 FCR 389\nAustralian Competition and Consumer Commission v Cement Australia Pty Ltd [2017] FCAFC 159; (2017) 258 FCR 312\nAustralian Competition and Consumer Commission v Coles Supermarkets Australia Pty Limited [2015] FCA 330; (2015) 327 ALR 540\nAustralian Competition and Consumer Commission v Delta Building Automation Pty Ltd (No 2) [2024] FCA 580\nAustralian Competition and Consumer Commission v Employsure Pty Ltd [2023] FCAFC 5; (2023) 407 ALR 302\nAustralian Competition and Consumer Commission v First Class State Roofing Pty Ltd [2022] FCA 1093\nAustralian Competition and Consumer Commission v Ford Motor Company of Australia Ltd [2018] FCA 703; (2018) 360 ALR 124\nAustralian Competition and Consumer Commission v Get Qualified Australia Pty Ltd (in liq) (No 3) [2017] FCA 1018\nAustralian Competition and Consumer Commission v Murray Goulburn Co-Operative Co Ltd [2018] FCA 1964\nAustralian Competition and Consumer Commission v Qteq Pty Ltd (Penalty) [2026] FCA 356\nAustralian Competition and Consumer Commission v Reckitt Benckiser (Australia) Pty Ltd [2016] FCAFC 181; (2016) 340 ALR 25\nAustralian Competition and Consumer Commission v Reckitt Benckiser (Australia) Pty Ltd (No 3) [2015] FCA 1406\nAustralian Competition and Consumer Commission v Samsung Electronics Australia Pty Ltd [2022] FCA 875\nAustralian Competition and Consumer Commission v TPG Internet Pty Ltd [2013] HCA 54; (2013) 250 CLR 640\nAustralian Competition and Consumer Commission v Uber B.V. [2022] FCA 1466\nAustralian Competition and Consumer Commission v Woolworths [2016] FCA 44\nAustralian Competition and Consumer Commission v Yazaki Corporation [2018] FCAFC 73; (2018) 262 FCR 243\nAustralian Securities and Investments Commission v HCF Life Insurance Co Pty Ltd (Penalty) [2025] FCA 454\nAustralian Securities and Investments Commission v Ultiqa Lifestyle Promotions Ltd (In Liq) (No 2) [2022] FCA 1228\nAustralian Securities and Investments Commission v Vanguard Investments Pty Ltd (No 2) [2024] FCA 1086\nAustralian Securities and Investments Commission v Westpac Banking Corp (Omnibus) [2022] FCA 515; (2022) 407 ALR 1\nChief Executive Officer of the Australian Transaction Reports and Analysis Centre v Crown Melbourne Ltd [2023] FCA 782; (2023) 168 ACSR 421\nClime Capital Ltd v UGL Pty Ltd (No 2) [2020] FCA 257\nCommonwealth Director of Public Prosecutions v Aussie Skips Bin Services Pty Ltd [2024] FCA 122\nCommonwealth v Director, Fair Work Building Industry Inspectorate [2015] HCA 46; (2015) 258 CLR 482\nCountry Care Group Pty Ltd v Director of Public Prosecutions (Cth) (No 2) [2020] FCAFC 44; (2020) 275 FCR 377\nDirector of Public Prosecutions v Wallenius Wilhelmsen Ocean AS [2021] FCA 52\nFair Work Ombudsman v 85 Degrees Coffee Australia Pty Ltd [2024] FCA 576\nFewstone Pty Ltd v Australian Competition and Consumer Commission [2026] FCAFC 104\nForrest v Director of Public Prosecutions (Cth) [2026] FCAFC 69; (2026) 316 FCR 516\nHogan v Australian Crime Commission [2010] HCA 21; (2010) 240 CLR 651\nJ McPhee & Son (Australia) Pty Ltd v Australian Competition and Consumer Commission [2000] FCA 365; (2000) 172 ALR 532\nMarkarian v The Queen [2005] HCA 25; (2005) 228 CLR 357\nMinistry for Industry, Tourism & Resources v Mobil Oil Australia Pty Ltd [2004] FCAFC 72; [2004] ATPR 41-993\nNW Frozen Foods Pty Ltd v Australian Competition & Consumer Commission [1996] FCA 1134; (1996) 71 FCR 285\nSchneider Electric (Australia) Pty Ltd v Australian Competition and Consumer Commission [2003] FCAFC 2; (2003) 127 FCR 170\nSingtel Optus Pty Ltd v Australian Competition and Consumer Commission [2012] FCAFC 20; (2012) 287 ALR 249\nTrade Practices Commission v CSR Ltd [1990] FCA 521; [1991] ATPR 41-076\nVolkswagen Aktiengesellshaft v Australian Competition and Consumer Commission [2021] FCAFC 49; (2021) 284 FCR 24"
+  },
+  {
+   "label": "Division",
+   "value": "General Division"
+  },
+  {
+   "label": "Registry",
+   "value": "Victoria"
+  },
+  {
+   "label": "National Practice Area",
+   "value": "Commercial and Corporations"
+  },
+  {
+   "label": "Sub-area",
+   "value": "Economic Regulator, Competition and Access"
+  },
+  {
+   "label": "Number of paragraphs",
+   "value": "253"
+  },
+  {
+   "label": "Date of hearing",
+   "value": "2 December 2026"
+  },
+  {
+   "label": "Counsel for the Applicant",
+   "value": "Ms K Brazenor and Mr P O’Bryan-Gusah"
+  },
+  {
+   "label": "Solicitor for the Applicant",
+   "value": "Australian Government Solicitor"
+  },
+  {
+   "label": "Counsel for the First Respondent",
+   "value": "The First Respondent did not appear"
+  },
+  {
+   "label": "Counsel for the Second Respondent",
+   "value": "The Second Respondent did not appear"
+  },
+  {
+   "label": "Counsel for the Third Respondent",
+   "value": "The Third Respondent did not appear"
+  },
+  {
+   "label": "Counsel for the Fourth Respondent",
+   "value": "The Fourth Respondent did not appear"
+  },
+  {
+   "label": "Counsel for the Fifth Respondent",
+   "value": "Mr O Ciolek"
+  },
+  {
+   "label": "Solicitor for the Fifth Respondent",
+   "value": "K&L Gates"
+  },
+  {
+   "label": "Counsel for the Sixth Respondent",
+   "value": "The Sixth Respondent did not appear"
+  },
+  {
+   "label": "Counsel for the Seventh Respondent",
+   "value": "The Seventh Respondent did not appear"
+  },
+  {
+   "label": "Counsel for the Eighth Respondent",
+   "value": "The Eighth Respondent did not appear"
+  }
+ ],
+ "contents": [],
+ "corrigenda": [],
+ "orders": [
+  {
+   "file_number": "VID1143/2025",
+   "parties": [
+    {
+     "name": "AUSTRALIAN COMPETITION AND CONSUMER COMMISSION",
+     "role": "Applicant"
+    },
+    {
+     "name": "VELI VELISHA FRESH PRODUCE PTY LTD (ACN 080 893 750)",
+     "role": "First Respondent"
+    },
+    {
+     "name": "VELISHA NATIONAL FARMS PTY LTD (ACN 618 901 545)",
+     "role": "Second Respondent"
+    },
+    {
+     "name": "M. FRAGAPANE & SONS PTY LTD (ACN 083 207 489) T/A FRAGAPANE FARMS and others named in the Schedule",
+     "role": "Third Respondent"
+    }
+   ],
+   "judges": [
+    "ANDERSON J"
+   ],
+   "date": "2026-12-18",
+   "date_raw": "18 DECEMBER 2026",
+   "orders": [
+    {
+     "label": "A.",
+     "text": "In these orders:",
+     "level": 0
+    },
+    {
+     "label": "1.",
+     "text": "ACCC means the Applicant;",
+     "level": 0
+    },
+    {
+     "label": "2.",
+     "text": "CCA means the Competition and Consumer Act 2010 (Cth);",
+     "level": 0
+    },
+    {
+     "label": "3.",
+     "text": "Fragapane means the Third Respondent;",
+     "level": 0
+    },
+    {
+     "label": "4.",
+     "text": "Perfection means the Fifth Respondent.",
+     "level": 0
+    },
+    {
+     "label": "1.",
+     "text": "The application for declaratory relief against Perfection be stood over to the conclusion of this proceeding as against Fragapane, or to such earlier date as may be set down upon application of the ACCC or Perfection, each of which has liberty to apply.",
+     "level": 0
+    },
+    {
+     "label": "2.",
+     "text": "Pursuant to s 76(1) of the CCA, Perfection pay to the Commonwealth of Australia total pecuniary penalties in the amount of $12 million, in respect of the contraventions and attempted contravention identified in paragraphs 146 to 152 of the Statement of Agreed Facts and Admissions filed on 26 October 2026 (SAFA).",
+     "level": 0
+    },
+    {
+     "label": "3.",
+     "text": "The pecuniary penalties ordered to be paid under order 2 be paid in instalments of $2 million, with the first instalment to be paid three months after the date of these orders, and the instalments paid at six-monthly intervals thereafter until the penalty is paid in full.",
+     "level": 0
+    },
+    {
+     "label": "4.",
+     "text": "Pursuant to s 52(2)(b) of the Federal Court of Australia Act 1976 (Cth) (FCA Act), and subject to order 5, the interest payable on the instalments arising from order 3 be 0% per annum.",
+     "level": 0
+    },
+    {
+     "label": "5.",
+     "text": "If any instalment is not paid by the date on which it falls due under order 3:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "the outstanding balance will be due and payable immediately; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "interest at the prescribed rate is payable on the outstanding balance from the date of these orders.",
+     "level": 0
+    },
+    {
+     "label": "6.",
+     "text": "Pursuant to ss 80 or 86C(1) of the CCA, alternatively s 23 of the FCA Act, Perfection maintain and continue to implement for a period of two years from the date of these orders:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "a compliance program for its directors and employees, being a program designed to ensure their awareness of their responsibilities and obligations arising under Part IV of the CCA; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "an education and training program for its directors and employees, being a program designed to ensure their awareness of their responsibilities and obligations arising under Part IV of the CCA,",
+     "level": 0
+    },
+    {
+     "label": "",
+     "text": "in accordance with Annexure A to these orders.",
+     "level": 0
+    },
+    {
+     "label": "7.",
+     "text": "Perfection pay a contribution to the ACCC’s costs of this proceeding in the fixed amount of $200,000, pursuant to s 43 of the FCA Act.",
+     "level": 0
+    },
+    {
+     "label": "8.",
+     "text": "Save for the relief granted in orders 2 to 7 of these orders, and subject to order 1, the proceeding as against Perfection be otherwise dismissed.",
+     "level": 0
+    },
+    {
+     "label": "9.",
+     "text": "Pursuant to s 37AF(1) of the FCA Act, and on the ground in s 37AG(1)(a), there be no disclosure, by publication or otherwise, of paragraphs 17.5 to 17.7 of the SAFA, save as permitted by order 10.",
+     "level": 0
+    },
+    {
+     "label": "10.",
+     "text": "Order 9 does not prevent disclosure:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "to Judges of this Court and Court staff, as contemplated by s 37AK of the FCA Act;",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "to the Respondents to the proceeding;",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "to the ACCC and persons employed by the ACCC;",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "to Commonwealth officers acting in the course of their duties;",
+     "level": 0
+    },
+    {
+     "label": "(e)",
+     "text": "by the ACCC, or any of its officers, employees or agents, to any person whom the ACCC authorises to receive it, provided the recipient is notified of the effect of order 9 and agrees to be bound by it in receiving the information in question; or",
+     "level": 0
+    },
+    {
+     "label": "(f)",
+     "text": "otherwise as ordered by a court or required by law.",
+     "level": 0
+    },
+    {
+     "label": "11.",
+     "text": "Pursuant to s 37AF(1) of the FCA Act, and on the ground in s 37AG(1)(a), there be no disclosure, by publication or otherwise, of the following, save as permitted by order 12:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "the text highlighted in yellow in paragraphs 133 to 135 of the version of the SAFA annexed to the affidavit of Andrew John Bathurst Edwards sworn 28 October 2026 in support of the suppression orders (annexure AE-3);",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "the information contained in the confidential affidavit of Andrew John Bathurst Edwards sworn on 28 October 2026 in support of the instalment orders, and its confidential annexures;",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "the information contained in the confidential affidavit of Andrew John Bathurst Edwards sworn on 1 December 2026 in support of the instalment orders, and its confidential annexures; and",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "the text highlighted in yellow in paragraphs 11 to 15 and 17 of, and in the footnotes to those paragraphs in, Perfection's submissions in support of an order for payment by instalments dated 25 November 2026.",
+     "level": 0
+    },
+    {
+     "label": "12.",
+     "text": "Order 11 does not prevent disclosure:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "to Judges of this Court and Court staff, as contemplated by s 37AK of the FCA Act;",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "to the parties’ external legal counsel;",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "to the ACCC and persons employed by the ACCC;",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "to Commonwealth officers acting in the course of their duties;",
+     "level": 0
+    },
+    {
+     "label": "(e)",
+     "text": "to judicial officers and necessary staff of any court hearing an appeal from any decision made in this proceeding;",
+     "level": 0
+    },
+    {
+     "label": "(f)",
+     "text": "by Perfection, or any of its officers, employees or agents, to any person whom Perfection authorises to receive it, provided the recipient is notified of the effect of order 11 and agrees to be bound by it in receiving the information in question;",
+     "level": 0
+    },
+    {
+     "label": "(g)",
+     "text": "by a Commonwealth officer acting in the course of their duties; or",
+     "level": 0
+    },
+    {
+     "label": "(h)",
+     "text": "otherwise as ordered by a court or required by law.",
+     "level": 0
+    },
+    {
+     "label": "13.",
+     "text": "Pursuant to s 37AJ of the FCA Act:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "orders 9 and 10 operate for two years from the date of these orders, and the ACCC has liberty to apply; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "orders 11 and 12 operate for three years from the date of these orders.",
+     "level": 0
+    },
+    {
+     "label": "",
+     "text": "Perfection Fresh Australia Pty Ltd (Perfection) will maintain and continue to implement a competition and consumer compliance program with a particular focus on Part IV of the Competition and Consumer Act 2010 (Cth) (CCA) (Compliance Program), that complies with each of the following requirements.",
+     "level": 0
+    },
+    {
+     "label": "1.",
+     "text": "Within 30 days of the date of the Order of the Court, Perfection will reconfirm the appointment of its General Counsel, Louise Fitzpatrick, who possesses suitable qualifications or experience in corporate compliance, as responsible for ensuring the Compliance Program is effectively designed, implemented and maintained (Compliance Officer).",
+     "level": 0
+    },
+    {
+     "label": "2.",
+     "text": "Within 30 days of the date of the Order of the Court, Perfection will appoint a suitably qualified, external compliance professional with expertise in competition law to assist with the implementation of the Compliance Program (Compliance Advisor).",
+     "level": 0
+    },
+    {
+     "label": "3.",
+     "text": "Perfection will, within 3 months of the date of the Order of the Court consider, and if required, amend, its existing Compliance Policy (Compliance Policy) to ensure that it is compliant with the CCA and:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "contains a statement of commitment to compliance with the CCA;",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "contains an outline of how commitment to CCA compliance will be realised within Perfection;",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "contains a requirement for all staff to report any Compliance Program related issues and CCA compliance concerns to the Compliance Officer;",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "highlights to Perfection staff the existence of its current Whistleblower Policy, including confirming that whistleblowers with competition law compliance concerns will not be prosecuted or disadvantaged in any way and that their reports will be kept confidential and secure; and",
+     "level": 0
+    },
+    {
+     "label": "(e)",
+     "text": "contains a clear statement that Perfection will take action internally against any persons who are involved in a contravention of the CCA and, as applicable, draws attention to the operation of s 77A of the CCA which prohibits Perfection from indemnifying officers of Perfection from payment of pecuniary penalties or legal costs from related proceedings for certain contraventions.",
+     "level": 0
+    },
+    {
+     "label": "4.",
+     "text": "Perfection will ensure and reconfirm that all executive or non-executive directors and officers, employees, representatives and agents of Perfection, whose duties could result in them being concerned with conduct that may contravene the CCA, are aware of the Compliance Policy and that it forms part of the Staff Training and Induction outlined at paragraphs 6 to 8 of this Annexure.",
+     "level": 0
+    },
+    {
+     "label": "5.",
+     "text": "Perfection will highlight to its staff the existence of its Whistleblower Policy, and will:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "reconfirm that it has whistleblower protection mechanisms to protect those coming forward with competition law complaints; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "use its best endeavours to reconfirm that these mechanisms are consistent with good practice guidance identified in ASIC Regulatory Guide 270: Whistleblower policies, as in force or existing at the date of the Order of the Court, tailored as required to Perfection's circumstances.",
+     "level": 0
+    },
+    {
+     "label": "6.",
+     "text": "Perfection will ensure and reconfirm that the Compliance Program includes a requirement for CCA compliance training at least once per year (Staff Training) for all:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "officers, employees, representatives and agents of Perfection, whose duties could result in them being concerned with conduct that may contravene the CCA; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "executive and non-executive directors of Perfection.",
+     "level": 0
+    },
+    {
+     "label": "7.",
+     "text": "Perfection will ensure that the Compliance Program includes a requirement that awareness of Perfection's obligations under the CCA forms part of the induction (Induction) of all new:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "officers, employees, representatives and agents of Perfection whose duties could result in them being concerned with conduct that may contravene the CCA; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "executive or non-executive directors of Perfection.",
+     "level": 0
+    },
+    {
+     "label": "8.",
+     "text": "Perfection will reconfirm and ensure that its current Staff Training and Induction are conducted by a suitably qualified compliance professional or legal practitioner with expertise in competition and consumer law.",
+     "level": 0
+    },
+    {
+     "label": "9.",
+     "text": "Perfection will ensure that the Compliance Officer reports to Perfection's board every 12 months on the continuing effectiveness of the Compliance Program.",
+     "level": 0
+    },
+    {
+     "label": "10.",
+     "text": "Perfection will, at its own expense, cause an annual review of the Compliance Program (Review) to be carried out in accordance with each of the following requirements:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "Scope of Review – the Review should be broad and rigorous enough to provide Perfection and the ACCC with:",
+     "level": 0
+    },
+    {
+     "label": "(i)",
+     "text": "a verification that Perfection has in place a Compliance Program that complies with each of the requirements detailed in paragraphs 1 to 9 of this Annexure; and",
+     "level": 0
+    },
+    {
+     "label": "(ii)",
+     "text": "the Compliance Reports detailed at paragraph 11 of this Annexure.",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Independence of Review – Perfection will ensure that each Review is carried out by a suitably qualified, independent compliance professional with expertise in competition and consumer law (Reviewer). The Reviewer will qualify as independent on the basis that they:",
+     "level": 0
+    },
+    {
+     "label": "(i)",
+     "text": "did not design or implement the Compliance Program;",
+     "level": 0
+    },
+    {
+     "label": "(ii)",
+     "text": "are not a present or past staff member or director of Perfection;",
+     "level": 0
+    },
+    {
+     "label": "(iii)",
+     "text": "have not acted and do not act for, and do not consult and have not consulted, Perfection in any competition and consumer law matters, other than performing Reviews and Risk Assessment Reports; and",
+     "level": 0
+    },
+    {
+     "label": "(iv)",
+     "text": "have no significant shareholding or other interests in Perfection.",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "Evidence – Perfection will use its best endeavours to ensure that each Review is conducted on the basis that the Reviewer has access to all relevant sources of information in Perfection's possession or control, including without limitation:",
+     "level": 0
+    },
+    {
+     "label": "(i)",
+     "text": "the ability to make enquiries of any officers, employees, representatives and agents of Perfection;",
+     "level": 0
+    },
+    {
+     "label": "(ii)",
+     "text": "documents relating to Perfection's Compliance Program, including documents relevant to Perfection's Compliance Policy and Staff Training and Induction; and",
+     "level": 0
+    },
+    {
+     "label": "(iii)",
+     "text": "any reports made by the Compliance Officer to Perfection's board regarding Perfection's Compliance Program.",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "Perfection will ensure that a Review is completed within one year of the date of the Order of the Court, and that a subsequent Review is completed for a further year.",
+     "level": 0
+    },
+    {
+     "label": "11.",
+     "text": "Perfection will use its best endeavours to ensure that within 30 days of the completion of a Review, the Reviewer includes the following findings of the Review in a report to the Compliance Officer of Perfection (Compliance Report):",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "whether the Compliance Program of Perfection includes all the elements detailed in paragraphs 1 to 9 of this Annexure, and if not, what elements need to be included or further developed;",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "whether the Staff Training and Induction are effective, and if not, what aspects need to be further developed;",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "whether Perfection is able to provide protections consistent with good practice guidance referred to in paragraph 5(b) of this Annexure for competition and consumer law whistleblowers, and whether staff are aware of the whistleblower protection mechanisms; and",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "whether there are any material deficiencies in Perfection's Compliance Program, or whether there are or have been instances of material non-compliance with the Compliance Program (Material Failure), and if so, recommendations for rectifying the Material Failure.",
+     "level": 0
+    },
+    {
+     "label": "12.",
+     "text": "Perfection will ensure that the Compliance Officer, within 14 days of receiving the Compliance Report:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "provides the Compliance Report to Perfection's board; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "where a Material Failure has been identified by the Reviewer in the Compliance Report, provides a report to Perfection's board identifying how Perfection can implement any recommendations made by the Reviewer in the Compliance Report to rectify the Material Failure.",
+     "level": 0
+    },
+    {
+     "label": "13.",
+     "text": "Perfection will promptly and fully implement any recommendations made by the Reviewer in the Compliance Report to address a Material Failure.",
+     "level": 0
+    },
+    {
+     "label": "14.",
+     "text": "Perfection will:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "provide a copy of the Compliance Report to the ACCC within 30 days of Perfection's board receiving the Compliance Report; and",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "where a Material Failure is identified by the Reviewer in the Compliance Report:",
+     "level": 0
+    },
+    {
+     "label": "(i)",
+     "text": "inform the ACCC of any steps that have been taken by Perfection to implement the recommendations made by the Reviewer in the Compliance Report; or",
+     "level": 0
+    },
+    {
+     "label": "(ii)",
+     "text": "otherwise outline the steps that Perfection proposes to take to implement the recommendations and inform the ACCC once those steps have been implemented.",
+     "level": 0
+    },
+    {
+     "label": "15.",
+     "text": "Perfection will maintain copies of all documents relating to and constituting the Compliance Program for a period not less than 2 years.",
+     "level": 0
+    },
+    {
+     "label": "16.",
+     "text": "If requested by the ACCC during the period of 2 years following the date of the Order of the Court, Perfection will, at its own expense, cause to be produced and provided to the ACCC copies of all documents constituting the Compliance Program, including:",
+     "level": 0
+    },
+    {
+     "label": "(a)",
+     "text": "the Compliance Policy;",
+     "level": 0
+    },
+    {
+     "label": "(b)",
+     "text": "Staff Training and Induction materials;",
+     "level": 0
+    },
+    {
+     "label": "(c)",
+     "text": "the Compliance Report that has been completed at the time of the request; and",
+     "level": 0
+    },
+    {
+     "label": "(d)",
+     "text": "copies of the reports to Perfection's board referred to in paragraphs 9 and 12 of this Annexure.",
+     "level": 0
+    },
+    {
+     "label": "17.",
+     "text": "Perfection will promptly and fully implement any recommendations that the ACCC considers reasonably necessary to ensure that Perfection maintains and continues to implement the Compliance Program in accordance with the requirements of the Order of the Court.",
+     "level": 0
+    },
+    {
+     "label": "A.",
+     "text": "The requirements in paragraph 5 of this Annexure do not replace any obligations relating to whistleblowing that may arise under the Corporations Act 2001 (Cth).",
+     "level": 0
+    },
+    {
+     "label": "B.",
+     "text": "Material Failures as referred to in these orders are intended to include non-trivial failures that are ongoing or continue for a significant period of time to incorporate a requirement of these orders in the design of the Compliance Program, or comply with a fundamental obligation in the implementation of the Compliance Program (e.g., if no Staff Training has been conducted within the Annual Review period).",
+     "level": 0
+    }
+   ],
+   "headings": [
+    "ORDERS",
+    "THE COURT NOTES THAT:",
+    "THE COURT ORDERS THAT:",
+    "Declarations",
+    "Pecuniary penalties",
+    "Probation Order",
+    "Costs",
+    "Balance of proceeding against Perfection",
+    "Suppression and non-publication orders",
+    "ANNEXURE A",
+    "Appointments",
+    "Compliance Policy",
+    "Whistleblower Protection",
+    "Staff Training and Induction",
+    "Reports to Perfection's board",
+    "Compliance Review",
+    "Compliance Report",
+    "Perfection's Response to Compliance Report",
+    "Reporting to the ACCC",
+    "Provision of Compliance Program Documents to the ACCC",
+    "ACCC Recommendations",
+    "Notes"
+   ],
+   "note": "Note: Entry of orders is dealt with in Rule 39.32 of the Federal Court Rules 2011."
+  }
+ ],
+ "reasons": {
+  "preamble": [],
+  "paragraphs": [
+   {
+    "n": 1,
+    "headings": [
+     "INTRODUCTION"
+    ],
+    "text": "In this proceeding, the applicant (ACCC) alleges that the respondents engaged in cartel conduct or attempted cartel conduct or were knowingly concerned in or a party to cartel conduct for the purposes of Part IV of the Competition and Consumer Act 2010 (Cth) (CCA) in respect of the supply of fresh produce to ALDI Stores (A Limited Partnership) (ALDI) during the period January 2018 to January 2024 (Relevant Period).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 2,
+    "headings": [
+     "INTRODUCTION"
+    ],
+    "text": "The alleged conduct was engaged in by the following respondents:\n(a) five companies:\n(i) Veli Velisha Fresh Produce Pty Ltd (VVFP);\n(ii) Velisha National Farms Pty Ltd (VNF);\n(iii) M. Fragapane & Sons Pty Ltd t/a Fragapane Farms (Fragapane);\n(iv) Hydro Produce (Aust) Pty Ltd (Hydro);\n(v) Perfection Fresh Australia Pty Ltd (Perfection); and\n(b) three individuals:\n(i) Catherine Velisha, the Sales Manager at VVFP and later the CEO and director of VNF;\n(ii) Kaushik Vora, the Sales Manager and later Senior Sales Manager at VVFP and VNF; and\n(iii) Roberto Nave, the General Sales Manager at Fragapane.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 3,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "On 26 October 2026, the ACCC and the fifth respondent, Perfection, filed a joint statement of agreed facts and admissions (SAFA). I set out below the relevant facts and admissions for the purpose of this penalty hearing.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 4,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "ALDI is, and was at all material times, a retailer of, among other things, fresh produce, which it sold to consumers from stores throughout Australia. To supply its stores with fresh produce, ALDI would acquire that fresh produce from suppliers. Suppliers to ALDI would deliver fresh produce to ALDI’s distribution centres (referred to as DCs), which relevantly included the Minchinbury and Prestons DCs in New South Wales, and the Derrimut DC in Victoria.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 5,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "Perfection was a supplier of broccoli, cauliflower and iceberg lettuce to ALDI and other retail customers in the Relevant Period. In particular:\n(a) between August 2019 and October 2019, Perfection:\n(i) supplied broccoli, cauliflower and iceberg lettuce to ALDI’s Prestons DC in New South Wales;\n(ii) was capable of supplying broccoli to ALDI’s DCs in Victoria; and\n(b) between December 2019 and May 2020, Perfection supplied broccoli, cauliflower and iceberg lettuce to ALDI’s Prestons and Minchinbury DCs in New South Wales.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 6,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "Fragapane was another supplier of broccoli, cauliflower and iceberg lettuce to ALDI and other retail customers in the Relevant Period. In particular:\n(1) between August 2019 and October 2019, Fragapane supplied broccoli, cauliflower and iceberg lettuce to ALDI’s Derrimut DC in Victoria; and\n(2) between December 2019 and May 2020, Fragapane supplied broccoli, cauliflower and iceberg lettuce to ALDI’s Prestons DC in New South Wales.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 7,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "Perfection was in competition with Fragapane to supply broccoli, cauliflower and iceberg lettuce to ALDI in New South Wales and Victoria.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 8,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "At all material times, ALDI referred to each of the 52 weeks of a calendar year as a “produce week”, each of which was numbered according to the year and the calendar week, preceded by the abbreviation “PW” (Produce Week). A Produce Week ran from Tuesday to the following Monday. Each Produce Week was assigned the year and calendar week that corresponded with the Monday at the end of that Produce Week.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 9,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "During the Produce Week prior to each of the Produce Weeks in relation to which the conduct described in this judgment occurred (the Quotation Period):\n(a) suppliers used ALDI’s online system, known as the Produce Tendering Platform (PTP), to submit quotes to ALDI containing, inter alia, the price at which they proposed to supply fresh produce for the upcoming Produce Week;\n(b) ALDI typically required suppliers who wished to submit quotes for the supply of broccoli, cauliflower or iceberg lettuce for the upcoming Produce Week to do so by 8 am AEST/AEDT on Monday, being one day prior to the commencement of the upcoming Produce Week;\n(c) following submission of the quotes by suppliers, ALDI from time to time would negotiate a reduction in the quoted price with suppliers that had submitted quotes to supply fresh produce for the upcoming Produce Week. The negotiations would generally occur on a Monday after 8 am AEST/AEDT; and\n(d) ALDI typically awarded tenders in PTP for supply of the upcoming Produce Week by 12 pm AEST/AEDT on Monday, being one day before the commencement of the relevant Produce Week.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 10,
+    "headings": [
+     "BACKGROUND"
+    ],
+    "text": "At all material times, Perfection employed Mr Philip Cartisano. Mr Cartisano’s title changed throughout that time, being referred to variously as the Category Sales / Order Fulfilment Manager and Account Manager, but his responsibilities remained the same. Throughout the Relevant Period, Mr Cartisano was responsible for determining the prices to be offered to ALDI, for delivery to the ALDI DCs at Prestons and Minchinbury, for broccoli, cauliflower and iceberg lettuce. Mr Cartisano was not part of Perfection’s senior management.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 11,
+    "headings": [
+     "CONDUCT"
+    ],
+    "text": "At all material times when engaging in the conduct referred to below, Perfection admits that Mr Cartisano acted on behalf of, and in the course of his employment by, Perfection and within the scope of his apparent authority. Perfection admits that Mr Cartisano's conduct as described below is deemed by s 84(2) of the CCA to be conduct by Perfection.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 12,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "\"PW 2019-35” describes the Produce Week Delivery Period from 20 August 2019 to 26 August 2019.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 13,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "During the Quotation Period which ran from 12 August 2019 until around 8 am AEST on 19 August 2019, Perfection and Fragapane could submit and amend quotes to ALDI via the ALDI PTP for the supply of broccoli to ALDI during PW 2019-35.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 14,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 12 August 2019 at 12.19 pm AEST, Perfection submitted a quote in the ALDI PTP of $16.00 per case for broccoli delivered to ALDI’s Prestons DC in New South Wales for PW 2019-35.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 15,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 14 August 2019 at 7.39 am AEST, Fragapane submitted a quote in the ALDI PTP of $19.20 (promotional) per case for broccoli to be delivered to ALDI’s Derrimut DC in Victoria for PW 2019-35.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 16,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 August 2019 at 7.30 am AEST, Fragapane submitted an increased quote in the ALDI PTP of $23.60 (promotional) per case for broccoli to be delivered to ALDI’s Derrimut DC in Victoria for PW 2019-35.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 17,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 August 2019 at 7.43 am AEST, Perfection submitted an increased quote in the ALDI PTP of $20.00 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2019-35.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 18,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 August 2019 at around 7.54 am AEST, Mr Cartisano sent a text message to Mr Nave stating:\nBroc $20\nLettuce $14.4\nCaulies $18",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 19,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 August 2019 at around 7.55 am AEST, Mr Nave sent a text message to Mr Cartisano stating:\nB 23.60\nC 18\nL 15.20",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 20,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 August 2019 at around 7.57 am AEST, Mr Cartisano sent a text message to Mr Nave stating:\nOk\nI’ll push broccoli up. Caulies and lettuce I am comfortable",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 21,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 August 2019 at around 7.57 am AEST, Mr Nave sent a text message to Mr Cartisano containing a “thumbs up” emoji.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 22,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that by engaging in the conduct described, Perfection made an arrangement or arrived at an understanding with Fragapane which contained a cartel provision to the effect that each party would submit a quote for the supply of broccoli to ALDI at more than $20.00 per case in PW 2019-35 (the 2019-35 Pricing Arrangement or Understanding).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 23,
+    "headings": [
+     "CONDUCT",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that the 2019-35 Pricing Arrangement or Understanding contained a cartel provision within the meaning of s 45AD(1) of the CCA because:\n(1) the provision had the purpose, or had or was likely to have the effect, of directly or indirectly fixing, controlling or maintaining the price for broccoli supplied or likely to be supplied by Perfection and Fragapane to ALDI in PW 2019-35 for the purpose of s 45AD(2)(c) of the CCA; and\n(2) Perfection and Fragapane were in competition with each other in relation to the supply of broccoli to ALDI in trade and commerce for the purpose of s 45AD(4)(c) of the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 24,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "\"PW 2019-44” describes the Produce Week Delivery Period from 22 October 2019 to 28 October 2019.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 25,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "During the Quotation Period which ran from 15 October 2019 until around 8 am AEDT on 21 October 2019, Perfection and Fragapane could submit and amend quotes to ALDI via the ALDI PTP for the supply of broccoli to ALDI during PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 26,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 14 October 2019 at 12.32 pm AEDT, Perfection submitted a quote in the ALDI PTP of $24.00 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 27,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 16 October 2019 at 8.11 am AEDT, Fragapane submitted a quote in the ALDI PTP of $20.00 per case for broccoli to be delivered to ALDI’s Derrimut DC in Victoria for PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 28,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 17 October 2019 at 7.56 am AEDT, Fragapane submitted an increased quote in the ALDI PTP of $24.00 per case for broccoli to be delivered to ALDI’s Derrimut DC in Victoria for PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 29,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 October 2019 at around 10.42 am AEDT, Mr Cartisano sent a text message to Mr Nave, stating:\nHey bello ,\nALDI MONDAY VIC\n$15 caulies\n$34 broccoli\n$14.40 lettuce\nALDI NSW\n$15 caulies PROMO PRESTONS\n$36 broccoli\n$16 lettuce\nPlease hold on these prices.\nWe need to stick together.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 30,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 October 2019 at around 10.45 am AEDT, Mr Cartisano sent a text message to Mr Nave, stating: “Do you think it’s on the money?”",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 31,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 19 October 2019 at around 11.11 am AEDT, Mr Nave sent a text message to Mr Cartisano, stating: “Yep, I got lettuce on promo, I’ll go higher on cauli”.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 32,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 21 October 2019 at 7.26 am AEDT, Perfection submitted an increased quote in the ALDI PTP of $36.00 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 33,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 21 October 2019 at 7.29 am AEDT, Fragapane submitted an increased quote in the ALDI PTP of $34.80 per case for broccoli to be delivered to ALDI’s Derrimut DC in Victoria for PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 34,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that by engaging in the conduct described, Perfection made an arrangement or arrived at an understanding with Fragapane which contained one or more cartel provisions to the effect that:\n(1) Fragapane would submit a quote to ALDI for the supply of broccoli to ALDI in Victoria of $34.00 per case in PW 2019-44; and\n(2) Perfection would submit a quote to ALDI for the supply of broccoli to ALDI in New South Wales of $36.00 per case in PW 2019-44,\n(the 2019-44 Pricing Arrangement or Understanding).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 35,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "The 2019-44 Pricing Arrangement or Understanding contained one or more cartel provisions within the meaning of s 45AD(1) of the CCA because:\n(1) the provisions had the purpose, or had or would have been likely to have the effect of directly or indirectly fixing, controlling or maintaining the price for broccoli supplied or likely to be supplied by Perfection and Fragapane to ALDI in PW 2019-44 for the purpose of s 45AD(2)(c) of the CCA; and\n(2) Perfection and Fragapane were in competition with each other in relation to the supply of broccoli to ALDI in trade and commerce for the purpose of s 45AD(4)(c) of the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 36,
+    "headings": [
+     "CONDUCT",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 21 October 2019, Perfection gave effect to the provision above by submitting the quote referred to in paragraph [32] above.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 37,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "“PW 2020-03” describes the Produce Week Delivery Period from 7 January 2020 to 13 January 2020.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 38,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "During the Quotation Period which ran from 30 December 2019 until around 8 am AEDT on 6 January 2020, Perfection and Fragapane could submit and amend quotes to ALDI via the ALDI PTP for the supply of broccoli, cauliflower and iceberg lettuce to ALDI during PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 39,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 30 December 2019 at 12.18 pm AEDT, Perfection submitted quotes in the ALDI PTP of $14.40 per case for cauliflower to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 40,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 30 December 2019 at 12.18 pm AEDT, Perfection submitted quotes in the ALDI PTP of $24.00 per case for iceberg lettuce to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 41,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 31 December 2019 at 9.31 am AEDT, Fragapane submitted a quote in the ALDI PTP of $23.60 per case for iceberg lettuce to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 42,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 31 December 2019 at 9.32 am AEDT, Fragapane submitted a quote in the ALDI PTP of $23.60 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 43,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 31 December 2019 at 9.35 am AEDT, Fragapane submitted a quote in the ALDI PTP of $16.80 per case for cauliflower to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 44,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 2 January 2020 at 8.48 am AEDT, Perfection submitted a quote in the ALDI PTP of $24.00 per case for broccoli to be delivered to ALDI’s Minchinbury DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 45,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at 7.32 am AEDT, Fragapane submitted an increased quote in the ALDI PTP of $32.80 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 46,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at 7.33 am AEDT, Fragapane submitted an increased quote of $20.40 per case for cauliflower to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 47,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at 7.36 am AEDT, Fragapane submitted an increased quote of $24.40 per case for iceberg lettuce to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 48,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at 7.46 am AEDT, Fragapane submitted an increased quote of $34.80 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 49,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at around 7.59 am AEDT, Mr Cartisano sent a text message to Mr Nave, stating:\nBroccoli $30\nCaulies $16\nLettuce $24",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 50,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at around 7.59 am AEDT, Mr Cartisano sent a text message to Mr Nave, stating: “Aldi”.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 51,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at around 7.59 am AEDT, Mr Cartisano sent a text message to Mr Nave, stating: “Correct ?”",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 52,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at around 7.59 am AEDT, Mr Nave sent a text message to Mr Cartisano, stating:\nB 34\nC21\nL24",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 53,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at around 8 am AEDT, Mr Cartisano sent text messages to Mr Nave, stating:\n(1) “Ok”; and\n(2) “I’ll update now”.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 54,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020 at 9.41 am AEDT, Perfection submitted increased quotes in the ALDI PTP of $34.00 for broccoli to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 55,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that by engaging in the conduct described, it made an arrangement or arrived at an understanding with Fragapane which contained one or more cartel provisions to the effect that each party would submit a quote to ALDI of:\n(1) broccoli at $34.00 per case in PW 2020-03;\n(2) cauliflower at $21.00 per case in PW 2020-03; and\n(3) iceberg lettuce at $24.00 per case in PW 2020-03;\n(the 2020-03 Pricing Arrangement or Understanding).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 56,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that the 2020-03 Pricing Arrangement or Understanding contained one or more cartel provisions within the meaning of s 45AD(1) of the CCA because:\n(1) the provisions had the purpose, or had or would have been likely to have the effect of directly or indirectly fixing, controlling or maintaining the price for broccoli, cauliflower and iceberg lettuce supplied or likely to be supplied by Perfection and Fragapane to ALDI in PW 2020-03 for the purpose of s 45AD(2)(c) of the CCA; and\n(2) Perfection and Fragapane were in competition with each other in relation to the supply of broccoli, cauliflower and iceberg lettuce to ALDI in trade and commerce for the purpose of s 45AD(4)(c) of the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 57,
+    "headings": [
+     "CONDUCT",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 6 January 2020, Perfection admits that it gave effect to:\n(1) the cartel provision in paragraph [55(1)] by submitting the quote referred to at paragraph [54] above; and\n(2) the cartel provision in paragraph [55(3)] by maintaining the quote referred to at paragraph [40] above.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 58,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "“PW 2020-04” describes the Produce Week Delivery Period from 14 January 2020 to 20 January 2020.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 59,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "During the Quotation Period which ran from 7 January 2020 until around 8 am AEDT on 13 January 2020, Perfection and Fragapane could submit and amend quotes to ALDI via the ALDI PTP for the supply of broccoli, cauliflower and iceberg lettuce to ALDI during PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 60,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 8 January 2020 at 8.01 am AEDT, Fragapane submitted a quote in the ALDI PTP of $24.00 per case for iceberg lettuce to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 61,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 8 January 2020 at 8.04 am AEDT, Fragapane submitted a quote in the ALDI PTP of $25.20 per case for cauliflower to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 62,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 8 January 2020 at 8.07 am AEDT, Fragapane submitted a quote in the ALDI PTP of $40.00 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 63,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 8 January 2020 at 9.01 am AEDT, Perfection submitted quotes in the ALDI PTP of $36.00 per case for broccoli to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 64,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 8 January 2020 at 9.03 am AEDT, Perfection submitted quotes in the ALDI PTP of $21.00 per case for cauliflower to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 65,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 8 January 2020 at 9.04 am AEDT, Perfection submitted quotes in the ALDI PTP of $24.00 per case for iceberg lettuce to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 66,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 9 January 2020 at around 11.20 am AEDT, Mr Nave called Mr Cartisano. The phone call lasted for 533 seconds.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 67,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 9 January 2020 at around 11.40 am AEDT, Mr Cartisano called Mr Nave. The phone call lasted for 132 seconds.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 68,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 9 January 2020 at 2.10 pm AEDT, Fragapane submitted an increased quote in the ALDI PTP of $50.00 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 69,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 9 January 2020 at around 5.10 pm AEDT, Mr Cartisano sent a text message to Mr Nave, stating:\nNext week Aldi\nBroccoli $50\nCauliflowers $24\nLettuce $24",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 70,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 9 January 2020 at around 5.12 pm AEDT, Mr Nave sent a text message to Mr Cartisano containing a “thumbs up” emoji.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 71,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 10 January 2020 at 11.31 am AEDT, Perfection submitted increased quotes in the ALDI PTP of $50.00 per case for broccoli to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 72,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 10 January 2020 at 11.32 am AEDT, Perfection submitted increased quotes in the ALDI PTP of $24.00 per case for cauliflower to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 73,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 12 January 2020 at around 11.59 am AEDT, Mr Cartisano sent a text message to Mr Nave, stating:\nI have just re quoted for tomorrow ALDI.\nLettuce $26\nCaulies $30\nBroccoli $50\nThis is exactly what you guys need to do please .\nDo Caulies and broc exactly the same .\nDo lettuce $25.80 or $26.20 not lower.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 74,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 12 January 2020 at around 12.02 pm AEDT, Mr Nave sent a text message to Mr Cartisano, stating: “Ok”.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 75,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 12 January 2020 at around 12.03 pm AEDT, Mr Cartisano sent text messages to Mr Nave, stating:\n(1) “Broccoli and caulies exactly the same | Lettuce you go up or down on me.”; and\n(2) “Thanks mate”.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 76,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 12 January 2020 at 12.09 pm AEDT, Perfection submitted increased quotes in the ALDI PTP of $30.00 per case for cauliflower to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 77,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 12 January 2020 at 12.09 pm AEDT, Perfection submitted increased quotes in the ALDI PTP of $26.00 per case for iceberg lettuce to be delivered to ALDI’s Minchinbury and Prestons DCs in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 78,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 13 January 2020 at 7.35 am AEDT, Fragapane submitted an increased quote in the ALDI PTP of $51.20 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 79,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 13 January 2020 at 7.37 am AEDT, Fragapane submitted an increased quote in the ALDI PTP of $30.00 per case for cauliflower to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 80,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "On 13 January 2020 at 7.45 am AEDT, Fragapane submitted an increased quote in the ALDI PTP of $26.00 per case for iceberg lettuce to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 81,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that by engaging in the conduct described at paragraphs [66]–[70] and paragraphs [73]–[75] above, it made an arrangement or arrived at an understanding with Fragapane which contained one or more cartel provisions to the effect that each party would submit a quote for the supply of:\n(1) broccoli to ALDI at $50.00 per case in PW 2020-04;\n(2) cauliflower to ALDI at $30.00 per case in PW 2020-04; and\n(3) iceberg lettuce to ALDI at $25.80 per case in PW 2020-04;\n(the 2020-04 Pricing Arrangement or Understanding).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 82,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "The 2020-04 Pricing Arrangement or Understanding contained one or more cartel provisions within the meaning of s 45AD(1) of the CCA because:\n(1) the provisions had the purpose, or had or would have been likely to have the effect of directly or indirectly fixing, controlling or maintaining the price for broccoli, cauliflower and iceberg lettuce supplied or likely to be supplied by Perfection and Fragapane to ALDI in PW 2020-04 for the purpose of s 45AD(2)(c) of the CCA; and\n(2) Perfection and Fragapane were in competition with each other in relation to the supply of broccoli, cauliflower and iceberg lettuce to ALDI in trade and commerce for the purpose of s 45AD(4)(c) of the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 83,
+    "headings": [
+     "CONDUCT",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that it gave effect to the cartel provision by maintaining the quotes referred to at paragraphs [71], [76] and [77] above.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 84,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "“PW 2020-20” describes the Produce Week Delivery Period from 5 May 2020 to 11 May 2020.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 85,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "During the Quotation Period which ran from 28 April 2020 until around 8 am AEST on 4 May 2020, suppliers could submit and amend quotes to ALDI via the ALDI PTP for the supply of broccoli, cauliflower and iceberg lettuce to ALDI during PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 86,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 27 April 2020 at 9.44 am AEST, Perfection submitted quotes in the ALDI PTP of $30.00 per case for broccoli to be delivered to ALDI’s Prestons and Minchinbury DCs in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 87,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 27 April 2020 at 9.44 am AEST, Perfection submitted quotes in the ALDI PTP of $21.00 per case for cauliflower to be delivered to ALDI’s Prestons and Minchinbury DCs in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 88,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 27 April 2020 at 9.45 am AEST, Perfection submitted quotes in the ALDI PTP of $20.00 per case for iceberg lettuce to be delivered to ALDI’s Prestons and Minchinbury DCs in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 89,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 29 April 2020 at 7.51 am AEST, Fragapane submitted a quote in the ALDI PTP of $22.80 per case for iceberg lettuce to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 90,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 29 April 2020 at 7.55 am AEST, Fragapane submitted a quote in the ALDI PTP of $32.00 per case for broccoli to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 91,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 29 April 2020 at 7.57 am AEST, Fragapane submitted a quote in the ALDI PTP of $22.20 per case for cauliflower to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 92,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 4 May 2020 at around 12.52 am AEST, Mr Cartisano sent a text message to Mr Nave, stating:\nALDI NSW\nBroccoli $36\nCauliflowers $21\nLettuce $20\nPLEASE STICK SOLID - it’s cold and things will slow down.\nIf you think I am too cheap let me know and I’ll go up .",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 93,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 4 May 2020 at 7.42 am AEST, Fragapane submitted a decreased quote in the ALDI PTP of $16.00 per case for iceberg lettuce to be delivered to ALDI’s Prestons DC in New South Wales for PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 94,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "On 4 May 2020 at around 8.01 am AEST, Mr Nave sent a text message to Mr Cartisano, stating: “Hello Phil, this is our last week in NSW, I’m cheaper on iceberg only $18\".",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 95,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that by engaging in the conduct described above, it attempted to make an arrangement or arrive at an understanding with Fragapane which included one or more cartel provisions to the effect that each party would submit a quote for the supply of:\n(1) broccoli to ALDI at $36.00 per case in PW 2020-20;\n(2) cauliflower to ALDI at $21.00 per case in PW 2020-20; and\n(3) iceberg lettuce to ALDI at $20.00 per case in PW 2020-20,\n(the 2020-20 Attempted Pricing Arrangement or Understanding).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 96,
+    "headings": [
+     "CONDUCT",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that the 2020-20 Attempted Pricing Arrangement or Understanding, if arrived at, would have contained one or more cartel provisions within the meaning of s 45AD(1) of the CCA because:\n(1) the provisions had the purpose, or had or would have been likely to have the effect of directly or indirectly fixing, controlling or maintaining the price for broccoli, cauliflower and iceberg lettuce supplied or likely to be supplied by Perfection and Fragapane to ALDI in PW 2020-20 for the purpose of s 45AD(2)(c) of the CCA; and\n(2) Perfection and Fragapane were in competition with each other in relation to the supply of broccoli, cauliflower and iceberg lettuce to ALDI in trade and commerce for the purpose of s 45AD(4)(c) of the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 97,
+    "headings": [
+     "CONDUCT",
+     "Nature, extent and circumstances of the conduct"
+    ],
+    "text": "The ACCC and Perfection jointly submitted that the conduct engaged in by Perfection:\n(1) was, in relation to Produce Weeks 2019-35, 2019-44, 2020-03 and 2020-20, instigated by Mr Cartisano, who was a manager within Perfection with responsibility for determining the prices that Perfection would submit to ALDI for delivery to the ALDI DCs at Prestons and/or Minchinbury on a weekly basis for broccoli, cauliflower and iceberg lettuce;\n(2) occurred in relation to Produce Weeks 2019-35, 2019-44, 2020-03, 2020-04 and 2020-20 over a period of nine months, and involved communications forming part of a pattern of communications between Mr Cartisano and Mr Nave in the lead up to the deadline for submitting quotes for the supply of broccoli, cauliflower and iceberg lettuce in the identified Produce Weeks;\n(3) was engaged in with the knowledge that both Perfection and Fragapane were supplying broccoli, cauliflower and iceberg lettuce to ALDI’s DCs, and that it was in each company’s interest not to undercut each other but rather to maintain the prices at above market levels and to offer the same or similar prices to ALDI;\n(4) was engaged in in circumstances where:\n(a) Perfection and Fragapane were, and continue to be, two of the largest suppliers of fresh produce to ALDI;\n(b) the conduct occurred in the context of a tender process undertaken by ALDI to procure the supply of broccoli, cauliflower and iceberg lettuce at competitive prices, having regard to market conditions prevailing at the time that supplier requests for quote were required to be submitted to ALDI; and\n(c) the conduct occurred in the course of text messages and telephone calls between Mr Cartisano and Mr Nave, prior to the submission of each company's quotes into ALDI's PTP, and Perfection did not inform ALDI that Mr Cartisano and Mr Nave had communicated about what prices to quote. Insofar as Mr Cartisano's communications with Mr Nave involved Mr Cartisano disclosing to Mr Nave information about prices that Perfection might quote or would quote to ALDI for forthcoming Produce Weeks, these communications were contrary to the confidentiality obligations that Mr Cartisano owed to Perfection.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 98,
+    "headings": [
+     "CONDUCT",
+     "Industry context"
+    ],
+    "text": "The ACCC and Perfection agree that:\n(a) the fresh produce supply chain in Australia generally, and Perfection’s business specifically, are characterised by significant complexity;\n(b) Perfection routinely engages with a range of market participants including growers and other wholesalers both to procure or sell broccoli, cauliflower and iceberg lettuce. These engagements are characterised by frequent and informal contact between participants; and\n(c) broccoli, cauliflower and iceberg lettuce are prone to price volatility because of factors such as weather events, variability in the quality of the produce and volumes of the produce being grown.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 99,
+    "headings": [
+     "CONDUCT",
+     "Benefits"
+    ],
+    "text": "The ACCC and Perfection agree that the direct benefits reasonably attributable to the “make” contraventions admitted by Perfection were that Perfection was able to, more comfortably, submit or maintain higher prices for the supply of fresh produce to ALDI during the relevant Produce Weeks and to do so with a reduced risk of being undercut by Fragapane.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 100,
+    "headings": [
+     "CONDUCT",
+     "Benefits"
+    ],
+    "text": "The ACCC and Perfection submitted that the prices Perfection would have submitted to and/or obtained from ALDI in the absence of the contraventions (and therefore the revenue that Perfection would have earned from these sales) are not known and cannot be known by the ACCC or by Perfection. Among other things, suppliers besides Perfection may have ultimately been the successful tenderers for broccoli, cauliflower or lettuce in the relevant Produce Weeks, such that Perfection’s revenue could have been nil. Conversely, Perfection might have successfully tendered in all the relevant Produce Weeks, but what price it would have offered absent the contraventions depends on too many unknown factors. The ACCC made oral submissions to the effect that each possible counterfactual turns on too many hypothetical variables to be of any utility in ascertaining the prices Perfection would have submitted or obtained for the purposes of assessing the adequacy of the agreed penalty.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 101,
+    "headings": [
+     "CONDUCT",
+     "Benefits"
+    ],
+    "text": "The ACCC and Perfection agree that the indirect benefits obtained by Perfection that are reasonably attributable to the “make” and “give effect” contraventions admitted by Perfection include:\n(1) the maintenance of its relationship with ALDI within a supply season; and\n(2) the avoidance of reputational and commercial harm that may have arisen if ALDI formed a perception that Perfection was an expensive supplier of fresh produce within a supply season (and therefore altered its supply distribution plan and/or ceased to purchase fresh produce from Perfection including by no longer nominating Perfection as a supplier of fresh produce for the subsequent season and any future season).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 102,
+    "headings": [
+     "CONDUCT",
+     "Benefits"
+    ],
+    "text": "The ACCC and Perfection therefore submitted that the total value of the benefits obtained by Perfection that are reasonably attributable to the “make” and “give effect” contraventions admitted by Perfection:\n(1) is not known, and cannot be known by the ACCC or Perfection; and\n(2) is not an amount that is calculable and therefore cannot be determined by the Court for the purpose of s 76(1A)(aa)(ii) of the CCA as in force between September 2019 and September 2021.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 103,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "The ACCC and Perfection agree that Perfection is a wholly owned subsidiary of Glasshouse Group Holdings Pty Ltd and one of a number of entities within the Glasshouse Group of companies (the Glasshouse Group). Perfection has been a wholly owned subsidiary of the Glasshouse Group since March 2022, following a corporate restructure. Prior to March 2022, Perfection was a wholly owned subsidiary of Como Glasshouse Investments Pty Ltd (Como Glasshouse Investments) (a reference to the Group below refers to the Glasshouse Group or Como Glasshouse Investments, as applicable). Perfection is one of the entities that operates the supply division of the Glasshouse Group supply chain, and the only entity within the Glasshouse Group that supplies broccoli, cauliflower and iceberg lettuce to ALDI in Australia. At the time of the relevant conduct in 2019 and 2020, Perfection was the second largest supplier of fresh produce in Australia by revenue. The Glasshouse Group is currently one of the largest growers and wholesalers of fresh produce in Australia.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 104,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "Perfection does not operate as a standalone entity, maintain separate back-office support functions, or report its financials as a standalone business. Financial reporting is undertaken on a consolidated basis at the Glasshouse Group level, both for the purposes of statutory reporting and internally. Perfection does not prepare audited standalone financial statements. The Court was informed that Perfection’s financial figures were a best estimate, prepared by reference to the audited financial statements of the Group.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 105,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "These estimates indicate that Perfection’s annual revenue in 2019/20 was approximately $638 million growing to around $924 million in 2023/24. It is also estimated that Perfection accounted for 97.84% of the Group’s total annual revenue in the period since 2019/20. In the same period, its gross profit increased from around $66 million to $106 million.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 106,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "The entities that comprise the Glasshouse Group are as follows:\n(1) Glasshouse Group Holdings Pty Ltd\n(2) Glasshouse Group Pty Ltd\n(3) Generation Family Partners Pty Ltd\n(4) J & K (CG) Newco Pty Ltd\n(5) Perfection Futures Pty Ltd\n(6) Perfection Fresh Group Holdings Pty Ltd\n(7) Como Glasshouse Pty Ltd\n(8) Como Glasshouse Investments Pty Ltd\n(9) Perfection Fresh Australia Pty Ltd\n(10) Perfection Agri-Fresh Pty Ltd\n(11) Growco Holdings Pty Ltd\n(12) Perfection Fresh Exports Pty Ltd\n(13) Perfection Fresh Brisbane Pty Ltd (90% Joint Venture)\n(14) Perfection Fresh Direct Pty Ltd\n(15) Perfection Fresh International Pty Ltd\n(16) Fruit Master Holdings Pty Ltd (under external administration)\n(17) Fruit Master Farm Operations Pty Ltd (under external administration)\n(18) Fruit Master Perfection Pty Ltd\n(19) Fruit Master Australia Pty Ltd\n(20) Perfection Agri-Fresh (Riverina) Pty Ltd (70% Joint Venture)\n(21) Perfection Berries Caboolture Pty Ltd\n(22) Perfection Berries Tasmania Pty Ltd\n(23) Perfection Barwon Pty Ltd\n(24) Growco 3 Pty Ltd\n(25) Processing Holdings Pty Ltd\n(26) Choice Pack Pty Ltd\n(27) Como Glasshouse No. 2 Pty Ltd\n(28) Organic Foods of Australia Pty Ltd\n(29) Como Wood Supply Pty Ltd\n(30) Agri Administration Services Pty Ltd\n(31) D'Vineripe Pty Ltd\n(32) Fresh Fruit for You No. 2 Pty Ltd (50% Joint Venture)\n(33) Perfection Fresh NZ Pty Ltd\n(34) Perfection Fresh (Hong Kong) Ltd\n(35) Perfection Fresh (Guangzhou) Trading Company Ltd\n(36) Como Glasshouse Unit Trust",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 107,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "Perfection estimates that its financial information is as follows:\nFY19-20 | FY20-21 | FY21-22 | FY22-23 | FY23-24 | FY24-25 | FY25-26\nRevenue | 638,565,550 | 676,951,524 | 766,889,870 | 799,061,844 | 924,574,391 | 966,239,084 | 934,958,486\nGross profit | 65,729,385 | 70,110,976 | 86,866,868 | 96,408,987 | 106,397,043 | 135,186,349 | 130,171,681\nNet profit | 23,983,052 | 5,751,021 | 33,620,483 | (-2,732,422) | (-565,810) | (-8,756,792) | (- 16,334,263)\nNet assets | 82,118,147 | 80,597,342 | 95,580,963 | 393,730,052 | 393,164,242 | 383,657,383 | 361,617,550",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 108,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "The Group’s financial information is as follows:\nFY19-20 | FY20-21 | FY21-22 | FY22-23 | FY23-24 | FY24-25 | FY25-26\nRevenue | 648,044,000 | 663,198,000 | 848,494,000 | 891,571,000 | 928,841,000 | 950,998,000 | 906,432,000\nGross profit | 152,848,000 | 156,618,000 | 253,657,000 | 272,678,000 | 294,452,000 | 244,251,000 | 259,276,000\nNet profit | 6,605,000 | (-4,091,000) | 21,893,000 | (- 23,772,000) | (- 27,450,000) | (- 73,053,224) | (- 66,316,000)\nNet assets | 39,323,000 | 30,970,120 | 24,863,000 | 396,776,000 | 369,325,869 | 296,273,050 | 229,957,000",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 109,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "The Group's Annual Turnover for the purposes of s 76(1A)(aa)(iii) of the CCA was $618,814,866 for the 12 months ending 31 January 2020.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 110,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "The Glasshouse Group has 470 employees, supplemented by 800 to 2,300 workers provided by labour hire providers due to the seasonality requirements of a produce-based business.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 111,
+    "headings": [
+     "CONDUCT",
+     "Size and financial position"
+    ],
+    "text": "The Glasshouse Group has sustained losses every year since FY2022-23.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 112,
+    "headings": [
+     "CONDUCT",
+     "No knowledge or involvement of senior management"
+    ],
+    "text": "At all material times, Perfection's senior management:\n(1) was aware that Perfection staff engaged with a range of growers and wholesalers to obtain market information, in order to ensure that Perfection was procuring the relevant fresh produce at prices most favourable to Perfection and was submitting prices to supply ALDI and other customers that maximised Perfection's supplies to customers; and\n(2) was not aware that Mr Cartisano was engaging in the contravening conduct to which Perfection admits.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 113,
+    "headings": [
+     "CONDUCT",
+     "No knowledge or involvement of senior management"
+    ],
+    "text": "Further, the contravening conduct was not instigated at the senior management level of Perfection and there was no involvement by senior management in the conduct.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 114,
+    "headings": [
+     "CONDUCT",
+     "Culture of Compliance"
+    ],
+    "text": "Perfection did not have a compliance program or its own in-house legal counsel until March 2025, after the ACCC issued notices to Perfection under s 155 of the CCA in this matter in July 2024.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 115,
+    "headings": [
+     "CONDUCT",
+     "Culture of Compliance"
+    ],
+    "text": "Since Perfection became aware of the ACCC's investigation in July 2024, the Court was informed that Perfection has implemented a number of compliance measures, including:\n(1) since September 2024, competition law training, including:\n(i) face to face and online training for markets, category and sales teams and other relevant personnel on 30 September 2024, 12 November 2024, 27 May 2025, 25 June 2025, 6 August 2025 and 12 November 2025, with refresher training in September to October 2026;\n(ii) face to face and online training for directors, management, marketing and innovation teams on 27 May 2025; and\n(iii) an online, interactive compliance training platform, prioritising the Anti­Competitive Conduct module, implemented on 24 September 2025 to all staff members and on 9 March 2026 to the Board of Directors;\n(2) on 10 March 2025, employing a dedicated in-house counsel and compliance officer;\n(3) circulating by way of its intranet a Competition Law and Compliance Policy, to which Perfection has referred its employees during the various training sessions identified above; and\n(4) taking steps to strengthen its compliance program and to improve its culture of compliance across the business, including by continually reinforcing behaviours, for example, at group-wide town halls and in monthly newsletters. Further, employees are encouraged to seek legal advice, and disclose behaviours through Speak Up, an anonymous whistleblower platform, which is advertised through posters, newsletters, on the intranet, and was spoken of during a town hall.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 116,
+    "headings": [
+     "CONDUCT",
+     "Prior Contraventions"
+    ],
+    "text": "Perfection has not previously been found by a court to have engaged in conduct that contravened the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 117,
+    "headings": [
+     "CONDUCT",
+     "Cooperation and contrition"
+    ],
+    "text": "Perfection assisted the ACCC with its investigation by:\n(1) offering the ACCC opportunities to hold voluntary interviews with current and former employees during the course of the ACCC's investigation;\n(2) providing material information to the ACCC on a voluntary basis during the course of the ACCC's investigation; and\n(3) confirming Perfection's willingness to cooperate with the ACCC prior to the ACCC commencing proceedings.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 118,
+    "headings": [
+     "CONDUCT",
+     "Cooperation and contrition"
+    ],
+    "text": "Perfection has expressed remorse and contrition in respect of the conduct the subject of the admissions of contravention set out in this judgment. Perfection has agreed to make the admissions set out in this judgment, assisted with preparing the SAFA and joint submissions regarding the admitted contraventions, and agreed to the terms of relief to be sought from the Court to resolve the proceeding, after defences were filed on 7 May 2026 but before mediation between the ACCC and the Respondents on 31 July 2026.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 119,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions"
+    ],
+    "text": "Perfection makes the following admissions for the purposes of the proceeding. In summary, Perfection admits 10 contraventions and one attempted contravention of the cartel provisions of the CCA, comprising:\n(1) four instances of making an arrangement or understanding containing a cartel provision (one of which is out of time for a penalty);\n(2) six instances of giving effect to those provisions; and\n(3) one instance of attempting to make an arrangement or arrive at an understanding containing a cartel provision.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 120,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2019-35 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that on 19 August 2019, it contravened s 45AJ of the CCA by making an arrangement or arriving at an understanding with Fragapane which included a cartel provision to the effect that each party would submit a quote at more than $20.00 per case for the supply of broccoli to ALDI in PW 2019-35.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 121,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that on 19 October 2019, it contravened s 45AJ of the CCA by making an arrangement or arriving at an understanding with Fragapane which included one or more cartel provisions to the effect that:\n(1) Fragapane would submit a quote to ALDI for the supply of broccoli to ALDI in Victoria of $34.00 per case in PW 2019-44; and\n(2) Perfection would submit a quote to ALDI for the supply of broccoli to ALDI in New South Wales of $36.00 per case in PW 2019-44.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 122,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2019-44 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that on 21 October 2019, it contravened s 45AK of the CCA by giving effect to the cartel provision in paragraph [121(2)] by quoting for the supply of broccoli to ALDI in New South Wales at $36.00 per case.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 123,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that on 6 January 2020, it contravened s 45AJ of the CCA by making an arrangement or arriving at an understanding with Fragapane which included one or more cartel provisions to the effect that each party would submit a quote or price for the supply of:\n(1) broccoli to ALDI at $34.00 per case in PW 2020-03;\n(2) cauliflower to ALDI at $21.00 per case in PW 2020-03; and\n(3) iceberg lettuce to ALDI at $24.00 per case in PW 2020-03.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 124,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2020-03 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that on 6 January 2020, it contravened s 45AK of the CCA on two occasions by giving effect to:\n(1) the cartel provision in paragraph [123(1)] by quoting for the supply of broccoli to ALDI in PW 2020-03 at $34.00 per case; and\n(2) the cartel provision in paragraph [123(3)] by maintaining its quote for the supply of iceberg lettuce to ALDI in PW 2020-03 at $24.00 per case.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 125,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that during the period 9 to 12 January 2020, it contravened s 45AJ of the CCA by making an arrangement or arriving at an understanding with Fragapane which included one or more cartel provisions to the effect that each party would submit a quote for the supply of:\n(1) broccoli to ALDI at $50.00 per case in PW 2020-04;\n(2) cauliflower to ALDI at $30.00 per case in PW 2020-04; and\n(3) iceberg lettuce to ALDI at $25.80 per case in PW 2020-04.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 126,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2020-04 Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that it contravened s 45AK of the CCA on three occasions by giving effect:\n(1) to the cartel provision in paragraph [125(1)], by during the period 10 to 12 January 2020, maintaining its quote for the supply of broccoli to ALDI in PW 2020-04 at $50.00 per case;\n(2) to the cartel provision in paragraph [125(2)], by on 12 January 2020, quoting for the supply of cauliflower to ALDI in PW 2020-04 at $30.00 per case; and\n(3) to the cartel provision in paragraph [125(3)], by on 12 January 2020, quoting for the supply of iceberg lettuce to ALDI in PW 2020-04 at $26.00 per case.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 127,
+    "headings": [
+     "CONDUCT",
+     "Perfection’s Admissions",
+     "2020-20 Attempted Pricing Arrangement or Understanding"
+    ],
+    "text": "Perfection admits that on 4 May 2020 it attempted to contravene s 45AJ of the CCA, by attempting to make an arrangement or arrive at an understanding with Fragapane containing the following cartel provisions to the effect that each party would submit a quote for:\n(1) the supply of broccoli to ALDI at $36.00 per case in PW 2020-20;\n(2) the supply of cauliflower to ALDI at $21.00 per case in PW 2020-20; and\n(3) the supply of iceberg lettuce to ALDI at $20.00 per case in PW 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 128,
+    "headings": [
+     "RELIEF SOUGHT"
+    ],
+    "text": "In the form set out in the minute of proposed orders (Proposed Orders), the ACCC and Perfection jointly asked the Court to:\n(1) make declarations under s 21 of the Federal Court of Australia Act 1976 (Cth) (FCA Act) in respect of the admitted contraventions set out in the SAFA;\n(2) impose pecuniary penalties under s 76 of the CCA against Perfection in the sum of $12 million in respect of certain of the admitted contraventions;\n(3) make a probation order pursuant to ss 80 or 86C(1) of the CCA or s 23 of the FCA Act requiring Perfection to maintain and continue to implement a compliance program and an education and training program for its directors and employees, to ensure their awareness of the responsibilities and obligations under Pt IV of the CCA; and\n(4) make a costs order against Perfection under s 43 of the FCA Act fixed in the amount of $200,000.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 129,
+    "headings": [
+     "RELIEF SOUGHT"
+    ],
+    "text": "I now turn to consider each ground of relief jointly sought by the ACCC and Perfection.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 130,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "The Proposed Orders ask the Court to make declarations under s 21 of the FCA Act in respect of the admitted contraventions set out in the SAFA filed by the ACCC and Perfection. Whilst the declarations concern the conduct of Perfection, they also contain explicit and/or implicit references to the conduct of the Third Respondent, Fragapane. As at the date of this penalty hearing, Fragapane continues to defend the case brought against it by the ACCC. As the ACCC raised in oral and written submissions, the question that arises in these circumstances is, should declarations which explicitly and/or implicitly refer to the conduct of another respondent who continues to defend the proceeding be made at this stage of the proceeding or deferred until an appropriate future time?",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 131,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "The question of whether the declarations sought ought to be granted now or at some future point in time is one of discretion for the Court, and one which depends upon the particular circumstances of each case: Australian Competition and Consumer Commission v Australian Medical Association Western Australian Branch Inc [2001] FCA 1471; (2001) 114 FCR 91 at [43] (Carr J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 132,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "In Australian Competition and Consumer Commission v Real Estate Institute of Western Australia Inc [1999] FCA 18; (1999) 161 ALR 79 (ACCC v Real Estate Institute), a price-fixing case, French J (as the Chief Justice then was) declined to make declarations referring to the conduct of other respondents in advance of determination of issues in dispute as between those respondents who had chosen to continue their active defence of the proceeding (at [33], [38]–[39]). Instead, his Honour found that the declarations sought were appropriate and granted the ACCC liberty to apply to press for that declaratory relief later in the proceeding (at [38]–[39]).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 133,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "In AMA, also a price-fixing case, in which 36 respondents sought declarations in which liability was admitted whilst the proceeding remained contested amongst the other respondents, Carr J at [47] determined to follow French J’s approach in ACCC v Real Estate Institute, finding that if the respondents referred to in the proposed declarations were successful in their defence of the proceeding, “there would remain on the record declarations by the Court which might be inconsistent with such a finding.”",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 134,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "In Australian Competition and Consumer Commission v Kokos International Pty Ltd (No 2) [2008] FCA 5; [2008] ATPR 42-212, another price-fixing case, French J declined to make declaratory orders naming “certain other respondents against whom these proceedings have not yet been resolved” but instead allowed the ACCC liberty to apply for such orders later in the proceeding (at [3], [49], [50]).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 135,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "More recently, in Australian Competition and Consumer Commission v Colgate-Palmolive Pty Ltd (No 2) [2016] FCA 528, a price-fixing case, Jagot J (as her Honour then was) deferred the making of two declarations which referred to respondents “which have not made admissions necessary to found those declarations”, and which continued to defend the proceedings (at [29]).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 136,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "The concern expressed in these cases is that if the other respondents referred to in the proposed declarations were ultimately successful in their defence of the proceeding, “there would remain on the record declarations by the Court which might be inconsistent with such a finding”: AMA at [47].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 137,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "There are also a number of cases in which this Court has been prepared to make declarations in respect of conduct and contraventions of certain respondents (whilst other respondents continue to defend the proceedings): Australian Competition and Consumer Commission v ABB Transmission and Distribution Ltd [2001] FCA 383; [2001] ATPR 41-815 (per Finkelstein J); Australian Competition and Consumer Commission v Oakmoore Pty Ltd [2018] FCA 1169 and Australian Competition and Consumer Commission v Oakmoore Pty Ltd (No 2) [2018] FCA 1170 (per Gleeson J, as her Honour then was). However, these cases do not contain any express consideration of the appropriateness of the timing of the making of the declarations in question.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 138,
+    "headings": [
+     "DECLARATIONS"
+    ],
+    "text": "In my view, in circumstances where Fragapane continues to defend the case brought against it by the ACCC in this proceeding, the most appropriate course is to defer making any declaratory relief pending the resolution of the proceeding against Fragapane.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 139,
+    "headings": [
+     "CIVIL PENALTY",
+     "Relevant Principles"
+    ],
+    "text": "The Proposed Orders ask the Court to impose a civil penalty on Perfection in the sum of $12 million in respect of its admitted contraventions of ss 45AJ and 45AK of the CCA arising out of:\n(a) the 2019-44 Pricing Arrangement or Understanding;\n(b) the 2020-03 Pricing Arrangement or Understanding;\n(c) the 2020-04 Pricing Arrangement or Understanding; and\n(d) the 2020-20 Attempted Pricing Arrangement or Understanding.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 140,
+    "headings": [
+     "CIVIL PENALTY",
+     "Relevant Principles"
+    ],
+    "text": "In exercising the discretion to determine an appropriate pecuniary penalty, s 76(1) of the CCA requires the Court to have regard to “all relevant matters”. The provision inclusively identifies some of those “relevant matters” as being:\n(a) the nature and extent of the act or omission;\n(b) the nature and extent of any loss or damage suffered as a result of the act or omission;\n(c) the circumstances in which the act or omission took place; and\n(d) whether the person has previously been found by the Court in proceedings under Pt VI or Pt XIB to have engaged in any similar conduct.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 141,
+    "headings": [
+     "CIVIL PENALTY",
+     "Relevant Principles"
+    ],
+    "text": "It has been observed that, in order to achieve deterrence, the greater the significance of factors (i)–(iii), “the heavier the penalty should be”: Trade Practices Commission v CSR Ltd [1990] FCA 521; [1991] ATPR 41-076 at [42] (French J); Australian Competition and Consumer Commission v Cement Australia Pty Ltd [2016] FCA 453; (2016) 242 FCR 389 at 410 [61] (Greenwood J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 142,
+    "headings": [
+     "CIVIL PENALTY",
+     "Relevant Principles"
+    ],
+    "text": "The applicable principles relevant to the imposition of an appropriate penalty were summarised recently by Bromwich J in Australian Competition and Consumer Commission v Qteq Pty Ltd (Penalty) [2026] FCA 356 at [60] in the following terms:\n(a) Under the CCA’s civil penalties regime, the purpose of a penalty is principally deterrence of further contravention of the CCA: [Australian Building and Construction Commissioner v Pattinson [2022] HCA 13; 274 CLR 450 (Pattinson)] at [9], [15], [40]–[41] (Kiefel CJ, Gageler, Keane, Gordon, Steward and Gleeson JJ).\n(b) Deterrence, both specific (to the contravenor) and general (of others), is hence the primary objective to be taken into account in assessing the appropriate penalty: Australian Competition and Consumer Commission v BlueScope Steel Ltd (No 6) [2023] FCA 1029 (BlueScope (No 6)) at [25] (O’Bryan J).\n(c) The penalty must not be so low that it may be regarded by the contravenor as “an acceptable cost of doing business”: Singtel Optus Pty Ltd v Australian Competition and Consumer Commission [2012] FCAFC 20; 287 ALR 249 (Singtel Optus v ACCC) at [62]–[63] (Keane CJ, Finn and Gilmour JJ) cited in Australian Competition and Consumer Commission v TPG Internet Pty Ltd [2013] HCA 54; 250 CLR 640 (ACCC v TPG Internet Pty Ltd) at [65] (French CJ, Crennan, Bell and Keane JJ) and Pattinson at [17]. This is ultimately another facet of deterrence.\n(d) The appropriate penalty “is one that strikes a reasonable balance between oppressive severity and the need for deterrence in respect of a particular case”: Pattinson at [46]. Whether a penalty would be considered “oppressive” is not to be determined by whether or not the contravenor has the capacity to pay a certain penalty: BlueScope (No 6) at [143]. A company’s financial circumstances will be relevant for the determination of an appropriate penalty. An oppressive penalty is one which went beyond what was necessary for the purposes of deterrence: Pattinson at [40] citing NW Frozen Foods Pty Ltd v Australian Competition and Consumer Commission (1996) 71 FCR 285 at 293 (Burchett and Kiefel JJ).\n(e) In determining a penalty, the Court should have regard to the statutory maximum penalty as one of the relevant factors. While this is not the sole factor to be considered, there should be “some reasonable relationship between the theoretical maximum and the final penalty imposed”: Australian Competition and Consumer Commission v Reckitt Benckiser (Australia) Pty Ltd [2016] FCAFC 181; 340 ALR 25 at [55] and [155]–[156] [Reckitt Benckiser], cited in Pattinson at [53].\n(f) The relevant factors for the determination of penalty include, but are not limited to, the “French factors”, being those articulated by French J in Trade Practices Commission v CSR Ltd [1990] FCA 762; [1991] ATPR ¶41-076 at 52,152 (French J), quoted with approval in the joint judgment in Pattinson at [18] as informing the assessment of “a penalty of appropriate deterrent value”, and noting at [19] that this list of possible relevant considerations is not a legal checklist:\n1. The nature and extent of the contravening conduct.\n2. The amount of loss or damage caused.\n3. The circumstances in which the conduct took place.\n4. The size of the contravening company.\n5. The degree of power it has, as evidenced by its market share and ease of entry into the market.\n6. The deliberateness of the contravention and the period over which it extended.\n7. Whether the contravention arose out of the conduct of senior management or at a lower level.\n8. Whether the company has a corporate culture conducive to compliance, as evidenced by educational programs and disciplinary or other corrective measures in response to an acknowledged contravention.\n9. Whether the company has shown a disposition to co-operate with the authorities responsible for enforcement of the Act in relation to contravention.\n(g) Determination of an appropriate civil penalty requires a multi-factorial approach, “identifying and balancing all the factors relevant to the contravention, and where the result is arrived at by a process of ‘instinctive synthesis’ of the relevant factors”: BlueScope (No 6) at [32], citing Reckitt Benckiser at [44].\n(h) No discount will apply due to the contravention being in the nature of an attempt (including an attempt to induce), rather than a completed contravention. Such a discount is not contemplated by the CCA, with s 76(1)(b) and (d) indicating instead that the approach to assessing a penalty for, and the maximum penalty applicable to, an attempt is the same as that for a completed contravention.\n(i) Where a pecuniary penalty is imposed as one part of penalty orders, the non-pecuniary orders are a relevant consideration for the Court’s assessment of the level of penalty required to achieve general deterrence: see, e.g., Australian Competition and Consumer Commission v Ashton Raggatt McDougall Pty Ltd [2023] FCA 351; 167 ACSR 376 at [83] (Moshinsky J); Australian Competition and Consumer Commission v First Class State Roofing Pty Ltd [2022] FCA 1093 at [17] (Yates J). Thus, such orders as compliance programs and injunctions may affect the level of penalty having “appropriate deterrent value” in all the circumstances.\n(j) While comparable cases may be used as a guide to assess the appropriateness of a pecuniary penalty, each case will turn on its own facts and there is no requirement for consistency in the size of penalties applied from case to case. Rather, there must be consistency in the legal principle applied to reach those penalties: see Australian Competition and Consumer Commission v Employsure Pty Ltd [2023] FCAFC 5; 407 ALR 302 (Rares, Stewart, Abraham JJ); Singtel Optus v ACCC at [60] (Keane CJ, Finn and Gilmour JJ) and Australian Competition and Consumer Commission v Woolworths [2016] FCA 44 at [129], [133].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 143,
+    "headings": [
+     "CIVIL PENALTY",
+     "Relevant Principles"
+    ],
+    "text": "Where the risk of detection is low, the authorities make clear that the penalty will need to be correspondingly higher to account for that. Otherwise, it may remain worthwhile to take a chance that the conduct may be discovered, and that a penalty might be imposed, to secure the full range of likely or anticipated benefits: Australian Competition and Consumer Commission v Delta Building Automation Pty Ltd (No 2) [2024] FCA 580 at [55] (Bromwich J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 144,
+    "headings": [
+     "CIVIL PENALTY",
+     "Relevant Principles"
+    ],
+    "text": "In Australian Competition and Consumer Commission v Yazaki Corporation [2018] FCAFC 73; (2018) 262 FCR 243 at 300 [257], the Full Court observed that penalties for cartel conduct need to reflect that such conduct is “generally regarded as the most pernicious of all breaches of competition law”, is “often attended by secrecy”, “notoriously difficult to identify” and may only be detected a long time after it manifests. The Full Court concluded that those matters need to be reflected in an appropriate penalty.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 145,
+    "headings": [
+     "CIVIL PENALTY",
+     "Principles governing agreed penalties"
+    ],
+    "text": "It is in the public interest for parties to jointly agree on civil regulatory penalty orders and the Court may act on the parties’ joint penalty submissions in determining an appropriate civil penalty.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 146,
+    "headings": [
+     "CIVIL PENALTY",
+     "Principles governing agreed penalties"
+    ],
+    "text": "In Commonwealth v Director, Fair Work Building Industry Inspectorate [2015] HCA 46; (2015) 258 CLR 482, the High Court explained the proper approach to civil regulatory orders which are sought on an agreed basis and reaffirmed the practice established in NW Frozen Foods Pty Ltd v Australian Competition & Consumer Commission [1996] FCA 1134; (1996) 71 FCR 285 and Ministry for Industry, Tourism & Resources v Mobil Oil Australia Pty Ltd [2004] FCAFC 72; [2004] ATPR 41-993.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 147,
+    "headings": [
+     "CIVIL PENALTY",
+     "Principles governing agreed penalties"
+    ],
+    "text": "Specifically, the plurality in FWBII stated at [46] (French CJ, Kiefel, Bell, Nettle and Gordon JJ):\n[T]here is an important public policy involved in promoting predictability of outcome in civil penalty proceedings and that the practice of receiving and, if appropriate, accepting agreed penalty submissions increases the predictability of outcome for regulators and wrongdoers. As was recognised in Allied Mills and authoritatively determined in NW Frozen Foods, such predictability of outcome encourages corporations to acknowledge contraventions, which, in turn, assists in avoiding lengthy and complex litigation and thus tends to free the courts to deal with other matters and to free investigating officers to turn to other areas of investigation that await their attention.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 148,
+    "headings": [
+     "CIVIL PENALTY",
+     "Principles governing agreed penalties"
+    ],
+    "text": "Their Honours further stated at [58]:\nSubject to the court being sufficiently persuaded of the accuracy of the parties’ agreement as to facts and consequences, and that the penalty which the parties propose is an appropriate remedy in the circumstances thus revealed, it is consistent with principle and for the reasons identified in Allied Mills, highly desirable in practice for the court to accept the parties’ proposal and therefore impose the proposed penalty.\n(Original emphasis.)",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 149,
+    "headings": [
+     "CIVIL PENALTY",
+     "Principles governing agreed penalties"
+    ],
+    "text": "Their Honours went on to observe the propriety of a court receiving joint submissions as to facts and penalty and imposing the proposed penalty if persuaded that it is appropriate in circumstances where one party is the regulator in a civil penalty proceeding: FWBII at [60]. This is in large part because agreed penalty submissions advanced by specialist regulators, such as the ACCC, are able to offer “informed submissions as to the effects of contravention on the industry and the level of penalty necessary to achieve compliance”: FWBII at [60]–[61]. The Court may adopt an agreed penalty if it considers it to be an appropriate amount, even if it “might otherwise have been disposed to select some other figure”: FWBII at [47], citing NW Frozen Foods at 290 - 291; see also Uber B.V. at [9] (O’Bryan J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 150,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "Relevant to assessing the nature of the conduct and the circumstances in which it took place is whether it was “systemic, deliberate or covert”. Further, the Full Court in Volkswagen Aktiengesellshaft v Australian Competition and Consumer Commission [2021] FCAFC 49; (2021) 284 FCR 24 noted at [151] that greater weight may be placed on specific deterrence in circumstances where the conduct was “engaged in over a prolonged period of time” than if the conduct “was the result of careless, isolated conduct which was not concealed”. See also Cement Australia at 408 [55] (Greenwood J); J McPhee & Son (Australia) Pty Ltd v Australian Competition and Consumer Commission [2000] FCA 365; (2000) 172 ALR 532 at 577–8 [158] and 579 [163] (the Court).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 151,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "Perfection has admitted in the SAFA:\n(1) nine contraventions of the cartel provisions of the CCA, comprising:\n(a) three instances of making an arrangement or understanding containing a cartel provision; and\n(b) six instances of giving effect to those provisions; and\n(2) a further attempt to make an arrangement or arrive at an understanding containing a cartel provision.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 152,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "Perfection in the SAFA at [145] has also admitted to an instance where it made an arrangement or understanding containing a cartel provision which is out of time for penalty, and for which the ACCC only seeks declarations.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 153,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "The admitted contraventions in time for penalty occurred in respect of four Produce Weeks over the course of a seven-month period.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 154,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "All of the admitted contraventions in time for penalty involved Mr Cartisano. Mr Cartisano instigated the conduct in all instances but one via text communications or phone calls with his counterpart, Mr Nave, who worked as a General Sales Manager at Fragapane. While Mr Cartisano was not part of Perfection’s senior management, he was responsible for determining the prices of broccoli, cauliflower and iceberg lettuce to be offered to ALDI, for delivery to the ALDI DCs at Prestons and/or Minchinbury, at the relevant time: SAFA at [104.1].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 155,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "During the period in which the admitted contraventions occurred, Fragapane and Perfection were competitors who both supplied broccoli, cauliflower and iceberg lettuce to ALDI. Perfection knew that Fragapane was a supplier to ALDI. While the contravening conduct was not the product of any deliberate disregard of the CCA, it was deliberate in the sense that Mr Cartisano pursued a course of action which sought to ensure that Perfection’s competitor, Fragapane, was aware of the prices that Mr Cartisano submitted or proposed to submit to ALDI in respect of broccoli, cauliflower and iceberg lettuce (as relevant) in the relevant Produce Weeks and that Fragapane submitted to ALDI the same price or a price not lower than that submitted by Perfection: SAFA at [104.3].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 156,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "This knowledge and course of action are illustrated by Mr Cartisano’s communications with Mr Nave as to the prices that each of Perfection and Fragapane should submit to ALDI in advance of the deadline on Monday morning at 8 am, which were clear and unequivocal. For example:\n(1) during Produce Week 2019-44, Mr Cartisano communicated to Mr Nave proposed prices for broccoli for ALDI and said “Please hold on these prices” and “We need to stick together”. Perfection adhered to the arrangement or understanding reached in the course of the communications, giving effect to it by submitting quotes for broccoli which aligned with the price indicated in Mr Cartisano’s messages: SAFA at [36] and [39];\n(2) during Produce Week 2020-04, Mr Cartisano communicated prices for broccoli, cauliflower and iceberg lettuce to Mr Nave, and said “This is exactly what you guys need to do please”, “Do Caulies and broc exactly the same” and “Do lettuce $25.80 or $26.20 not lower”. Perfection adhered to the arrangement or understanding reached in the course of the communications, giving effect to it by submitting quotes for broccoli, cauliflower and iceberg lettuce which aligned with the price indicated in Mr Cartisano’s message: SAFA at [78], [83] and [84]; and\n(3) during Produce Week 2020-20, Mr Cartisano communicated prices for broccoli, cauliflower and iceberg lettuce to Mr Nave and said “PLEASE STICK SOLID – it’s cold and things will slow down”. Perfection has admitted that this conduct was an attempt to agree to an arrangement or understanding in contravention of the CCA: SAFA at [152].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 157,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "The arrangements occurred in a context where both Perfection and Fragapane were substantial suppliers of broccoli, cauliflower and iceberg lettuce to ALDI. The effect of the conduct was to undermine ALDI’s competitive tendering processes for staple products purchased by consumers.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 158,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "The admitted conduct occurred in the course of text messages and telephone calls between Mr Cartisano and Mr Nave, and ALDI was not made aware that Perfection and Fragapane were communicating about prices: SAFA at [104.6].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 159,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "The nature, extent and circumstances of conduct"
+    ],
+    "text": "The communications were contrary to the confidentiality obligations that Mr Cartisano owed to Perfection: SAFA at [10] and [104.6].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 160,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Maximum penalty"
+    ],
+    "text": "There must be a reasonable relationship between the maximum penalty available for a contravention and the penalty imposed, such that the circumstances of the contravener and the circumstances of the contravening conduct are taken into account. However, beyond that, the maximum penalty does not constrain the exercise of the discretion to set a penalty amount: Delta Building Automation at [23] (Bromwich J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 161,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Maximum penalty"
+    ],
+    "text": "The maximum penalty which the Court may impose on Perfection in respect of the admitted contraventions is governed by s 76(1A) of the CCA, as in force at the time of the contraventions, which provided as follows:\n(1A) The pecuniary penalty payable under subsection (1) by a body corporate is not to exceed:\n(aa) for each act or omission to which this section applies that relates to section 45AJ or 45AK—the greatest of the following:\n(i) $10,000,000;\n(ii) if the court can determine the total value of the benefits that have been obtained (within the meaning of Division 1 of Part IV) by one or more persons and that are reasonably attributable to the act or omission—3 times that total value;\n(iii) if the Court cannot determine the total value of those benefits—10% of the annual turnover (within the meaning of Division 1 of Part IV) of the body corporate during the period (the turnover period) of 12 months ending at the end of the month in which the act or omission occurred;",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 162,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Maximum penalty"
+    ],
+    "text": "The ACCC and Perfection jointly submit, and I agree, that the “turnover” limb in s 76(1A)(aa)(iii) of the CCA applies to the admitted contraventions in time for penalty (save for the attempted contravention) because:\n(1) the total value of the benefits obtained by Perfection is not known, is not an amount that is calculable, and therefore cannot be determined by the Court for the purpose of s 76(1A)(aa)(ii) of the CCA; and\n(2) the “Annual Turnover” of the Glasshouse Group (as defined in [5.3] and [125] of the SAFA) in the 12 months ending 31 January 2020 was $618,814,866 (i.e., greater than $10 million) noting that:\n(a) the admitted contraventions took place in relation to four Produce Weeks in that 12-month period; and\n(b) there are no allegations made against any body corporate related to Perfection.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 163,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Maximum penalty"
+    ],
+    "text": "Accordingly, the maximum total penalty for nine admitted contraventions in time for penalty (being three s 45AJ “make” contraventions and six s 45AK “give effect” contraventions) is nine times 10% of the “Annual Turnover” amount referred to in the SAFA at paragraph [131], being nine times $61,881,487 which is a total of $556,933,383.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 164,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Maximum penalty"
+    ],
+    "text": "The maximum penalty for the admitted attempt contravention is $10 million.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 165,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Maximum penalty"
+    ],
+    "text": "The maximum total penalty for the nine admitted contraventions and the admitted attempt contravention is, therefore, $566,933,383.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 166,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Loss or damage"
+    ],
+    "text": "Loss or damage is a mandatory statutory factor. The potential for loss or damage is also a relevant consideration, because cartel conduct is “inimical to, destructive of and may lead to a loss of public confidence in, Australia’s markets and economic system”: Director of Public Prosecutions v Wallenius Wilhelmsen Ocean AS [2021] FCA 52 at [242] (Wigney J); BlueScope (No 6) at [87] (O’Bryan J); Australian Competition and Consumer Commission v Uber B.V. [2022] FCA 1466 at [33] and [34] (O’Bryan J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 167,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Loss or damage"
+    ],
+    "text": "The categories of loss or damage which may be relevant in an assessment of penalties are broad. For example, it may extend, in the appropriate case, to the loss of an opportunity for a consumer to make a different purchasing decision (see, for example, Australian Competition and Consumer Commission v Coles Supermarkets Australia Pty Limited [2015] FCA 330; (2015) 327 ALR 540 at 554 [57] (Allsop CJ)) or to economic, social and cultural harms (see, for example, Australian Competition and Consumer Commission v Birubi Art Pty Ltd (in liq) [2019] FCA 996; (2019) 374 ALR 776 at 799 [93] (Perry J)).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 168,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Loss or damage"
+    ],
+    "text": "The cartel arrangements in question in this matter caused harm by suppressing and distorting price competition between Perfection and Fragapane for the affected Produce Weeks. They also caused harm by subverting the tender process undertaken by ALDI to secure fresh produce, for supply to consumers, at competitive prices, having regard to the prevailing market conditions. The conduct also had the potential to cause losses to ALDI or downstream customers in the form of higher prices for affected produce during the relevant Produce Weeks.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 169,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Loss or damage"
+    ],
+    "text": "It is not possible to quantify the extent of any loss or damage in this case for the reasons set out at [100] above.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 170,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "No previous finding of contravention"
+    ],
+    "text": "As stated at [116] above, Perfection has not previously been found by a court to have engaged in conduct that contravened the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 171,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Benefit"
+    ],
+    "text": "As a matter of principle, effective deterrence requires that the penalty be substantial relative to the anticipated possible gain to be made from it, even if no actual profit was made. This is to ensure that those engaged in trade and commerce are deterred from the cynical calculation involved in weighing up the risk of penalty against the profits to be made from contravention by considering any penalty as simply the cost of doing business. Courts have recognised these indirect benefits which include benefits that flow from the suppression or distortion of competition. Those benefits are unlikely to be able to be quantified: BlueScope (No 6) at [28] (O’Bryan J); Reckitt Benckiser at 63 [153]; Australian Competition and Consumer Commission v Cement Australia Pty Ltd [2017] FCAFC 159; (2017) 258 FCR 312 (Cement Australia 2017) at 453–4 [467] (Middleton, Beach and Moshinsky JJ); Singtel Optus v ACCC at [62]–[63] (Keane CJ, Finn and Gilmour JJ); Commonwealth Director of Public Prosecutions v Aussie Skips Bin Services Pty Ltd [2024] FCA 122 at [130] (Wigney J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 172,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Benefit"
+    ],
+    "text": "Perfection received direct and indirect benefits from the “make” and “give effect” contraventions admitted in the SAFA that are relevant for the purposes of assessing penalty. I accept the ACCC and Perfection’s submissions as to why those benefits cannot be quantified.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 173,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Benefit"
+    ],
+    "text": "The contravening conduct enabled Perfection to more comfortably submit or maintain higher prices for these fresh produce lines in the affected Produce Weeks with a reduced risk of being undercut by Fragapane submitting lower prices. I accept the ACCC and Perfection’s submissions that it is not possible to ascertain the extent to which the prices, which would have been submitted by Perfection, would have been lower in the absence of the cartel arrangements. In the circumstances, I accept that it is not possible to quantify the extent of any direct monetary benefit to Perfection.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 174,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Benefit"
+    ],
+    "text": "Perfection also obtained indirect benefits, including that Perfection was able to maintain its relationship with ALDI and also to avoid the perception by ALDI that Perfection was expensive relative to other suppliers (which may otherwise have caused reputational or commercial harm to Perfection). These indirect benefits included enabling Perfection to maintain its supply arrangements with ALDI for the affected produce in the relevant season but also for the subsequent season. These benefits cannot be quantified.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 175,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Benefit"
+    ],
+    "text": "The ACCC does not contend that Perfection obtained any benefit from the attempted contravention in respect of Produce Week 2020-20.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 176,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "The contravenor’s size and financial position are relevant considerations in determining whether a civil penalty will achieve deterrence. In Pattinson at 474 [60], Kiefel CJ, Gageler, Keane, Gordon, Steward and Gleeson JJ observed:\nIn this regard, it is simply undeniable that, all other things being equal, a greater financial incentive will be necessary to persuade a well-resourced contravenor to abide by the law rather than to adhere to its preferred policy than will be necessary to persuade a poorly resourced contravenor that its unlawful policy preference is not sustainable. …",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 177,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "This consideration is relevant both to specific and general deterrence. As observed by Murphy J in Australian Competition and Consumer Commission v Samsung Electronics Australia Pty Ltd [2022] FCA 875 at [65]:\n[t]he size of a contravening company is not only relevant to the power it can wield, but also to the size of the penalty necessary to have an appropriate deterrent effect, not only on the company itself but also on companies which will pay attention to the penalties imposed on businesses of a similar size…",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 178,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "The size of a parent company may be of relevance when the parent bears some responsibility for the subsidiary’s conduct, or where it is relevant to the subsidiary’s capacity to meet a pecuniary penalty: Schneider Electric (Australia) Pty Ltd v Australian Competition and Consumer Commission [2003] FCAFC 2; (2003) 127 FCR 170 at 181 [49] (Merkel J, with Black CJ agreeing and Sackville J agreeing on this point); Australian Securities and Investments Commission v Ultiqa Lifestyle Promotions Ltd (In Liq) (No 2) [2022] FCA 1228 at [45](2)–(3) (Downes J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 179,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "Further, if a contravener is part of a much larger, internally coordinated and wealthy corporate group, it is appropriate to take account of this corporate structure in assessing deterrence: Australian Securities and Investments Commission v Westpac Banking Corp (Omnibus) [2022] FCA 515; (2022) 407 ALR 1 at [128] (Beach J); Chief Executive Officer of the Australian Transaction Reports and Analysis Centre v Crown Melbourne Ltd [2023] FCA 782; (2023) 168 ACSR 421 at [199] (Lee J); Australian Securities and Investments Commission v HCF Life Insurance Co Pty Ltd (Penalty) [2025] FCA 454 at [94] (Jackman J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 180,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "Perfection is one of a number of subsidiaries in the Glasshouse Group. Perfection has been a wholly owned subsidiary of the Glasshouse Group since March 2022, following a corporate restructure. Prior to March 2022, Perfection was a wholly owned subsidiary of Como Glasshouse Investments (a reference to the Group below refers to the Glasshouse Group or Como Glasshouse Investments, as applicable). Perfection does not operate as a standalone entity, maintain separate back-office support functions, or prepare mandatory statutory reports as a standalone business.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 181,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "Notwithstanding this, Perfection is a substantial business in its own right. Perfection is one of the entities that operates the supply division of the Glasshouse Group supply chain, and the only entity within the Glasshouse Group that supplies broccoli, cauliflower and iceberg lettuce to ALDI in Australia. While Perfection does not prepare audited standalone financial statements, financial data generated by Perfection and provided to the ACCC indicates that Perfection’s annual revenue in 2019/20 was approximately $638 million. Perfection accounted for a substantial proportion of the Glasshouse Group’s total annual revenue in the period. At the time of the relevant conduct in 2019 and 2020, Perfection was the second largest supplier of fresh produce in Australia.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 182,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "The Glasshouse Group has 470 employees, supplemented by 800 to 2,300 workers provided by labour hire providers due to the seasonality requirements of a produce-based business.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 183,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "The Group's revenue increased from approximately $648 million in the 2019-2020 financial year (the year the contraventions occurred) to approximately $929 million in the 2023-2024 financial year.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 184,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "The Group's gross profit increased from approximately $153 million in the 2019-2020 financial year to approximately $294 million in the 2023-2024 financial year. The Group's net assets increased significantly from approximately $39 million in the 2019-2020 financial year to approximately $369 million in the 2023-2024 financial year.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 185,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Perfection’s size and financial position"
+    ],
+    "text": "In the same period, the Group's net profit decreased from approximately $6.6 million in the 2019-2020 financial year to a net loss of approximately $27.5 million in the 2023-2024 financial year (as a result of a number of events including floods in FY2021-22, tomato virus, cyber-attack and losses sustained in the Group’s vine operations). The Glasshouse Group's current revenue (in FY2025-26) is approximately $906 million, its gross profit is approximately $259 million, its net assets are valued at approximately $230 million and its net profit/loss in the same period was a net loss of approximately $66 million.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 186,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "No knowledge or involvement of senior management"
+    ],
+    "text": "At all material times, Perfection's senior management:\n(1) was aware that Perfection staff engaged with a range of growers and wholesalers to obtain market information, in order to ensure that Perfection was procuring the relevant fresh produce at prices most favourable to Perfection and was submitting prices to supply ALDI and other customers that maximised Perfection's supplies to customers; and\n(2) was not aware that Mr Cartisano was engaging in the contravening conduct to which Perfection now admits.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 187,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "No knowledge or involvement of senior management"
+    ],
+    "text": "Further, the contravening conduct was not instigated at the senior management level of Perfection. There was no involvement by senior management in the conduct.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 188,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Culture of Compliance"
+    ],
+    "text": "At the time of the admitted contraventions, Perfection did not have a program for compliance with the CCA or any training in place for staff members who interacted with suppliers, growers, customers and competitors and whose duties could result in them being involved in conduct that may contravene the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 189,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Culture of Compliance"
+    ],
+    "text": "Further, Perfection did not employ an in-house legal counsel responsible for ensuring the company’s compliance with the CCA, notwithstanding the size of the business and the large number of employees.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 190,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Culture of Compliance"
+    ],
+    "text": "However, Perfection has implemented a number of compliance measures, including:\n(1) since September 2024, competition law training, including:\n(a) face to face and online training for markets, category and sales teams and other relevant personnel on 30 September 2024, 12 November 2024, 27 May 2025, 25 June 2025, 6 August 2025 and 12 November 2025;\n(b) face to face and online training for directors, management, marketing and innovation teams on 27 May 2025;\n(c) an online, interactive compliance training platform, prioritising the Anti-Competitive Conduct module, implemented on 24 September 2025 to all staff members and on 9 March 2026 to the Board of Directors;\n(2) in March 2025, employing a dedicated in-house counsel and compliance officer;\n(3) circulating by way of its intranet a Competition Law and Compliance Policy, to which Perfection has referred its employees during the various training sessions identified above;\n(4) on 1 July 2026, finalising an organisational restructure with the intent to create more separation, clarity and accountability in relation to its supply teams (responsible for communicating with growers) and sales teams (responsible for communicating with retailers), which is supported by a Delegations of Authority Policy; and\n(5) taking steps to implement a compliance program and to improve its culture of compliance across the business, including by continually reinforcing behaviours during group-wide town halls and newly-established extended leadership team meetings, by encouraging employees to seek legal advice, and by encouraging disclosure of behaviours through an anonymous whistleblower platform, which is advertised through posters, newsletters, at town halls and on the intranet.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 191,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Culture of Compliance"
+    ],
+    "text": "Notwithstanding that Perfection is in the process of implementing a compliance program, and its willingness to enter into probation orders, a substantial penalty is still warranted because a “sufficiently stern penalty response” is necessary to incentivise companies in a similar position to implement systems that ensure compliance with competition law obligations: Fair Work Ombudsman v 85 Degrees Coffee Australia Pty Ltd [2024] FCA 576 at [61] (Bromwich J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 192,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Cooperation and contrition"
+    ],
+    "text": "The ACCC and Perfection jointly submit that Perfection should have the benefit of a cooperation discount (which they have factored into the agreed pecuniary penalty of $12 million) on the basis of:\n(1) Perfection’s willingness to assist the ACCC during its investigation;\n(2) Perfection providing material information to the ACCC on a voluntary basis during the course of the ACCC's investigation;\n(3) Perfection having confirmed its willingness to cooperate with the ACCC prior to the ACCC commencing proceedings;\n(4) Perfection’s admissions as to liability and assistance in preparing, and its agreement to, the SAFA and joint submissions; and\n(5) Perfection’s agreement to the terms of relief to be sought from the Court to resolve the proceeding, which was reached after defences were filed on 7 May 2026 but before a mediation between the ACCC and the Respondents on 31 July 2026.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 193,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Cooperation and contrition"
+    ],
+    "text": "Notably, the timing of Perfection’s cooperation (avoiding a trial on liability) advances general deterrence because it frees up regulator resources for other investigative and compliance activities. In addition, it also frees up court resources.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 194,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Cooperation and contrition"
+    ],
+    "text": "Perfection’s cooperation also evidences contrition and acceptance of responsibility for the admitted contraventions.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 195,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "If there is an interrelationship between the factual and legal elements of more than one contravention by the same person, the Court may group those contraventions together into a course of conduct to “avoid double punishment for those parts of the contraventions that involve overlap in wrongdoing”: Australian Securities and Investments Commission v Vanguard Investments Pty Ltd (No 2) [2024] FCA 1086 at [116] (O’Bryan J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 196,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "The course of conduct principle, which derives from criminal law, is a tool of analysis that allows the Court to consider one penalty that encompasses the contraventions that constitute each course of conduct. The penalty that results from application of the course of conduct principle need not be derived mathematically by aggregating the penalty for individual contraventions: Australian Competition and Consumer Commission v Airbnb Ireland UC [2023] FCA 1633; (2023) 170 ACSR 608 at 619 [50] (McElwaine J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 197,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "To apply the course of conduct principle is not to downplay the wrongdoing and does not mean converting the many separate contraventions into only one contravention: Australian Competition and Consumer Commission v Murray Goulburn Co-Operative Co Ltd [2018] FCA 1964 at [29] (Beach J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 198,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "That is, the statutory maximum for one contravention is not converted into a maximum for the entire course of conduct; the maximum continues to apply to each contravention which forms part of the course of conduct: Australian Competition and Consumer Commission v Get Qualified Australia Pty Ltd (in liq) (No 3) [2017] FCA 1018 at [36]–[38], [58(e)–(f)] (Beach J); Australian Competition and Consumer Commission v Ford Motor Company of Australia Ltd [2018] FCA 703; (2018) 360 ALR 124 at 137–8 [50]–[54] (Middleton J). Further, notwithstanding a grouping into courses of conduct, it remains critical to ensure that the penalties ultimately imposed are of appropriate deterrent value having regard to the actual, substantive wrongdoing: Reckitt Benckiser at 59–61 [139]–[145] (the Court); Cement Australia 2017 at 448–9 [425]–[428] (the Court).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 199,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "In appropriate cases, the Court may impose a single penalty for multiple contraventions where that course is agreed or accepted as being appropriate: Australian Building and Construction Commissioner v Construction, Forestry, Mining and Energy Union [2017] FCAFC 113; (2017) 254 FCR 68 at 100 [149] (the Court).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 200,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "The making of an arrangement or understanding and the giving effect to it are to be penalised separately, consistently with the deliberate creation by the legislature of separate contraventions: Cement Australia 2017 at 449 [431]–[432] (the Court).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 201,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "Perfection’s contraventions of s 45AK of the CCA should be grouped as a single course of conduct in respect of each of PW 2020-03 and PW 2020-04. In respect of PW 2020-03, Perfection contravened s 45AK twice, by giving effect to each of the two cartel provisions of the 2020-03 Pricing Arrangement or Understanding concerning broccoli and iceberg lettuce respectively. In respect of PW 2020-04, Perfection contravened s 45AK three times, by giving effect to each of the three cartel provisions of the 2020-04 Pricing Arrangement or Understanding concerning broccoli, cauliflower and iceberg lettuce respectively.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 202,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "In each case, the contraventions of s 45AK of the CCA falling within the same Produce Week are interrelated in their factual elements in the manner described in the authorities cited above. Within each Produce Week:\n(1) the contraventions arose from a single arrangement or understanding, arrived at through one continuing course of dealing between the same two individuals;\n(2) each contravention was constituted by the submission or maintenance of quotes to ALDI in the Quotation Period; and\n(3) the contraventions are distinguished from one another only by the produce line to which the relevant cartel provision related.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 203,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Course of conduct"
+    ],
+    "text": "To fix a separate penalty in respect of each produce line would be to punish Perfection more than once for what was in substance a single episode of giving effect to the one arrangement or understanding.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 204,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Deterrence"
+    ],
+    "text": "Perfection’s size, financial position and financial resources are relevant to setting an appropriate penalty which specifically deters Perfection from engaging in similar conduct in future. A lower penalty could be regarded as an acceptable cost of doing business. It is also relevant to general deterrence because other companies will pay attention to the penalties imposed on businesses of a similar size.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 205,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Deterrence"
+    ],
+    "text": "The ACCC and Perfection submit that the agreed penalties are appropriate to generally deter participants in the fresh produce industry (both Perfection and industry participants more generally) from acting on incentives which may be a structural feature of the fresh produce supply chain, including any opportunities for price-fixing as a result of either:\n(1) frequent and informal contact between industry participants, including suppliers like Perfection, growers and other wholesalers when procuring or selling fresh produce; or\n(2) the price volatility of fresh produce, including, in particular, broccoli, cauliflower and iceberg lettuce.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 206,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Deterrence"
+    ],
+    "text": "Further, considerations of deterrence bear upon the relationship between the penalty and the profit derived from the contravening conduct. This was a case where the conduct was concealed and not easily detected in that the conduct occurred in the course of text messages and telephone calls between Mr Cartisano and Mr Nave, and where Mr Cartisano did not tell ALDI that he was communicating with Mr Nave. In these circumstances, general and specific deterrence may justify a higher penalty. This is because where conduct is difficult to detect, a penalty equivalent to, or only slightly exceeding, that profit may be regarded by a contravener as an acceptable cost of doing business on a strict cost-benefit analysis. That principle has long been recognised in relation to cartel conduct, which as a class is difficult to detect: Volkswagen at 50 [152] (Wigney, Beach and O’Bryan JJ) and the cases cited therein.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 207,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Deterrence"
+    ],
+    "text": "Through its investigation, the ACCC identified informal communications between Perfection and two other suppliers of fresh produce to ALDI: Fragapane and Hydro. Those communications include the five instances in respect of which Perfection has made admissions in the SAFA. They also include a further instance of conduct in January 2024 involving telephone calls between an employee of Perfection and an employee of Hydro, shortly before Perfection submitted prices to ALDI for the supply of broccoli. As recorded at paragraph [117] of the SAFA, one or more of those communications constituted a communication between competitors about the prices proposed to be submitted to ALDI for the supply of broccoli. Perfection accepts that communications with a competitor about the prices proposed to be submitted to a customer for the supply of fresh produce are inappropriate.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 208,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Deterrence"
+    ],
+    "text": "Perfection has made no admissions of contravention in respect of the abovementioned 2024 conduct and, as part of the agreed resolution of this proceeding as between the ACCC and Perfection, the ACCC no longer presses its claim against Perfection in respect of the 2024 conduct. No penalty is therefore sought, and none may be imposed, in respect of the 2024 conduct.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 209,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Synthesis of appropriate penalty"
+    ],
+    "text": "The reasoning process in deriving a penalty figure having regard to the various relevant factors is conventionally described as one of “instinctive synthesis”, as explained by the High Court in Markarian v The Queen [2005] HCA 25; (2005) 228 CLR 357 at [37]. The High Court there held that the process requires a weighing together of all relevant factors, rather than a sequential, mathematical process (such as starting from some pre-determined figure and making incremental additions or subtractions for each separate factor). It emphasised further the importance of ensuring that the reasoning process is transparent: Markarian at [31]–[37] (Gleeson CJ, Gummow, Hayne and Callinan JJ) and cases cited therein.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 210,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Synthesis of appropriate penalty"
+    ],
+    "text": "This approach has been applied consistently in the civil penalty context. In BlueScope Steel Ltd (No 6) at [32], O’Bryan J observed:\nin common with criminal sentencing, determining a civil penalty usually involves multi-factorial decision-making, identifying and balancing all the factors relevant to the contravention, and where the result is arrived at by a process of “instinctive synthesis” of the relevant factors: Reckitt Benckiser at [44].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 211,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Synthesis of appropriate penalty"
+    ],
+    "text": "The ACCC and Perfection jointly submit that the pecuniary penalties in the aggregate sum of $12 million are appropriate for Perfection’s contraventions.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 212,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Synthesis of appropriate penalty"
+    ],
+    "text": "Specifically, the ACCC and Perfection jointly submit that:\n(1) in relation to the 2019-44 Pricing Arrangement or Understanding, which concerned a single produce line, an appropriate penalty for the “make” contravention is $1.5 million, and for the “give effect” contravention an appropriate penalty is $1 million;\n(2) in relation to the 2020-03 Pricing Arrangement or Understanding, an appropriate penalty for the “make” contravention is $2.25 million, and for the “give effect” contraventions (which should be grouped as a single course of conduct) an appropriate penalty is $1.5 million, the arrangement or understanding having concerned three produce lines and having been given effect to in respect of two;\n(3) in relation to the 2020-04 Pricing Arrangement or Understanding, an appropriate penalty for the “make” contravention is $2.25 million, and for the “give effect” contraventions (which should be grouped as a single course of conduct) an appropriate penalty is $2 million, the arrangement or understanding having concerned three produce lines. A penalty commensurate with that for the 2020-03 Pricing Arrangement or Understanding is appropriate, the two being of comparable scope and gravity; and\n(4) in relation to the 2020-20 Attempted Pricing Arrangement or Understanding (which concerned three produce lines), an appropriate penalty for the “attempt” contravention is $1.5 million.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 213,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Synthesis of appropriate penalty"
+    ],
+    "text": "The 2019-35 Pricing Arrangement or Understanding is out of time for penalty in accordance with s 77(2) of the CCA, as these proceedings were commenced on 1 September 2025. The ACCC seeks no pecuniary penalty in respect of it.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 214,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Synthesis of appropriate penalty"
+    ],
+    "text": "The proposed penalty has regard to the interrelationship between the contraventions concerning PW 2020-03 and those concerning PW 2020-04, which occurred within days of one another, arose from a continuing course of dealing between the same individuals, and concerned the same acquirer and overlapping product lines. The ACCC and Perfection jointly submit that the penalties proposed reflect that interrelationship and no further reduction on that account is required.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 215,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Totality"
+    ],
+    "text": "The ACCC and Perfection jointly submit that the proposed penalties totalling $12 million are just and appropriate and do not exceed what is proper for the full set of admitted contraventions: Australian Competition and Consumer Commission v Australian Safeway Stores Pty Ltd [1997] FCA 450; (1997) 145 ALR 36 at 53 (Goldberg J).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 216,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Payment by instalments"
+    ],
+    "text": "Perfection seeks an order that the pecuniary penalties be paid to the Commonwealth by instalments of $2 million commencing three months following the date of the judgment of the Court, and thereafter at six-monthly intervals until the penalty is paid in full. The ACCC does not oppose the order sought if the Court considers such an order appropriate to facilitate payment of the penalty necessary to achieve deterrence. That order is sought on the basis of the financial position of the Glasshouse Group as set out in the SAFA at [130] and [136].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 217,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Payment by instalments"
+    ],
+    "text": "Section 76(1) of the CCA empowers the Court to order a person to pay to the Commonwealth such pecuniary penalty as the Court determines to be appropriate. The subsection is silent as to the time or mode of payment. The Court has a discretion under that provision to order that a pecuniary penalty be paid by instalments, and that discretion is further supported by s 23 of the FCA Act.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 218,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Probation Order"
+    ],
+    "text": "The ACCC and Perfection seek an order, pursuant to ss 80 or 86C(1) of the CCA, or s 23 of the FCA Act, requiring Perfection to maintain and continue to implement a compliance program and an education and training program for its directors and employees, to ensure their awareness of the responsibilities and obligations under Part IV of the CCA.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 219,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Probation Order"
+    ],
+    "text": "Further, the ACCC and Perfection submit that the proposed probation order is appropriate in this case, as it will deliver a clear public benefit by ensuring that Perfection establishes institutional processes designed to encourage ongoing compliance with the CCA, and educating individuals within Perfection about their responsibilities and obligations under Part IV of the CCA. Having regard also to the features of the industry, including the extent of informal communications which can and did occur between market participants, the ACCC and Perfection submit that the proposed probation order is appropriate.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 220,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Costs"
+    ],
+    "text": "The Court may order that a party pay another party’s costs in a specified sum pursuant to s 43(3)(d) of the FCA Act and r 40.02(b) of the Federal Court Rules 2011 (Cth).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 221,
+    "headings": [
+     "APPLICATION OF FACTORS",
+     "Costs"
+    ],
+    "text": "Perfection has agreed to pay a contribution to the ACCC’s costs of the proceeding pursuant to s 43 of the FCA Act in the sum of $200,000.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 222,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "Having considered the agreed facts and admissions made by Perfection in the SAFA, and the joint submissions of the ACCC and Perfection, I am satisfied that the proposed total civil penalty of $12 million is appropriate for the following reasons.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 223,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "Whilst the admitted conduct of Perfection is egregious, it was conduct engaged in by one employee without the knowledge or acquiescence of senior management. The total value of the broccoli, cauliflower, and iceberg lettuce supplied to ALDI by Perfection which was affected by the contraventions admitted in the SAFA was approximately $527,000. The contravening conduct occurred in four weeks over a seven-month period, being between August 2019 and October 2019, and then between December 2019 and May 2020, which involved:\n(1) nine contraventions of the cartel provisions of the CCA, comprising three instances of making an arrangement or understanding containing a cartel provision, and six instances of giving effect to those provisions: SAFA [146]–[151]; and\n(2) a further attempt to make an arrangement or arrive at an understanding containing a cartel provision: SAFA [152].",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 224,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "The contravening conduct was episodic and was not a part of an ongoing pattern of conduct which was occurring on a weekly or monthly basis for a continuous or extended period of time.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 225,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "Whilst the ACCC and Perfection agree that it is not possible to quantify the benefit or the loss and damage occasioned by the contravening conduct, the SAFA at [134] and [135] in the redacted information reveals that Perfection’s gross revenue attributable to the supply of broccoli, cauliflower and iceberg lettuce to ALDI in 2019 and in 2020 (the years in which the contraventions occurred) is substantially less than the $12 million civil penalty. The redacted information also reveals that the net margin on sales of broccoli, cauliflower and lettuce to ALDI in the 2019 and 2020 years was a small fraction of the $12 million civil penalty.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 226,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "The proposed civil penalty of $12 million provides a specific deterrent to Perfection repeating the contravening conduct, as the civil penalty vastly exceeds by an order of magnitude the net margin Perfection derived from the supply of broccoli, cauliflower and iceberg lettuce to ALDI in the 2019 year, or the 2020 year, being the years in which the contravening conduct occurred.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 227,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "When considering each pricing arrangement or understanding (the nine contraventions and one attempt) individually:\n(1) In relation to the 2019-44 Pricing Arrangement or Understanding, which concerned a single produce line, the penalty for the “make” contravention is $1.5 million and for the “give effect” contravention, the penalty is $1 million.\n(2) In relation to the 2020-03 Pricing Arrangement or Understanding, the penalty for the “make” contravention is $2.25 million, and for the “give effect” contraventions (which should be grouped as a single course of conduct), the penalty is $1.5 million, the arrangement or understanding having concerned three produce lines and having been given effect to in respect of two.\n(3) In relation to the 2020-04 Pricing Arrangement or Understanding, the penalty for the “make” contravention is $2.25 million, and for the “give effect” contraventions (which should be grouped as a single course of conduct), the penalty is $2 million, the arrangement or understanding having concerned three produce lines.\n(4) In relation to the 2020-20 Attempted Pricing Arrangement or Understanding (which concerned three produce lines), the penalty for the “attempt” contravention is $1.5 million.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 228,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "In the above context, taking into account total sales of broccoli, cauliflower and iceberg lettuce to ALDI in the relevant years of 2019 and 2020; the net margin made on those sales in the relevant years; and the amount of the penalty imposed for each of the nine contraventions and one attempt, I am satisfied that the size of the penalty will act as a specific deterrent for Perfection from engaging in similar conduct in the future, and act as a general deterrent to other participants in the fresh produce industry from engaging in similar contravening conduct: Fewstone Pty Ltd v Australian Competition and Consumer Commission [2026] FCAFC 104 at [58]–[60] (Collier, Neskovcin and Moore JJ).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 229,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "The total civil penalty of $12 million is a penalty agreed between the ACCC and Perfection. As has been noted earlier in these reasons, there is an important public policy in the Court promoting predictability of outcome in civil penalty proceedings, by receiving and accepting (in cases where it is appropriate, such as this one) agreed penalty submissions. Doing so assists in avoiding lengthy and complex litigation and encourages corporations to acknowledge their contraventions.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 230,
+    "headings": [
+     "CONSIDERATION"
+    ],
+    "text": "Consistent with this important public policy, I am satisfied that the total penalty of $12 million proposed by the ACCC and Perfection is an appropriate penalty in this case, taking into account the principal object of deterrence, as well as the additional considerations discussed above such as:\n(a) the nature, extent and circumstances of the admitted relevant conduct, including the number of contraventions;\n(b) the maximum penalty which the Court may impose on Perfection in respect of the admitted contraventions as governed by s 76(1A) of the CCA;\n(c) the fact that it is not possible, in this case, to quantify the extent of any loss and damage;\n(d) the fact that Perfection has not previously been found by a court to have engaged in conduct that contravenes the CCA;\n(e) the fact that Perfection is a substantial business. I am satisfied that a civil penalty of $12 million will have an appropriate deterrent effect directly on Perfection but, more generally, on other businesses of similar size;\n(f) the fact that Perfection’s senior management had no knowledge or involvement in the contravening conduct;\n(g) the fact that at the time of the admitted contraventions, Perfection did not have a program for compliance with the CCA or any training in place for staff members who interacted with suppliers, growers, customers and other competitors, and whose duties could result in them being involved in conduct that may contravene the CCA;\n(h) the fact that Perfection has cooperated with the ACCC which evidences contrition and acceptance of responsibility for the admitted contraventions; and\n(i) the course of conduct principle.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 231,
+    "headings": [
+     "CONSIDERATION",
+     "Instalment Order"
+    ],
+    "text": "Perfection seeks an order that the agreed penalty of $12 million be paid in six instalments of $2 million, the first, three months after the date of judgment and, thereafter, at six-monthly intervals (Instalment Order). The ACCC does not oppose the Instalment Order.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 232,
+    "headings": [
+     "CONSIDERATION",
+     "Instalment Order"
+    ],
+    "text": "Perfection also proposes consequential orders that:\n(a) if any instalment is not paid when due, the outstanding balance becomes immediately payable, with interest at the prescribed rate from the date judgment is entered; and\n(b) pursuant to s 52(2)(b) of the FCA Act, interest on instalments paid by their due dates be 0% per annum.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 233,
+    "headings": [
+     "CONSIDERATION",
+     "Instalment Order"
+    ],
+    "text": "The confidential affidavit of Andrew Edwards, Perfection’s chief financial officer, sworn 28 October 2026, deposes to Perfection’s current financial position. Having considered that confidential affidavit, I am satisfied that the Instalment Order is appropriate, taking into account Perfection’s present financial position.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 234,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders"
+    ],
+    "text": "The ACCC seeks suppression and non-publication orders in respect of certain information contained in the SAFA. Perfection also seeks suppression and non-publication orders in respect of other information contained in the SAFA, and in respect of the contents of confidential affidavits and confidential exhibits to affidavits given by Mr Edwards on 28 October 2026 and 1 December 2026, and the contents of six paragraphs of Perfection’s submissions dated 25 November 2026.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 235,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders"
+    ],
+    "text": "Perfection does not oppose the ACCC’s application for suppression and non-publication orders, and the ACCC likewise does not oppose Perfection’s application.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 236,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders"
+    ],
+    "text": "The ACCC relies upon the affidavit of David Lentini, Director, Legal Risk and Compliance at ALDI, affirmed 20 November 2026 in support of the suppression and non-publication orders. Perfection relies upon three affidavits of Mr Edwards, each sworn on 28 October 2026, in support of the suppression and non-publication orders.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 237,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "Section 37AF of the FCA Act (“Power to make orders”) relevantly provides that:\n(1) The Court may, by making a suppression order or non-publication order on grounds permitted by this Part, prohibit or restrict the publication or other disclosure of:\n(a) information tending to reveal the identity of or otherwise concerning any party to or witness in a proceeding before the Court or any person who is related to or otherwise associated with any party to or witness in a proceeding before the Court; or\n(b) information that relates to a proceeding before the Court and is:\n(i) information that comprises evidence or information about evidence; or\n(ii) information obtained by the process of discovery; or\n(iii) information produced under a subpoena; or\n(iv) information lodged with or filed in the Court.\n(2) The Court may make such orders as it thinks appropriate to give effect to an order under subsection (1).",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 238,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "A “non-publication order” is an order that “prohibits or restricts the publication of information (but that does not otherwise prohibit or restrict the disclosure of information)” and a “suppression order” is an order that “prohibits or restricts the disclosure of information (by publication or otherwise)”: s 37AA, FCA Act.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 239,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "Section 37AG (“Grounds for making an order”) sets out the grounds on which a suppression or non-publication order may be made. The ACCC relies on s 37AG(1)(a), which provides that:\n(1) The Court may make a suppression order or non-publication order on one or more of the following grounds:\n(a) the order is necessary to prevent prejudice to the proper administration of justice;",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 240,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "In deciding whether to make a suppression or non-publication order, the Court must take into account that a primary objective of the administration of justice is to safeguard the public interest in open justice: s 37AE, FCA Act. It has been said that “[t]he identification of this mandatory consideration reflects a profoundly important aspect of our system of justice”: Forrest v Director of Public Prosecutions (Cth) [2026] FCAFC 69; (2026) 316 FCR 516 at 529 [66] per Lee J. That said, open justice is not the sole objective of the administration of justice.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 241,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "A suppression or non-publication order is not justified simply because it may be “convenient, reasonable or sensible”; nor is it sufficient that such an order may be viewed as serving “some notion of public interest”, or that it is the result of some “balancing exercise”: Hogan v Australian Crime Commission [2010] HCA 21; (2010) 240 CLR 651 at 664 [31] per French CJ, Gummow, Hayne, Heydon and Kiefel JJ; applied in Forrest at 529 [67] per Lee J.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 242,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "Pursuant to s 37AG(1)(a) (the ground relied on by the ACCC), the order must be “necessary” to prevent prejudice to the proper administration of justice. Whether an order is “necessary” will depend on the particular circumstances of the case. Once the Court is satisfied that an order is necessary, it would be an error not to make it – there is no exercise of discretion or balancing exercise involved: Country Care Group Pty Ltd v Director of Public Prosecutions (Cth) (No 2) [2020] FCAFC 44; (2020) 275 FCR 377 at 379 [9] per the Court.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 243,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "In Hogan at [38], the majority of the High Court approved the following statements made by Jessup J in the Full Court in that case:\nThere are, of course, all manner of situations in which a claim to keep a particular document confidential will be recognised by a court. For example, equity recognises that the information contained in certain documents is, of its nature and by reason of the circumstances of its communication, subject to a duty of confidence. So too will the law protect trade secrets in well-recognised situations. And it is commonly the case that the court will protect from the public eye personal or commercial information the value of which as an asset would be seriously compromised by disclosure.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 244,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "The making of a suppression or non-publication order in such circumstances ensures that the Court’s processes do not result in the value of confidential information being destroyed or diminished – otherwise, “members of the public might lose confidence in the Court and the Court’s processes ‘might open the way to abuse’ by competitors or other persons”. It is well-accepted that the Court should not permit disclosure in a manner which “allows the Court’s processes to become ‘a vehicle for advantaging or prejudicing trade rivals’”: Clime Capital Ltd v UGL Pty Ltd (No 2) [2020] FCA 257 at [20] per Anastassiou J, quoting Australian Competition and Consumer Commission v Reckitt Benckiser (Australia) Pty Ltd (No 3) [2015] FCA 1406 at [10] per Edelman J.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 245,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "As recently observed by Wigney J in Australian Competition and Consumer Commission v Mastercard Asia/Pacific Pte Ltd (Suppression No 1) [2026] FCA 431 at [35], the question of whether suppression or non-publication of confidential commercial information is necessary to prevent prejudice to the administration of justice requires the Court to consider factors such as:\nthe nature of the information, including the extent of its confidentiality and commercial sensitivity; whether the information in question is current or historic; the degree of risk that the disclosure of the information may cause a party to suffer commercial prejudice or harm; the nature and extent of that potential prejudice or harm; the centrality or importance of the information to the resolution of the issues in the litigation; the likelihood that the information will be the subject of a witness’s evidence in chief or in cross-examination; the likelihood that the information will be specifically addressed in the parties’ submissions; the extent to which the suppression or non-publication orders in respect of that information might disrupt the orderly conduct of the proceeding in open court, particularly in circumstances where the information is likely to be the subject of cross-examination; and finally, the extent to which it may be necessary for the information to be referred to in the reasons for judgment in order to explain how the issues in the dispute have been resolved.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 246,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Relevant Principles"
+    ],
+    "text": "Finally, in terms of the scope of a suppression or non-publication order, any such order “should go no further than suppressing that part of the information or that part of the evidence that is necessary and be formulated with ‘sufficient particularity to ensure’ that the order is limited to achieving the purpose for which the order is made”. Accordingly, “[i]t necessarily follows that if it is only necessary to suppress some representations contained in a document, the order should be calibrated to ensure that it is only that part of the document that is the subject of suppression”: Forrest at 529 [68] per Lee J.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 247,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "The ACCC’s submissions"
+    ],
+    "text": "The ACCC seeks suppression and non-publication orders over commercial-in-confidence information provided to the ACCC by ALDI in the course of the ACCC’s investigations into Perfection and the other Respondents. That information, at a high level, relates to ALDI’s internal processes and protocols for supply and tender, including how and when it enters into contracts. The information is not publicly available, and even within ALDI is restricted on a need-to-know basis. The ACCC submits that public disclosure of that information could permit prospective suppliers to discern a competitive advantage in the timing and/or substance of quotes submitted by those prospective suppliers, through knowledge of ALDI’s internal processes. The ACCC also submits that ALDI’s trade rivals could make use of that information to ALDI’s detriment.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 248,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Perfection’s submissions"
+    ],
+    "text": "The information over which Perfection seeks suppression and non-publication orders relates broadly to Perfection’s revenue and margin figures, Perfection’s dealings with lenders, and the forecasts of the Glasshouse Group.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 249,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Perfection’s submissions"
+    ],
+    "text": "Perfection submits that this information ought to be suppressed because the public can understand Perfection’s admitted conduct, the SAFA, the joint submissions and the affidavits of Mr Edwards over which no confidentiality orders are sought without the substance of that information being disclosed. Perfection also submits that there is a specific risk of real harm if that information is disclosed, pointing to the fact that the disclosure of that information could permit ALDI to negotiate prices down, and also to allow Perfection’s trade competitors to calibrate their quotes in order to undercut Perfection. Perfection also submits that, in the case of the Glasshouse Group’s financial information, disclosure of that information could prejudice the Glasshouse Group’s negotiations with lenders, shareholders and prospective investors, and may lead parties to adjust their dealings.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 250,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Perfection’s submissions"
+    ],
+    "text": "Finally, Perfection referred to the public interest in contraveners agreeing with regulators to penalties (which I have already traversed at length earlier in these reasons), emphasising that such outcomes depend upon contraveners placing candid financial information before the court. Perfection stressed that, when weighing settlement against the chance of avoiding liability at trial, contraveners in future matters may be dissuaded from resolving cases early if there is a risk that their sensitive financial information will be publicly disclosed.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 251,
+    "headings": [
+     "CONSIDERATION",
+     "Suppression and non-publication orders",
+     "Perfection’s submissions"
+    ],
+    "text": "I am satisfied, taking into account the above principles, and the ACCC and Perfection’s submissions, that the proposed suppression and non-publication orders sought by the ACCC and by Perfection are necessary to prevent prejudice to the proper administration of justice. Accordingly, I will make the orders sought by the ACCC and Perfection.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 252,
+    "headings": [
+     "CONSIDERATION",
+     "Probation Order"
+    ],
+    "text": "Having read the ACCC and Perfection’s submissions, I agree that the proposed probation orders are appropriate, and I will make them.",
+    "judge": "ANDERSON J"
+   },
+   {
+    "n": 253,
+    "headings": [
+     "DISPOSITION"
+    ],
+    "text": "I will make the orders jointly proposed by the ACCC and Perfection for the reasons given.",
+    "judge": "ANDERSON J"
+   }
+  ]
+ },
+ "certificate": "I certify that the preceding two hundred and fifty-three (253) numbered paragraphs are a true copy of the Reasons for Judgment of the Honourable Justice Anderson.",
+ "associate": null,
+ "dated": "2026-12-18",
+ "schedules": [
+  {
+   "title": "SCHEDULE OF PARTIES",
+   "text": "VID 1143 of 2025\nRespondents\nFourth Respondent: | HYDRO PRODUCE (AUST) PTY LTD (ACN 056 920 917)\nFifth Respondent: | PERFECTION FRESH AUSTRALIA PTY LTD (ACN 127 389 682)\nSixth Respondent: | CATHERINE ANNA VELISHA\nSeventh Respondent: | KAUSHIK RAJNIKANT VORA\nEighth Respondent: | ROBERTO NAVE"
+  }
+ ],
+ "footnotes": [],
+ "warnings": [],
+ "source_sha256": "111007b85c39bc734663a579b97a2ab5145663e0c716b8abc2aba3012ef9dd57",
+ "markdown_file": "data/extracted/2026/2026FCA1977.md"
+}

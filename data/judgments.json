@@ -1,10 +1,10 @@
 {
   "source": "https://www.comcourts.gov.au/file/FEDERAL/P/{file_number}/order_list",
-  "generated_at": "2026-12-20T23:04:58+00:00",
+  "generated_at": "2026-12-27T23:31:35+00:00",
   "files_checked": 843,
   "files_with_judgments": 104,
   "judgment_count": 207,
-  "downloaded_count": 206,
+  "downloaded_count": 207,
   "judgments": {
     "NSD29/1990": [],
     "NSD90/1990": [],
@@ -3106,8 +3106,7 @@
         "url": "https://www.judgments.fedcourt.gov.au/judgments/Judgments/fca/single/2026/2026fca1977",
         "event_date": "2026-12-18",
         "event": "Judgment",
-        "download_error": "no document link on the judgment page (unpublished?)",
-        "file": null
+        "file": "data/judgments/2026/2026FCA1977.docx"
       }
     ],
     "VID1552/2025": [],
